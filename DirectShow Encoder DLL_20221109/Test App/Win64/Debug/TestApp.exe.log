@@ -1,0 +1,90 @@
+오후 1:55:22 > [TAudioMixer: _1AudioMixer] CREATE
+오후 1:55:22 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:22 > [TAudioMixerOutputPin: Mixer OutPin] CREATE
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:23 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:23 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:23 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:23 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:23 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:23 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:23 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:23 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:23 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:23 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:23 > Object: Mixer InPin, msg:     <Input>.
+오후 1:55:23 > TBCEnumMediaTypes.Create
+오후 1:55:23 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:23 > TBCEnumMediaTypes.Destroy
+오후 1:55:23 > Object: Mixer InPin, msg: Failed to agree type.
+FactoryCount: 0, ObjectCount: 5.
+오후 1:55:54 > [TAudioMixer: _1AudioMixer] CREATE
+오후 1:55:54 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:54 > [TAudioMixerOutputPin: Mixer OutPin] CREATE
+오후 1:55:54 > TBCEnumMediaTypes.Create
+오후 1:55:54 > TBCEnumMediaTypes.Destroy
+오후 1:55:54 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:54 > TBCEnumMediaTypes.Create
+오후 1:55:54 > TBCEnumMediaTypes.Destroy
+오후 1:55:54 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:55:57 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:57 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:57 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:57 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:57 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:57 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:57 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:57 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:55:57 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:55:57 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:55:57 > Object: Mixer InPin, msg:     <Input>.
+오후 1:55:57 > TBCEnumMediaTypes.Create
+오후 1:55:57 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:55:57 > TBCEnumMediaTypes.Destroy
+오후 1:55:57 > Object: Mixer InPin, msg: Failed to agree type.
+FactoryCount: 0, ObjectCount: 5.

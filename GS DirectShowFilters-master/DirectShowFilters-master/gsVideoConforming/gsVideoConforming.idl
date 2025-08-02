@@ -1,0 +1,162 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(9F1671E2-62F5-49d8-A94B-6E9B469585A1), 
+  version(1.0), 
+  helpstring("gsVideoConforming Filter Library")
+]
+library gsVideoConformingLib
+{
+	importlib("stdole2.tlb");
+
+	
+	[
+		uuid(B344BD9A-11BC-44b1-969F-CA57365B503D), 
+		version(1.0),
+		helpstring("Video speed changing methods enumeration")
+	]
+	typedef enum gsSpeedChangeAlgorithms
+	{
+		saDropNCopy		= 0,
+		saBlend			= 1
+	} gsSpeedChangeAlgorithms;
+	
+	[
+		uuid(277CBFBE-335F-4c20-B6D0-D23B98414351), 
+		version(1.0),
+		helpstring("Video resizing methods enumeration")
+	]
+	typedef enum gsResizeMethods
+	{
+		rmStretch		= 0,
+		rmInscribe		= 1,
+		rmCircumscribe	= 2
+	} gsResizeMethods;
+
+	[
+		uuid(7F005090-E566-43f2-8735-A4DA5E541B39), 
+		version(1.0),
+		helpstring("Video resizing algorithms enumeration")
+	]
+	typedef enum gsResizeAlgorithms
+	{
+		raLanczos		= 0,
+		raBicubic		= 1,
+		raBilinear		= 2
+	} gsResizeAlgorithms;
+
+	[
+		uuid(8EB31B6F-197D-4307-9B2E-03B4AB4F3E0D), 
+		version(1.0),
+		helpstring("Video deinterlacing algorithms enumeration")
+	]
+	typedef enum gsDeinterlaceAlgorithms
+	{
+		daBlend				= 0,
+		daCAVT				= 1
+	} gsDeinterlaceAlgorithms;
+
+	[
+		uuid(F8BCA900-D09C-43DA-9E0B-CD61230AC150), 
+		version(1.0),
+		helpstring("Input formats")
+	]
+	typedef enum gsInputFormats
+	{
+		ifRGB32		= 1,
+		ifRGB24		= 2,
+		ifYUY2		= 4,
+		ifUYVY		= 8,
+		ifYV12		= 16,
+		ifHDYC		= 32,
+	} gsInputFormats;
+
+	[
+		uuid(F78AA86D-C09B-4920-AC37-4810D1F1B536), 
+		version(1.0),
+		helpstring("Video stream parameters")
+	]
+	typedef struct gsVideoParams
+	{
+		int			Width;		
+		int			Height;		
+		int			AspectX;	
+		int			AspectY;	
+		__int64		FrameDuration;
+		int			Interlaced;
+		int			TopFieldFirst;
+		int			BottomUp;
+		RECT		Region;	
+	} gsVideoParams;
+
+	[
+		uuid(CC2142B0-A8D4-40fc-B7DF-2A20FF0D9906), 
+		version(1.0),
+		helpstring("Conforming parameters")
+	]
+	typedef struct gsConformingParams
+	{
+		gsVideoParams		VideoParams;
+		int					UseSize;
+		int					UseRegion;
+		int					UseAspect;
+		gsResizeMethods		ResizeMethod;
+		gsResizeAlgorithms	ResizeAlgorithm;
+		int					UseFrameDuration;
+		gsSpeedChangeAlgorithms	SpeedChangeAlgorithm;
+		int					UseInterlaced;
+		gsDeinterlaceAlgorithms	DeinterlaceAlgorithm;
+		int					UseVideoInfo2;
+		int					EnableRGB32Output;
+		int					EnableRGB24Output;
+		int					EnableYV12Output;
+		int					EnableYUY2Output;
+	} gsConformingParams;
+
+	[
+		uuid(0E4071DD-534E-416e-A5D0-3733CCEC9C43), 
+		version(1.0), 
+		helpstring("Interface for gsVideoConformingFilter Object")
+	]
+	 interface IgsVideoConforming: IUnknown
+	{
+		HRESULT _stdcall SetInputParamsForcing([in] gsConformingParams *pParams);
+		HRESULT _stdcall GetInputParamsForcing([out, retval] gsConformingParams *pParams);
+		HRESULT _stdcall SetParams([in] gsConformingParams *pParams);
+		HRESULT _stdcall GetParams([out, retval] gsConformingParams *pParams);
+		HRESULT _stdcall GetInputVideoParams([out, retval] gsVideoParams *pParams);
+	};
+
+	[
+		uuid(103F16A9-C1C4-47FD-93DB-51B542B9F597), 
+		version(1.0), 
+		helpstring("Interface for gsVideoConformingFilter Object Version 2")
+	]
+	 interface IgsVideoConforming2: IgsVideoConforming
+	{
+		HRESULT _stdcall SetAllowedInputFormats([in] int FormatsMask);
+		HRESULT _stdcall GetAllowedInputFormats([out, retval] int *pFormatsMask);
+	};
+
+	[
+		uuid(03CC25BF-B348-48ba-A52F-C15C88085B33), 
+		version(1.1), 
+		helpstring("gsVideoConforming Filter")
+	]
+	coclass gsVideoConformingFilter
+	{
+		[default] interface IgsVideoConforming2;
+	};
+
+	[
+	uuid(3715A88A-F18D-4fd6-8A01-652A0258A1CC), 
+	version(1.0), 
+	helpstring("gsVideoConforming Filter property pages")
+	]
+	coclass gsVideoConformingProp
+	{
+		[default] interface IUnknown;
+	};
+
+};

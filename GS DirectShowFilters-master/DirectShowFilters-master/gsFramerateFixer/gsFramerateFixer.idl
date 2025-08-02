@@ -1,0 +1,33 @@
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(D28CB2D9-83EE-4a35-8DE4-7001B9E69F21),
+	helpstring("IgsFramerateFixer Interface")
+]
+interface IgsFramerateFixer : IUnknown
+{
+	HRESULT get_Enabled([out, retval] BOOL *bEnabled);
+	HRESULT put_Enabled([in] BOOL bEnabled);
+	HRESULT get_AvgTimePerFrame([out, retval] LONGLONG *iAvgTimePerFrame);
+	HRESULT put_AvgTimePerFrame([in] LONGLONG iAvgTimePerFrame);
+};
+[
+	uuid(701B8FCA-731B-40c5-994B-AF79D7E51E4A),
+	version(1.0),
+	helpstring("gsFramerateFixer 1.0 Type Library")
+]
+library gsFramerateFixerLib
+{
+	importlib("stdole32.tlb");
+	importlib("stdole2.tlb");
+
+	[
+		uuid(F524B710-1B2B-4d30-A145-7831999EC067),
+	]
+	coclass gsFramerateFixer
+	{
+		[default] interface IgsFramerateFixer;
+	};
+};

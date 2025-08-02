@@ -1,0 +1,34 @@
+오후 6:30:36 > [TGMSVUMeterDecoder: _GMSVUMeterDecoder] CREATE
+오후 6:30:36 > TGMSVUMeterDecoder. Created.
+오후 6:30:36 > [TGMSVUMeterRenderer: _GMSVUMeterRenderer] CREATE
+오후 6:30:36 > TGMSVUMeterRenderer. Created.
+오후 6:30:37 > [TBCTransformInputPin: Transform input pin] CREATE
+오후 6:30:37 > Object: Transform input pin, msg: TBCTransformInputPin.Create.
+오후 6:30:37 > [TBCTransformOutputPin: Transform output pin] CREATE
+오후 6:30:37 > Object: Transform output pin, msg: TBCTransformOutputPin.Create.
+오후 6:30:37 > TBCEnumMediaTypes.Create
+오후 6:30:37 > TBCEnumMediaTypes.Destroy
+오후 6:30:37 > [TBCRendererInputPin: Renderer pin] CREATE
+오후 6:30:37 > Object: Transform output pin, msg: Trying to connect Pins :.
+오후 6:30:37 > Object: Transform output pin, msg:     <XForm Out>.
+오후 6:30:37 > Object: Transform output pin, msg:     <In>.
+오후 6:30:37 > TBCEnumMediaTypes.Create
+오후 6:30:37 > TBCEnumMediaTypes.Destroy
+오후 6:30:37 > TBCEnumMediaTypes.Create
+오후 6:30:37 > Object: Transform output pin, msg: Trying media type:.
+오후 6:30:37 > Object: Transform output pin, msg:     major type:  {E436EB83-524F-11CE-9F53-0020AF0BA770}.
+오후 6:30:37 > Object: Transform output pin, msg:     sub type  :  {B712CC0D-178B-41C9-94C2-6A9B546999A4}.
+오후 6:30:37 > Object: Transform output pin, msg: Major Type: Stream - Sub Type: UnKnown  Format: Unknown.
+오후 6:30:37 > TBCEnumMediaTypes.Destroy
+오후 6:30:37 > Object: Transform output pin, msg: Connection succeeded.
+오후 6:30:41 > TGMSVUMeterRenderer. Destroyed.
+오후 6:30:41 > [TBCRendererInputPin: Renderer pin] FREE
+오후 6:30:41 > [TGMSVUMeterRenderer: _GMSVUMeterRenderer] FREE
+오후 6:30:41 > TGMSVUMeterDecoder. Destroy.
+오후 6:30:41 > Object: Transform input pin, msg: TBCTransformInputPin.destroy.
+오후 6:30:41 > [TBCTransformInputPin: Transform input pin] FREE
+오후 6:30:41 > Object: Transform output pin, msg: TBCTransformOutputPin.Destroy.
+오후 6:30:41 > [TBCTransformOutputPin: Transform output pin] FREE
+오후 6:30:41 > Object: _GMSVUMeterDecoder, msg: TBCTransformFilter.destroy.
+오후 6:30:41 > [TGMSVUMeterDecoder: _GMSVUMeterDecoder] FREE
+FactoryCount: 0, ObjectCount: 0.

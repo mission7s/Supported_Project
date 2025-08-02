@@ -1,0 +1,32 @@
+//------------------------------------------------------------------------------
+// Copyright (c) GeminiSoft Co., Ltd.  All rights reserved.
+//------------------------------------------------------------------------------
+
+// {7CA92D75-72C2-4355-AC1E-B999B57CD07C}
+//	gsVUMeter Decoder Filter
+DEFINE_GUID(CLSID_gsVUMeterDecoder, 
+0x7ca92d75, 0x72c2, 0x4355, 0xac, 0x1e, 0xb9, 0x99, 0xb5, 0x7c, 0xd0, 0x7c);
+
+// {C399A6E5-4D30-404e-998B-80AD27EF5C3F}
+DEFINE_GUID(CLSID_gsVUMeterDecoderProp, 
+0xc399a6e5, 0x4d30, 0x404e, 0x99, 0x8b, 0x80, 0xad, 0x27, 0xef, 0x5c, 0x3f);
+
+// {2AB7E5C8-E954-4870-AFA1-0F01E2B98300}
+//	gsVUMeter Renderer Filter
+DEFINE_GUID(CLSID_gsVUMeterRender, 
+0x2ab7e5c8, 0xe954, 0x4870, 0xaf, 0xa1, 0xf, 0x1, 0xe2, 0xb9, 0x83, 0x0);
+
+// {C7C3ED45-FE81-4326-BAE5-9621AEC62158}
+DEFINE_GUID(CLSID_gsVUMeterRenderProp, 
+0xc7c3ed45, 0xfe81, 0x4326, 0xba, 0xe5, 0x96, 0x21, 0xae, 0xc6, 0x21, 0x58);
+
+
+// {EA77BBE9-D347-4ebb-A581-A0F2825952A5}
+//	gsVUMeter VUMeterSample media type
+DEFINE_GUID(MEDIATYPE_VUMeter, 
+0xea77bbe9, 0xd347, 0x4ebb, 0xa5, 0x81, 0xa0, 0xf2, 0x82, 0x59, 0x52, 0xa5);
+
+// {90E3CF49-2182-4C4C-9A55-B12AE597EFA6}
+//	gsVUMeter VUMeterSample2 media type
+DEFINE_GUID(MEDIATYPE_VUMeter2, 
+0x90e3cf49, 0x2182, 0x4c4c, 0x9a, 0x55, 0xb1, 0x2a, 0xe5, 0x97, 0xef, 0xa6);

@@ -1,0 +1,468 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Scenes Detection DirectShow Filter</title>
+<style type="text/css">
+body,td,th {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10pt;
+}
+.mytable {
+	border: 1px solid #333;
+}
+.mytable td {
+	border: 1px solid #333;
+	padding: 2pt;
+	margin: 0pt;
+}
+
+.rightaligned {
+	text-align: right;
+}
+.tableheader {
+	font-weight: bold;
+	background-color: #E4E4E4;
+}
+</style>
+</head>
+
+<body>
+<h2>Scenes Detector DirectShow Filter</h2>
+<p>Version 1.0.0.28</p>
+<p>(c) GeminiSoft Co., Ltd.</p>
+<p>&nbsp;</p>
+<h3>Description</h3>
+<p>Scenes Detector is TransInPlace DirectShow filter. It does not modify input samples. <br />
+  It scans input video and when cut found stores cut in internal list and informs all registered clients about <br />
+new cut. <br />
+Filter has several detectors - scene change, brightness, still image, solid color, target image. <br />
+It can use any of them in any combination.</p>
+<p>&nbsp;</p>
+<h3>Detectors</h3>
+<p><em><strong>Scene Change</strong></em> detector - defines cut in place where new scene begins, i.e. shooting stopped and started so  image changed significally.<br />
+  <em><strong>LowLuma</strong></em> detector - defines Begin cut when overall image brightness become lower then threshold and defines End cut when brightness goes higher then threshold afterwards. <br />
+  <em><strong>HighLuma</strong></em> detector - defines Begin cut when overall image brightness become higher then threshold and defines End cut when brightness goes below threshold afterwards.<br />
+  <em><strong>Solid Color Difference</strong></em> detector - calculates difference between source image and target solid color and defines Begin and End cuts when difference become less(Begin) and greater(End) then threshold.<br />
+  <em><strong>Target Image</strong></em> detector - 
+calculates difference between source image and target image and defines Begin and End cuts when difference become less(Begin) and greater(End) then threshold.<br />
+<em><strong>Same Image</strong></em> detector - used to find still image video, calculates difference between current and previous video frame image and defines Begin and End cuts when difference become less(Begin) and greater(End) then threshold.<br />
+<strong><em>Periodical Cutter</em></strong> - creates cuts at specified interval </p>
+<p>&nbsp;</p>
+<h3>Usage</h3>
+<p>  Create decoding graph adn insert this filter right after video decoder. Connect filter's output pin to Video Renderer or Null Renderer. Run graph.<br />
+  Good example of filter control interface usage   in own application is FilterProps code. <br />
+To control filter properties it uses <em><strong>IgsScenesDetector</strong></em> interface and exposes <em><strong>IgsScenesDetectorFilterCallback</strong></em> interface to get notifications from filter. </p>
+<p>&nbsp;</p>
+<h3>Logging</h3>
+<p> If there is <em>gsScenesDetector.log</em> file in folder &quot;<em>C:\Documents and Settings\All Users\GeminiSoft\gsScenesDetector</em>&quot; then filter will use it as log file. <br />
+  Otherwise filter does not log.</p>
+<p>&nbsp;</p>
+<h3>INI file</h3>
+<p>  In constructor filter tries to load it's parameters from ini file.<br />
+  File name: &quot;<em>C:\Documents and Settings\All Users\Documents\GeminiSoft\gsScenesDetector\gsScenesDetector.ini</em>&quot;<br />
+  If file is absent, then filter uses default values.<br />
+  If any of following parameters exists in INI file, then filter uses this value.<br />
+Supported parameters:</p>
+<p>  Section name: General</p>
+<table cellspacing="0" class="mytable">
+  <tr class="tableheader">
+    <td>Parameter Name</td>
+    <td>Type</td>
+    <td>Range</td>
+    <td class="rightaligned">Default</td>
+  </tr>
+  <tr>
+    <td>CanUseYuvInput</td>
+    <td>int</td>
+    <td>1 or 0</td>
+    <td class="rightaligned">1</td>
+  </tr>
+  <tr>
+    <td>CanUseRgbInput</td>
+    <td>int</td>
+    <td>1 or 0</td>
+    <td class="rightaligned">1</td>
+  </tr>  
+  <tr>
+    <td>WorkInYuv</td>
+    <td>int</td>
+    <td>1 or 0</td>
+    <td class="rightaligned">1</td>
+  </tr>
+  <tr>
+    <td>Threshold</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">5</td>
+  </tr>
+  <tr>
+    <td>LowLumaThreshold</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>HighLumaThreshold</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>ColorDiff.ColorThresholds.RY</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>ColorDiff.ColorThresholds.GU</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>ColorDiff.ColorThresholds.BV</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>ColorValues.RY</td>
+    <td>int</td>
+    <td>from 0 to 255</td>
+    <td class="rightaligned">0</td>
+  </tr>
+  <tr>
+    <td>ColorValues.GU</td>
+    <td>int</td>
+    <td>from 0 to 255</td>
+    <td class="rightaligned">0</td>
+  </tr>
+  <tr>
+    <td>ColorValues.BV</td>
+    <td>int</td>
+    <td>from 0 to 255</td>
+    <td class="rightaligned">0</td>
+  </tr>
+  <tr>
+    <td>SameImageThreshold</td>
+    <td>double</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>TargetImageThreshold</td>
+    <td>int</td>
+    <td>from -1 to 255</td>
+    <td class="rightaligned">-1</td>
+  </tr>
+  <tr>
+    <td>PeriodicalCutInterval</td>
+    <td>__int64</td>
+    <td>0 or greater</td>
+    <td class="rightaligned">0</td>
+  </tr>
+  <tr>
+    <td>GiveImages</td>
+    <td>int</td>
+    <td>1 or 0</td>
+    <td class="rightaligned">0</td>
+  </tr>
+</table>
+<h3>&nbsp;</h3>
+<h3>API</h3>
+<p>Filter exposes one control interface - <em><strong>IgsScenesDetector</strong></em> and describes one callback interface - <em><strong>IgsScenesDetectorFilterCallback</strong></em>.</p>
+<p><br />
+  <br />
+</p>
+<h3>Data types</h3>
+<p><strong>_CFrameImage</strong> <strong>structure</strong></p>
+<p>Used to hold bitmap image. Format of bitmap is RGB24 bottom-up aligned.<br />
+</p>
+<table cellspacing="0" class="mytable">
+  <tr>
+    <td><em>BYTE 		*pBuffer;</em></td>
+    <td>pointer to bits buffer</td>
+  </tr>
+  <tr>
+    <td><em>int 		BufferSize;</em></td>
+    <td>size of bits buffer</td>
+  </tr>
+  <tr>
+    <td><em>int			Width;</em></td>
+    <td>width of image</td>
+  </tr>
+  <tr>
+    <td><em>int			Height;</em></td>
+    <td>height of image</td>
+  </tr>
+  <tr>
+    <td><em>LONGLONG	Time;</em></td>
+    <td>time of image in 100-nanosecodns units</td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<p><strong>CutKindMasks enumeration</strong></p>
+<p>Bit flags used to define kind of cut</p>
+<blockquote>
+  <p><em>ckNoCut				= 0, <br />
+    ckNormalCut			= 0x0001,<br />
+    ckMixCut			= 0x0002,<br />
+    ckLowLumaBeginCut	= 0x0004,<br />
+    ckLowLumaEndCut		= 0x0008,<br />
+    ckHighLumaBeginCut	= 0x0010,<br />
+    ckHighLumaEndCut	= 0x0020,<br />
+    ckBeginCut			= 0x0040,<br />
+    ckEndCut			= 0x0080,<br />
+    ckColorBeginCut		= 0x0100,<br />
+    ckColorEndCut		= 0x0200,<br />
+    ckSameImageBeginCut = 0x0400,<br />
+    ckSameImageEndCut	= 0x0800,<br />
+    ckTargetImageBeginCut	= 0x1000,<br />
+    ckTargetImageEndCut		= 0x2000,<br />
+    ckPeriodicalCut		= 0x4000
+  </em></p>
+  <p>&nbsp;</p>
+</blockquote>
+<p><strong>_ColorTriple structure</strong></p>
+<p>Used to define  RGB or YUV color value</p>
+<blockquote>
+  <p>    <em>int		RY;<br />
+    int		GU;<br />
+    int		BV;</em></p>
+  <p>&nbsp;</p>
+</blockquote>
+<p><strong>_ScenesDetectorParameters structure</strong></p>
+<p>Defines detectors parameters. <br />
+  For all thresholds value &quot;-1&quot; means &quot;do not use this detector&quot;.<br />
+Other possible values are from 0 to 255.<br />
+Can be changed only in stopped graph state.</p>
+<table cellspacing="0" class="mytable">
+  <tr class="tableheader">
+    <td width="246">Field</td>
+    <td width="58">Default</td>
+    <td width="62">Range</td>
+    <td width="*" >Description</td>
+  </tr>
+  <tr>
+    <td><em>BOOL			CanUseYuvInput;</em></td>
+    <td class="rightaligned">1</td>
+    <td>0 - 1</td>
+    <td>Defines if MEDIASUBTYPE_YUY2 media type can be used in upstream connection. Can be changed only if input pin is unconnected.</td>
+  </tr>
+  <tr>
+    <td><em>BOOL			CanUseRgbInput;</em></td>
+    <td class="rightaligned">1</td>
+    <td>0 - 1</td>
+    <td>Defines if MEDIASUBTYPE_RGB24 media type can be used in upstream connection. Can be changed only if input pin is unconnected.</td>
+  </tr>  
+  <tr>
+    <td><em>BOOL			WorkInYuv;</em></td>
+    <td class="rightaligned">1</td>
+    <td>0 - 1</td>
+    <td>Defines color space used internally during image procession: RGB or YUV</td>
+  </tr>
+  <tr>
+    <td><em>int				Threshold;</em></td>
+    <td class="rightaligned">5</td>
+    <td>-1 - 255</td>
+    <td>Scenes change threshold. Higher value - less scenes defined.<br />
+    Recommended values: 5 for YUV color space and 19 for RGB</td>
+  </tr>
+  <tr>
+    <td><em>int				LowLumaThreshold;</em></td>
+    <td class="rightaligned">-1</td>
+    <td>-1 - 255</td>
+    <td>Controls LowLuma detector</td>
+  </tr>
+  <tr>
+    <td><em>int				HighLumaThreshold;</em></td>
+    <td class="rightaligned">-1</td>
+    <td>-1 - 255</td>
+    <td>Controls HighLuma detector</td>
+  </tr>
+  <tr>
+    <td><em>int				TargetImageThreshold;</em></td>
+    <td class="rightaligned">-1</td>
+    <td>-1 - 255</td>
+    <td>Controls Target Image detector</td>
+  </tr>
+  <tr>
+    <td><em>_ColorTriple	ColorThresholds;</em></td>
+    <td class="rightaligned">-1</td>
+    <td>-1 - 255</td>
+    <td>Controls Solid Color detector. It is possible to control each channel independently. Meaning of channels names depends of working color space</td>
+  </tr>
+  <tr>
+    <td><em>_ColorTriple	ColorValues;</em></td>
+    <td class="rightaligned">0</td>
+    <td>0 - 255</td>
+    <td>Defines target solid color for Solid Color detector</td>
+  </tr>
+  <tr>
+    <td><em>double			SameImageThreshold;</em></td>
+    <td class="rightaligned">-1.0</td>
+    <td>-1 - 255</td>
+    <td>Controls Same Image detector</td>
+  </tr>
+  <tr>
+    <td><em>__int64 PeriodicalCutInterval;</em></td>
+    <td class="rightaligned">0</td>
+    <td>&gt;=0</td>
+    <td>Defines interval for Periodical Cutter in 100-nanoseconds units. Set 0 to turn it off.</td>
+  </tr>
+  <tr>
+    <td><em>BOOL			GiveImages;</em></td>
+    <td class="rightaligned">0</td>
+    <td>0 - 1</td>
+    <td>Set this to 1 to ask filter to give your application bitmap of source video frame  when filter informs about new cut via callback interface</td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<h3>Interfaces</h3>
+<p><strong>IgsScenesDetector interface</strong></p>
+<p>This interface provides methods for detection control.</p>
+<blockquote>
+  <p><strong>SetParams method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall<strong> SetParams</strong>([in]<strong> _ScenesDetectorParameters *</strong>pParams);</em></td>
+    </tr>
+  </table>
+  <p>Pass detection parameters in <em>pParams<br />
+  </em>Returns an <strong>HRESULT </strong> value. S_OK if new parameters accepted and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>GetParams method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>GetParams</strong>([out, retval] <strong>_ScenesDetectorParameters</strong> <strong>*</strong>pParams);</em></td>
+    </tr>
+  </table>
+  <p>Fills structure specified in <em>pParams</em> with current detection parameters<em>.<br />
+  </em>Returns an <strong>HRESULT </strong> value. S_OK if  parameters copied and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>SetTargetImage method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>SetTargetImage</strong>([in] <strong>BYTE *</strong>pBuffer, [in] <strong>int</strong> BufferSize, [in] <strong>int</strong> Width, [in] <strong>int</strong> Height);</em></td>
+    </tr>
+  </table>
+  <p>Defines image used by Target Image detector<em>.<br />
+  </em>Filter copies image bits from specified buffer into internal buffer.<br />
+  Image must be: DIB, RGB, 24 bits per pixel, planar, bottom-up.<br />
+  Returns an <strong>HRESULT </strong> value. S_OK if success and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>GetTargetImage method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>GetTargetImage</strong>([in, out] <strong>BYTE *</strong>pBuffer, [in, out] <strong>int *</strong>pBufferSize, [out] <strong>int *</strong>pWidth, [out] <strong>int *</strong>pHeight);</em></td>
+    </tr>
+  </table>
+  <p>Returns image used by Target Image detector<em>.<br />
+    </em>Filter copies image bits from  internal buffer into specified buffer.<br />
+    Image is: DIB, RGB, 24 bits per pixel, planar, bottom-up.<br />
+    If 
+    <em><strong>*</strong>pBufferSize</em> is zero then filter fills it with desired buffer size and return S_OK.<br />
+    If there is no internal image set filter set <em><strong>*</strong>pBufferSize</em> to zero and returns S_OK. <br />
+    Returns an <strong>HRESULT </strong> value. S_OK if success and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>GetScenesCount method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>GetScenesCount</strong>([out, retval]<strong> int *</strong>pCount);</em></td>
+    </tr>
+  </table>
+  <p>Used to know current defined scenes count<em>.<br />
+  </em>Returns an <strong>HRESULT </strong> value. S_OK if  success and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>GetScene method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>GetScene</strong>([in] <strong>int</strong> Index, [out] <strong>LONGLONG *</strong>pTime, [out] <strong>int *</strong>pCutKind);</em></td>
+    </tr>
+  </table>
+  <p>Used to retrieve information about scene<em>.<br />
+  *pTime</em> is scene's first frame time in 100-nanoseconds DirectShow standard units.<br />
+  <em><strong>*</strong>pCutKind</em> is bit flags value describing this cut kind<em>.</em> Test with value with <strong>CutKindMasks</strong> enumeration to know what kind of cut is it. It can be several kinds simultaneously.<br />
+  Returns an <strong>HRESULT </strong> value. S_OK if success, E_INVALIDARG if bad index and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>RegisterCallback method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>RegisterCallback</strong>([in] <strong>IgsScenesDetectorFilterCallback *</strong>pCallback)</em></td>
+    </tr>
+  </table>
+  <p>Register new client in callbacks list<em>.<br />
+    </em>Pass reference on your implementation of <strong>IgsScenesDetectorFilterCallback</strong> class to receive events notifications.<em><br />
+    </em>Returns an <strong>HRESULT </strong> value. S_OK if  success and error value otherwise.</p>
+  <p>&nbsp;</p>
+  <p><strong>UnregisterCallback method</strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT </strong>_stdcall <strong>UnregisterCallback</strong>([in] <strong>IgsScenesDetectorFilterCallback *</strong>pCallback)</em></td>
+    </tr>
+  </table>
+  <p>Unregister client from callbacks list<em>.<br />
+    </em>Pass reference on your implementation of <strong>IgsScenesDetectorFilterCallback</strong> class to cancel events notifications receiving.<em><br />
+    </em>Returns an <strong>HRESULT </strong> value. S_OK if  success and error value otherwise.</p>
+  <p>&nbsp;</p>
+</blockquote>
+<p><em><br />
+</em><strong>IgsScenesDetectorFilterCallback events interface </strong></p>
+<p>This callback interface provides methods for retrieving scene detection info in real time fashion. Filter can inform registered clients about new scenes in realtime via callback class methods.<br />
+Cleints registers itself via <em><strong>RegisterCallback</strong></em> method and unregisters via <em><strong>UnregisterCallback</strong></em> method of <strong><em>IgsScenesDetector </em></strong>interface.</p>
+<blockquote>
+  <p><strong><strong>AtBegin</strong> method </strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT</strong> _stdcall <strong>AtBegin</strong>();</em></td>
+    </tr>
+  </table>
+  <p> Event fired when graph starts streaming, i.e. running.<br />
+  Return value is ignored.</p>
+  <p>&nbsp;</p>
+  <p><strong><strong>AtEnd</strong> method </strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT</strong> _stdcall <strong>AtEnd</strong>();</em></td>
+    </tr>
+  </table>
+  <p> Event fired when graph stopped.<br />
+    Return value is ignored.</p>
+  <p>&nbsp;</p>
+  <p><strong>AtNewScene method </strong></p>
+  <table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#CCCCCC">
+    <tr>
+      <td><em><strong>HRESULT</strong> _stdcall <strong>AtNewScene</strong>([in] <strong>LONGLONG</strong> Time, [in] <strong>int</strong> CutKind, [in] <strong>_CFrameImage *</strong>pImage, [in] <strong>_CFrameImage *</strong>pPreviousImage);</em></td>
+    </tr>
+  </table>
+  <p> Event fired when new cut was defined.<br />
+    <em>Time</em> is cut's frame time in 
+    100-nanoseconds DirectShow standard units.<br />
+    <em>CutKind</em> is bit flags value describing this cut kind<em>.</em> Test with value with <strong>CutKindMasks</strong> enumeration to know what kind of cut is it. It can be several kinds simultaneously.<br />
+    <em>pImage</em> - if <em>GiveImages</em> field in detection parameters is TRUE, then this read-only pointer is nonzero
+and points to structure describing full-size source frame image for cut time.<br />
+It is in RGB24 format and can be easily saved in BMP file or, with some work, converted to JPEG. <br />
+User have not to delete or free this pointer. Filter will care about it.<br />
+<em>pPreviousImage</em> specifies image previous to cut frame. With the same rules as <em>pImage</em>.<br />
+  Return value is ignored.</p>
+<p><em></em></p>
+  <p><em><br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    </em><br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+  </p>
+</blockquote>
+</body>
+</html>

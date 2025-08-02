@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.923,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\User Data\Projects\2013\Supported Project\Wave Device IO Control\AudioOut Test\UnitAudioOutTest.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.776,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\User Data\Projects\2013\Supported Project\Wave Device IO Control\AudioOut Test\AudioOutTest.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.161,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.923,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\User Data\Projects\2013\Supported Project\Wave Device IO Control\AudioOut Test\UnitAudioOutTest.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.968,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

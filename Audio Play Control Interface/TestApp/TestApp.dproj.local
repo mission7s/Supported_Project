@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.558,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\UnitTestApp.pas=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.878,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.207,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\TestApp.dproj=C:\Users\Administrator\Documents\RAD Studio\Projects\Project16.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.950,=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.652,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\UnitTestConsts.pas=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.558,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\UnitTestApp.dfm=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.dfm</Transaction>
+  </Transactions>
+</BorlandProject>

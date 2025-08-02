@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.760,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.867,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.777,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.111,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.116,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2014-09-29 20:38:42.304,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2014-09-29 20:39:19.412,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+    <Transaction>2014-09-29 20:39:19.418,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:39:21.248,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2014-09-29 20:48:17.359,D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\UnitExampleServer.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2014-09-29 20:49:19.588,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\ExampleServer.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2014-09-29 20:50:43.562,D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\ExampleServer.ridl=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+    <Transaction>2014-09-29 20:50:43.606,D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\Project1_TLB.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:50:43.616,D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\ExampleServer_TLB.pas=D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:50:49.841,D:\User Data\Projects\2013\Supported Project\Com Examples\Example Dual Interface Automation Server\ExampleServer.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\ExampleServer.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

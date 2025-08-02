@@ -1,0 +1,223 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Russian (Russia) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_RUS)
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+#pragma code_page(1251)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Russian (Russia) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,1,25
+ PRODUCTVERSION 1,0,1,25
+ FILEFLAGSMASK 0x17L
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000904b0"
+        BEGIN
+            VALUE "CompanyName", "GeminiSoft Co., Ltd."
+            VALUE "FileDescription", "GeminiSoft Video Conforming Filter"
+            VALUE "FileVersion", "1.0.1.25"
+            VALUE "InternalName", "gsVideoConforming"
+            VALUE "LegalCopyright", "GeminiSoft Co., Ltd."
+            VALUE "OriginalFilename", "gsVideoConforming.dll"
+            VALUE "ProductName", "GeminiSoft Video Conforming Filter"
+            VALUE "ProductVersion", "1.0.1.25"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x9, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_OLE_PROPPAGE_SMALL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 324
+        VERTGUIDE, 15
+        VERTGUIDE, 23
+        VERTGUIDE, 156
+        VERTGUIDE, 315
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 347
+        HORZGUIDE, 15
+        HORZGUIDE, 50
+        HORZGUIDE, 64
+        HORZGUIDE, 92
+        HORZGUIDE, 108
+        HORZGUIDE, 124
+        HORZGUIDE, 140
+        HORZGUIDE, 172
+        HORZGUIDE, 188
+        HORZGUIDE, 204
+        HORZGUIDE, 220
+        HORZGUIDE, 231
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_OLE_PROPPAGE_SMALL DIALOGEX 0, 0, 331, 352
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_VISIBLE
+EXSTYLE WS_EX_CONTROLPARENT
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_EDIT_INPUT,15,16,300,25,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | NOT WS_TABSTOP
+    GROUPBOX        " Input parameters forcing ",IDC_STATIC,7,50,317,57
+    GROUPBOX        " Input detected as... ",IDC_STATIC,7,7,317,38
+    CONTROL         "Consider that picture aspect ratio is:",IDC_CHECK_FORCE_ASPECT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,60,133,10
+    EDITTEXT        IDC_EDIT_FORCE_ASPECTX,156,58,36,14,ES_AUTOHSCROLL
+    LTEXT           "X",IDC_STATIC,202,60,8,9
+    EDITTEXT        IDC_EDIT_FORCE_ASPECTY,215,58,36,14,ES_AUTOHSCROLL
+    CONTROL         "Consider that interlacing is:",IDC_CHECK_FORCE_INTERLACING,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,74,103,10
+    CONTROL         "Interlaced",IDC_CHECK_FORCED_IS_INTERLACED,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,74,49,10
+    CONTROL         "Top field first",IDC_CHECK_FORCED_IS_TFF,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,215,74,58,10
+    GROUPBOX        " Conforming to ... ",IDC_STATIC,7,108,317,76
+    CONTROL         "Size:",IDC_CHECK_RESIZE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,118,31,10
+    EDITTEXT        IDC_EDIT_WIDTH,63,118,36,14,ES_AUTOHSCROLL
+    LTEXT           "X",IDC_STATIC,107,118,8,9
+    EDITTEXT        IDC_EDIT_HEIGHT,119,118,36,14,ES_AUTOHSCROLL
+    CONTROL         "Picture aspect ratio:",IDC_CHECK_ASPECT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,23,134,81,10
+    EDITTEXT        IDC_EDIT_ASPECTX,120,134,36,14,ES_AUTOHSCROLL
+    LTEXT           "X",IDC_STATIC,164,134,8,9
+    EDITTEXT        IDC_EDIT_ASPECTY,176,134,36,14,ES_AUTOHSCROLL
+    CONTROL         "Change frame type:",IDC_CHECK_USE_INTERLACE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,151,81,10
+    CONTROL         "Interlaced",IDC_CHECK_IS_INTERLACED,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,121,151,49,10
+    CONTROL         "Top field first",IDC_CHECK_IS_TFF,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,151,58,10
+    CONTROL         "Frame duration(100-nanoseconds):",IDC_CHECK_SPEED,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,166,129,10
+    EDITTEXT        IDC_EDIT_DURATION,156,166,64,14,ES_AUTOHSCROLL
+    GROUPBOX        " Common parameters ",IDC_STATIC,7,188,317,78
+    LTEXT           "Resize method:",IDC_STATIC,15,198,50,8
+    COMBOBOX        IDC_COMBO_RESIZE_METHODS,119,198,131,90,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Resize algorithm:",IDC_STATIC,15,214,56,8
+    COMBOBOX        IDC_COMBO_RESIZE_ALGO,119,214,131,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Deinterlace algorithm:",IDC_STATIC,15,230,71,8
+    COMBOBOX        IDC_COMBO_DEINTERLACE_ALGO,119,230,131,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Speed changing algorithm:",IDC_STATIC,15,247,86,8
+    COMBOBOX        IDC_COMBO_SPEED_ALGO,119,247,131,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        " Output formats allowed ",IDC_STATIC,7,301,317,43
+    CONTROL         "VideoInfo2 output types",IDC_CHECK_VIH2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,315,94,10
+    CONTROL         "RGB32",IDC_CHECK_RGB,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,330,37,10
+    CONTROL         "RGB24",IDC_CHECK_RGB24,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,70,330,37,10
+    CONTROL         "YUY2",IDC_CHECK_YUV,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,125,330,33,10
+    CONTROL         "YV12",IDC_CHECK_YV12,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,176,330,32,10
+    CONTROL         "Consider that region is:",IDC_CHECK_FORCE_REGION,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,88,91,10
+    EDITTEXT        IDC_EDIT_FORCE_REGIONL,156,85,36,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_FORCE_REGIONT,196,85,36,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_FORCE_REGIONR,236,85,36,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_FORCE_REGIONB,277,85,36,14,ES_AUTOHSCROLL
+    GROUPBOX        " Input formats allowed ",IDC_STATIC,7,268,317,30
+    CONTROL         "RGB32",IDC_CHECK_IN_RGB32,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,281,37,10
+    CONTROL         "RGB24",IDC_CHECK_IN_RGB24,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,70,281,37,10
+    CONTROL         "YUY2",IDC_CHECK_IN_YUV2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,125,281,33,10
+    CONTROL         "YV12",IDC_CHECK_IN_YV12,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,227,281,32,10
+    CONTROL         "HDYC",IDC_CHECK_IN_HDYC,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,277,281,34,10
+    CONTROL         "UYVY",IDC_CHECK_IN_UYVY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,176,281,33,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_STRING102           "Properties"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

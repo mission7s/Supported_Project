@@ -1,0 +1,12 @@
+;===========================================================================
+;  Copyright (c) 2009  GeminiSoft Co., Ltd.  All Rights Reserved.
+;===========================================================================
+
+LIBRARY	"gsImageOverlay"
+
+EXPORTS 
+    DllMain             PRIVATE
+    DllGetClassObject   PRIVATE
+    DllCanUnloadNow     PRIVATE
+    DllRegisterServer   PRIVATE
+    DllUnregisterServer PRIVATE

@@ -1,0 +1,25 @@
+cd D:\User Data\Git\Supported Project\TransCineon\Win64\Debug
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample"
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -r 29.97 -f cineon_pipe -y -i - -c:v libx264 -b:v 1M TranCineon_output.mp4 
+
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -probesize 10000000 -f rawvideo -video_size 1920:1080 -framerate 30000/1001 -pixel_format rgb24 -i \\.\pipe\cineon_pipe -c:v libx264 -pix_fmt yuv422p -y Encoded.mp4
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -f rawvideo -video_size 2560:1350 -framerate 30000/1001 -i \\.\pipe\cineon_pipe -c:v libx264 -pix_fmt yuv420p -y Encoded.mp4
+
+
+
+
+- success
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -f rawvideo -video_size 2048:872 -framerate 30000/1001 -pixel_format bgra -i \\.\pipe\cineon_pipe -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y Encoded.mp4
+
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -f rawvideo -video_size 1920:1080 -framerate 30000/1001 -pixel_format bgra -i \\.\pipe\cineon_pipe -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y Encoded.mp4

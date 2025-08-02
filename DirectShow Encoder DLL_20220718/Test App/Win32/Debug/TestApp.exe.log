@@ -1,0 +1,1612 @@
+오후 1:58:09 > [TAudioMixer: _1AudioMixer] CREATE
+오후 1:58:09 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:58:09 > [TAudioMixerOutputPin: Mixer OutPin] CREATE
+오후 1:58:10 > TBCEnumMediaTypes.Create
+오후 1:58:10 > TBCEnumMediaTypes.Destroy
+오후 1:58:10 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:58:10 > TBCEnumMediaTypes.Create
+오후 1:58:10 > TBCEnumMediaTypes.Destroy
+오후 1:58:10 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <Audio Input 01>.
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <Input>.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <MPE \ LPC \ InS3>.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+오후 1:58:12 > Object: Mixer InPin, msg: Trying to connect Pins :.
+오후 1:58:12 > Object: Mixer InPin, msg:     <In 3>.
+오후 1:58:12 > Object: Mixer InPin, msg:     <Input>.
+오후 1:58:12 > TBCEnumMediaTypes.Create
+오후 1:58:12 > Object: Mixer InPin, msg: CheckConnect failed.
+오후 1:58:12 > TBCEnumMediaTypes.Destroy
+오후 1:58:12 > Object: Mixer InPin, msg: Failed to agree type.
+FactoryCount: 0, ObjectCount: 5.
+오후 12:59:45 > [TAudioMixer: _1AudioMixer] CREATE
+오후 12:59:45 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 12:59:45 > [TAudioMixerOutputPin: Mixer OutPin] CREATE
+오후 12:59:47 > TBCEnumMediaTypes.Create
+오후 12:59:47 > TBCEnumMediaTypes.Destroy
+오후 12:59:47 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 12:59:47 > TBCEnumMediaTypes.Create
+오후 12:59:47 > TBCEnumMediaTypes.Destroy
+오후 12:59:47 > [TAudioMixerInputPin: Mixer InPin] CREATE
+오후 12:59:55 > Object: Mixer OutPin, msg: Trying to connect Pins :.
+오후 12:59:55 > Object: Mixer OutPin, msg:     <Out 1>.
+오후 12:59:55 > Object: Mixer OutPin, msg:     <Audio Input 01>.
+오후 12:59:55 > Object: Mixer OutPin, msg: Trying media type:.
+오후 12:59:55 > Object: Mixer OutPin, msg:     major type:  {73647561-0000-0010-8000-00AA00389B71}.
+오후 12:59:55 > Object: Mixer OutPin, msg:     sub type  :  {00000000-0000-0000-0000-000000000000}.
+오후 12:59:55 > Object: Mixer OutPin, msg: Major Type: Audio - Sub Type: UnKnown  Format: Unknown.
+오후 12:59:55 > TBCEnumMediaTypes.Create
+오후 12:59:55 > Object: Mixer OutPin, msg: Trying media type:.
+오후 12:59:55 > Object: Mixer OutPin, msg:     major type:  {73647561-0000-0010-8000-00AA00389B71}.
+오후 12:59:55 > Object: Mixer OutPin, msg:     sub type  :  {00000001-0000-0010-8000-00AA00389B71}.
+오후 12:59:55 > Object: Mixer OutPin, msg: Major Type: Audio - Sub Type: PCM Format: WaveFormatEx: PCM, 44100 Hertz, 16 Bits, 2 Channels.
+오후 12:59:55 > TBCEnumMediaTypes.Destroy
+오후 12:59:55 > Object: Mixer OutPin, msg: Connection succeeded.
+오후 12:59:58 > [TPosPassThru: AudioMixer PosPassThru] CREATE
+오후 1:00:03 > Creating thread for output pin
+오후 1:00:03 > ThreadProc, outer loop
+오후 1:00:03 > ThreadProc, outer loop
+오후 1:00:03 > Object: _1AudioMixer, msg: Worker thread initializing.
+오후 1:00:03 > ThreadProc, outer loop
+오후 1:00:03 > ThreadProc, outer loop
+오후 1:00:03 > Object: _1AudioMixer, msg: CMD_RUN received before a CMD_PAUSE???.
+오후 1:00:03 > ThreadProc, outer loop
+오후 1:00:04 > Receive, Stream No: 1, 0, 333750
+오후 1:00:04 > LoadForm, Stream No: 1, 0, 333750
+오후 1:00:04 > Receive, Stream No: 0, 0, 333750
+오후 1:00:04 > LoadForm, Stream No: 0, 0, 333750
+오후 1:00:04 > ProcAudioSample, Stream No: 0, 0, 333750
+오후 1:00:04 > Receive, Stream No: 1, 333750, 667292
+오후 1:00:04 > Receive, Stream No: 1, 333750, 667292
+오후 1:00:04 > Receive, Stream No: 0, 333750, 667292
+오후 1:00:04 > LoadForm, Stream No: 0, 333750, 667292
+오후 1:00:04 > LoadForm, Stream No: 0, 333750, 667292
+오후 1:00:04 > LoadForm, Stream No: 1, 333750, 667292
+오후 1:00:04 > ProcAudioSample, Stream No: 1, 0, 333750
+오후 1:00:05 > Receive, Stream No: 1, 667292, 1001042
+오후 1:00:05 > LoadForm, Stream No: 1, 667292, 1001042
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:05 > Receive, Stream No: 0, 667292, 1001042
+오후 1:00:05 > LoadForm, Stream No: 0, 667292, 1001042
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > ThreadProc, outer loop
+오후 1:00:05 > ThreadProc, Deliver to output
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > Receive, Stream No: 1, 1001042, 1334584
+오후 1:00:05 > LoadForm, Stream No: 1, 1001042, 1334584
+오후 1:00:05 > Receive, Stream No: 1, 1334583, 1668333
+오후 1:00:05 > LoadForm, Stream No: 1, 1334583, 1668333
+오후 1:00:05 > Receive, Stream No: 0, 1001042, 1334584
+오후 1:00:05 > LoadForm, Stream No: 0, 1001042, 1334584
+오후 1:00:05 > LoadForm, Stream No: 0, 1001042, 1334584
+읜� 1:00:05 > Receive, Stream No: 1, 1668333, 2002083
+오후 1:00:05 > LoadForm, Stream No: 1, 1668333, 2002083
+오후 1:00:05 > Receive, Stream No: 1, 2002083, 2335625
+오후 1:00:05 > LoadForm, Stream No: 1, 2002083, 2335625
+오후 1:00:05 > Receive, Stream No: 0, 1334583, 1668333
+오후 1:00:05 > LoadForm, Stream No: 0, 1334583, 1668333
+오후 1:00:05 > Receive, Stream No: 1, 2335625, 2669375
+오후 1:00:05 > Receive, Stream No: 0, 1668333, 2002083
+오후 1:00:05 > LoadForm, Stream No: 0, 1668333, 2002083
+오후 1:00:05 > LoadForm, Stream No: 0, 1668333, 2002083
+읜� 1:00:05 > LoadForm, Stream No: 1, 2335625, 2669375
+오후 1:00:05 > Receive, Stream No: 0, 2002083, 2335625
+오후 1:00:05 > LoadForm, Stream No: 0, 2002083, 2335625
+오후 1:00:05 > Receive, Stream No: 0, 2335625, 2669375
+오후 1:00:05 > LoadForm, Stream No: 0, 2335625, 2669375
+오후 1:00:05 > Receive, Stream No: 0, 2669375, 3002917
+오후 1:00:05 > LoadForm, Stream No: 0, 2669375, 3002917
+오후 1:00:05 > Receive, Stream No: 1, 2669375, 3002917
+오후 1:00:05 > LoadForm, Stream No: 1, 2669375, 3002917
+읜� 1:00:05 > Receive, Stream No: 0, 3002917, 3336667
+오후 1:00:05 > LoadForm, Stream No: 0, 3002917, 3336667
+오후 1:00:05 > LoadForm, Stream No: 0, 3002917, 3336667
+오후 1:00:05 > Receive, Stream No: 0, 3336667, 3670417
+오후 1:00:05 > LoadForm, Stream No: 0, 3336667, 3670417
+오후 1:00:05 > Receive, Stream No: 1, 3002917, 3336667
+오후 1:00:05 > LoadForm, Stream No: 1, 3002917, 3336667
+오후 1:00:05 > Receive, Stream No: 0, 3670417, 4003959
+오후 1:00:05 > Receive, Stream No: 1, 3336667, 3670417
+오후 1:00:05 > LoadForm, Stream No: 1, 3336667, 3670417
+오후 1:00:05 > Receive, Stream No: 1, 3670417, 4003959
+오후 1:00:05 > ThreadProc, outer loop
+오후 1:00:05 > ThreadProc, Deliver to output
+오후 1:00:05 > ThreadProc, Deliver to output
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > ThreadProc, outer loop
+오후 1:00:05 > ThreadProc, Deliver to output
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > ThreadProc, outer loop
+오후 1:00:05 > ThreadProc, Deliver to output
+오후 1:00:05 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:05 > OutputQueue.Receive
+오후 1:00:05 > ProcAudioSample, Stream No: 0, 333750, 667292
+오후 1:00:05 > ProcAudioSample, Stream No: 0, 333750, 667292
+오후 1:00:05 > LoadForm, Stream No: 0, 3670417, 4003959
+오후 1:00:05 > ProcAudioSample, Stream No: 1, 333750, 667292
+오후 1:00:05 > ProcAudioSample, Stream No: 1, 333750, 667292
+오후 1:00:05 > LoadForm, Stream No: 1, 3670417, 4003959
+오후 1:00:05 > Receive, Stream No: 0, 4003958, 4337708
+오후 1:00:05 > Receive, Stream No: 1, 4003958, 4337708
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > OutputQueue.Receive
+o output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 667292, 1001042
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > LoadForm, Stream No: 0, 4003958, 4337708
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 667292, 1001042
+오후 1:00:09 > LoadForm, Stream No: 1, 4003958, 4337708
+오후 1:00:09 > Receive, Stream No: 0, 4337708, 4671250
+
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > Receive, Stream No: 0, 4337708, 4671250
+오후 1:00:09 > Receive, Stream No: 1, 4337708, 4671250
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > OutputQueue.Receive
+ Deliver. Sample:08CD8390
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > LoadForm, Stream No: 0, 4337708, 4671250
+오후 1:00:09 > LoadForm, Stream No: 0, 4337708, 4671250
+cAudioSample, Stream No: 0, 1001042, 1334584
+오후 1:00:09 > Receive, Stream No: 0, 4671250, 5005000
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 1001042, 1334584
+오후 1:00:09 > LoadForm, Stream No: 1, 4337708, 4671250
+오후 1:00:09 > Receive, Stream No: 1, 4671250, 5005000
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 1334583, 1668333
+오후 1:00:09 > LoadForm, Stream No: 0, 4671250, 5005000
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 1334583, 1668333
+오후 1:00:09 > Receive, Stream No: 0, 5005000, 5338750
+오후 1:00:09 > LoadForm, Stream No: 1, 4671250, 5005000
+오후 1:00:09 > Receive, Stream No: 1, 5005000, 5338750
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+ Deliver. Sample:08CD8450
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 1668333, 2002083
+오후 1:00:09 > LoadForm, Stream No: 0, 5005000, 5338750
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 1668333, 2002083
+오후 1:00:09 > LoadForm, Stream No: 1, 5005000, 5338750
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > Receive, Stream No: 1, 5338750, 5672292
+오후 1:00:09 > Receive, Stream No: 1, 5338750, 5672292
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > Receive, Stream No: 0, 5338750, 5672292
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 2002083, 2335625
+오후 1:00:09 > LoadForm, Stream No: 1, 5338750, 5672292
+오후 1:00:09 > Receive, Stream No: 1, 5672292, 6006042
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > LoadForm, Stream No: 0, 5338750, 5672292
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+ Deliver. Sample:08CD8450
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > Receive, Stream No: 0, 5672292, 6006042
+오후 1:00:09 > LoadForm, Stream No: 0, 5672292, 6006042
+eive, Stream No: 0, 5672292, 6006042
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 2335625, 2669375
+tream No: 0, 2335625, 2669375
+ No: 0, 5672292, 6006042
+tream No: 0, 2335625, 2669375
+ No: 0, 5672292오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 2335625, 2669375
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 2335625, 2669375
+오후 1:00:09 > LoadForm, Stream No: 1, 5672292, 6006042
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > Receive, Stream No: 0, 6006042, 6339584
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > Receive, Stream No: 1, 6006042, 6339584
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, outer loop
+liver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 2669375, 3002917
+오후 1:00:09 > LoadForm, Stream No: 0, 6006042, 6339584
+02917
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+utput
+, 6339584
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 2669375, 3002917
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 2669375, 3002917
+오후 1:00:09 > LoadForm, Stream No: 1, 6006042, 6339584
+오후 1:00:09 > Receive, Stream No: 0, 6339583, 6673333
+오후 1:00:09 > Receive, Stream No: 1, 6339583, 6673333
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3002917, 3336667
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3002917, 3336667
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 3002917, 3336667
+오후 1:00:09 > LoadForm, Stream No: 1, 6339583, 6673333
+오후 1:00:09 > Receive, Stream No: 1, 6673333, 7007083
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > LoadForm, Stream No: 0, 6339583, 6673333
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > Receive, Stream No: 0, 6673333, 7007083
+오후 1:00:09 > Receive, Stream No: 0, 6673333, 7007083
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3336667, 3670417
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3336667, 3670417
+오후 1:00:09 > LoadForm, Stream No: 0, 6673333, 7007083
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 3336667, 3670417
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 3336667, 3670417
+오후 1:00:09 > LoadForm, Stream No: 1, 6673333, 7007083
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > Receive, Stream No: 0, 7007083, 7340625
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > Receive, Stream No: 1, 7007083, 7340625
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > OutputQueue.Receive
+ Deliver. Sample:08CD83F0
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3670417, 4003959
+오후 1:00:09 > ProcAudioSample, Stream No: 0, 3670417, 4003959
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > LoadForm, Stream No: 0, 7007083, 7340625
+dForm, Stream No: 0, 7007083, 7340625
+No: 0, 3670417, 4003959
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 3670417, 4003959
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 3670417, 4003959
+오후 1:00:09 > LoadForm, Stream No: 1, 7007083, 7340625
+오후 1:00:09 > Receive, Stream No: 0, 7340625, 7674375
+오후 1:00:09 > Receive, Stream No: 1, 7340625, 7674375
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > LoadForm, Stream No: 0, 7340625, 7674375
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+utput
+오후 1:00:09 > LoadForm, Stream No: 0, 7340625, 7674375
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4003958, 4337708
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4003958, 4337708
+오후 1:00:09 > LoadForm, Stream No: 1, 7340625, 7674375
+오후 1:00:09 > Receive, Stream No: 0, 7674375, 8007917
+오후 1:00:09 > Receive, Stream No: 1, 7674375, 8007917
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > ProcAudioSample, Stream No: 0, 4337708, 4671250
+오후 1:00:09 > ThreadProc, Deliver to output
+00:09 > ProcAudioSample, Stream No: 0, 4337708, 4671250
+오후 1:00:09 > LoadForm, Stream No: 0, 7674375, 8007917
+Stream No: 0, 7674375, 8007917
+er to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4337708, 4671250
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4337708, 4671250
+오후 1:00:09 > LoadForm, Stream No: 1, 7674375, 8007917
+오후 1:00:09 > Receive, Stream No: 0, 8007917, 8341667
+오후 1:00:09 > Receive, Stream No: 1, 8007917, 8341667
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > LoadForm, Stream No: 0, 8007917, 8341667
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > LoadForm, Stream No: 0, 8007917, 8341667
+오후 1:00:09 > LoadForm, Stream No: 0, 8007917, 8341667
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4671250, 5005000
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 4671250, 5005000
+오후 1:00:09 > LoadForm, Stream No: 1, 8007917, 8341667
+오후 1:00:09 > Receive, Stream No: 0, 8341667, 8675417
+오후 1:00:09 > Receive, Stream No: 1, 8341667, 8675417
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > LoadForm, Stream No: 0, 8341667, 8675417
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > LoadForm, Stream No: 0, 8341667, 8675417
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+8341667, 8675417
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 5005000, 5338750
+오후 1:00:09 > ProcAudioSample, Stream No: 1, 5005000, 5338750
+오후 1:00:09 > LoadForm, Stream No: 1, 8341667, 8675417
+오후 1:00:09 > Receive, Stream No: 0, 8675417, 9008959
+오후 1:00:09 > Receive, Stream No: 1, 8675417, 9008959
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:09 > OutputQueue.Receive
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:09 > ThreadProc, Deliver to output
+오후 1:00:09 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 8675417, 9008959
+750, 5672292
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 8675417, 9008959
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 5338750, 5672292
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 5338750, 5672292
+오후 1:00:10 > LoadForm, Stream No: 1, 8675417, 9008959
+오후 1:00:10 > Receive, Stream No: 0, 9008958, 9342708
+오후 1:00:10 > Receive, Stream No: 1, 9008958, 9342708
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 9008958, 9342708
+292, 6006042
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 9008958, 9342708
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 5672292, 6006042
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 5672292, 6006042
+오후 1:00:10 > LoadForm, Stream No: 1, 9008958, 9342708
+오후 1:00:10 > Receive, Stream No: 0, 9342708, 9676250
+오후 1:00:10 > Receive, Stream No: 1, 9342708, 9676250
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 9342708, 9676250
+042, 6339584
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 9342708, 9676250
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 6006042, 6339584
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 6006042, 6339584
+오후 1:00:10 > LoadForm, Stream No: 1, 9342708, 9676250
+오후 1:00:10 > Receive, Stream No: 0, 9676250, 10010000
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 1, 9676250, 10010000
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 9676250, 10010000오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 9676250, 10010000
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 6339583, 6673333
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 6339583, 6673333
+오후 1:00:10 > LoadForm, Stream No: 1, 9676250, 10010000
+오후 1:00:10 > Receive, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 1, 10010000, 10343750
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > ThreadProc, Deliver to output오후 1:00:10 > LoadForm, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > LoadForm, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 6673333, 7007083
+오후 1:00:10 > Receive, Stream No: 0, 10343750, 10677292
+오후 1:00:10 > Receive, Stream No: 1, 10343750, 10677292
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+
+오후 1:00:10 > LoadForm, Stream No: 0, 10343750,오후 1:00:10 > ThreadProc, outer loop
+10343750, 10677292
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 7007083, 7340625
+오후 1:00:10 > LoadForm, Stream No: 1, 10343750, 10677292
+오후 1:00:10 > Receive, Stream No: 0, 10677292, 11011042
+오후 1:00:10 > Receive, Stream No: 0, 10677292, 11011042
+오후 1:00:10 > Receive, Stream No: 1, 10677292, 11011042
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 10677292, 11011042
+5, 7674375
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 10677292, 11011042
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 7340625, 7674375
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 7340625, 7674375
+오후 1:00:10 > LoadForm, Stream No: 1, 10677292, 11011042
+오후 1:00:10 > Receive, Stream No: 0, 11011042, 11344584
+오후 1:00:10 > Receive, Stream No: 1, 11011042, 11344584
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+00:10 > ProcAudioSample, Stream No: 0, 7674375, 8007917
+오후 1:00:10 > LoadForm, Stream No: 0, 1101104오후 1:00:10 > ThreadProc, outer loop
+11011042, 11344584
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 7674375, 8007917
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 7674375, 8007917
+오후 1:00:10 > LoadForm, Stream No: 1, 11011042, 11344584
+오후 1:00:10 > Receive, Stream No: 0, 11344583, 11678333
+오후 1:00:10 > Receive, Stream No: 1, 11344583, 11678333
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 11344583, 11678333오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+utput
+오후 1:00:10 > LoadForm, Stream No: 0, 11344583, 11678333
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8007917, 8341667
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8007917, 8341667
+오후 1:00:10 > LoadForm, Stream No: 1, 11344583, 11678333
+오후 1:00:10 > Receive, Stream No: 0, 11678333, 12012083
+오후 1:00:10 > Receive, Stream No: 1, 11678333, 12012083
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+00:10 > ProcAudioSample, Stream No: 0, 8341667, 8675417
+오후 1:00:10 > LoadForm, Stream No: 0, 11678333, 12012083
+Stream No: 0, 11678333, 12012083
+ to output
+오후 1:00:10 > ThreadProc, outer loop
+utput
+00:10 > ProcAudioSample, Stream No: 0, 8341667, 8675417
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 0, 12012083, 12345625
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8341667, 8675417
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8341667, 8675417
+오후 1:00:10 > LoadForm, Stream No: 1, 11678333, 12012083
+오후 1:00:10 > Receive, Stream No: 1, 12012083, 12345625
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 12012083, 12345625오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+utput
+오후 1:00:10 > LoadForm, Stream No: 0, 12012083, 12345625
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8675417, 9008959
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 8675417, 9008959
+오후 1:00:10 > LoadForm, Stream No: 1, 12012083, 12345625
+오후 1:00:10 > Receive, Stream No: 0, 12345625, 12679375
+오후 1:00:10 > Receive, Stream No: 1, 12345625, 12679375
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 12345625, 12679375
+오후 1:00:10 > ThreadProc, Deliver to output오후 1:00:10 > LoadForm, Stream No: 0, 12345625, 12679375
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+12345625, 12679375
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 9008958, 9342708
+오후 1:00:10 > Receive, Stream No: 0, 12679375, 13012917
+오후 1:00:10 > Receive, Stream No: 0, 12679375, 13012917
+2708
+오후 1:00:10 > LoadForm, Stream No: 1, 12345625, 12679375
+오후 1:00:10 > Receive, Stream No: 1, 12679375, 13012917
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 12679375, 13012917
+오후 1:00:10 > LoadForm, Stream No: 0, 12679375, 13012917
+오후 1:00:10 > ThreadProc, Deliver to output오후 1:00:10 > LoadForm, Stream No: 0, 12679375, 13012917
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 0, 13012917, 13346667
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 9342708, 9676250
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 9342708, 9676250
+오후 1:00:10 > LoadForm, Stream No: 1, 12679375, 13012917
+오후 1:00:10 > Receive, Stream No: 1, 13012917, 13346667
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 13012917, 13346667
+오후 1:00:10 > LoadForm, Stream No: 0, 13012917, 13346667
+오후 1:00:10 > ThreadProc, Deliver to output오후 1:00:10 > LoadForm, Stream No: 0, 13012917, 13346667
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > Receive, Stream No: 0, 13346667, 13680417
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 9676250, 10010000
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 9676250, 10010000
+오후 1:00:10 > LoadForm, Stream No: 1, 13012917, 13346667
+오후 1:00:10 > Receive, Stream No: 1, 13346667, 13680417
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+ Deliver. Sample:08CD83F0
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver t오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > ProcAudioSample, Stream No: 0, 10010000, 10343750
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 10010000, 10343750
+오후 1:00:10 > LoadForm, Stream No: 1, 13346667, 13680417
+오후 1:00:10 > Receive, Stream No: 1, 13680417, 14013959
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 13346667, 13680417
+오후 1:00:10 > Receive, Stream No: 0, 13680417, 14013959
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 13680417, 14013959
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+utput
+오후 1:00:10 > LoadForm, Stream No: 0, 13680417, 14013959
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 10343750, 10677292
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 10343750, 10677292
+오후 1:00:10 > LoadForm, Stream No: 1, 13680417, 14013959
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+00:10 > Receive, Stream No: 0, 14013958, 14347708
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > Receive, Stream No: 1, 14013958, 14347708
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+ Deliver. Sample:08CD83F0
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ProcAudioSample, Stream No: 0, 10677292, 11011042
+오후 1:00:10 > LoadForm, Stream No: 0, 14013958, 14347708
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 10677292, 11011042
+오후 1:00:10 > LoadForm, Stream No: 1, 14013958, 14347708
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 1, 14347708, 14681250
+오후 1:00:10 > Receive, Stream No: 0, 14347708, 14681250
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+ Deliver. Sample:08CD8450
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 14347708, 14681250
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+utput
+오후 1:00:10 > LoadForm, Stream No: 0, 14347708, 14681250
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 11011042, 11344584
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 11011042, 11344584
+오후 1:00:10 > LoadForm, Stream No: 1, 14347708, 14681250
+오후 1:00:10 > Receive, Stream No: 1, 14681250, 15015000
+오후 1:00:10 > Receive, Stream No: 0, 14681250, 15015000
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 0, 11344583, 11678333
+오후 1:00:10 > LoadForm, Stream No: 0, 14681250, 15015000
+78333
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+14681250, 15015000
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 11344583, 11678333
+오후 1:00:10 > LoadForm, Stream No: 1, 14681250, 15015000
+오후 1:00:10 > Receive, Stream No: 0, 15015000, 15348750
+오후 1:00:10 > Receive, Stream No: 1, 15015000, 15348750
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 0, 11678333, 12012083
+오후 1:00:10 > LoadForm, Stream No: 0, 15015000, 15348750
+12083
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+15015000, 15348750
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 11678333, 12012083
+오후 1:00:10 > Receive, Stream No: 0, 15348750, 15682292
+오후 1:00:10 > Receive, Stream No: 0, 15348750, 15682292
+오후 1:00:10 > Receive, Stream No: 1, 15348750, 15682292
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD83F0
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8450
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+00:10 > ProcAudioSample, Stream No: 0, 12012083, 12345625
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 15348750, 15682292
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 12012083, 12345625
+오후 1:00:10 > ProcAudioSample, Stream No: 1, 12012083, 12345625
+오후 1:00:10 > LoadForm, Stream No: 1, 15348750, 15682292
+오후 1:00:10 > Receive, Stream No: 0, 15682292, 16016042
+오후 1:00:10 > Receive, Stream No: 1, 15682292, 16016042
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > TAudioMixerOutputPin, Deliver. Sample:08CD8390
+오후 1:00:10 > OutputQueue.Receive
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > LoadForm, Stream No: 0, 15682292, 16016042
+오후 1:00:10 > LoadForm, Stream No: 0, 15682292, 16016042
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > LoadForm, Stream No: 0, 15682292, 16016042
+오후 1:00:10 > ThreadProc, Deliver to output
+오후 1:00:10 > ThreadProc, outer loop
+오후 1:00:10 > Receive, Stream No: 0, 16016042, 16349584

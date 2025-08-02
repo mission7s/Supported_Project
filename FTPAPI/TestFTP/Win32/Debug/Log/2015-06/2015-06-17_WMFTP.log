@@ -1,0 +1,3337 @@
+[2015-06-17 오후 5:37:16] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:37:16] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:37:16] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:37:16] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:37:16] [Socket 600] USER aaa
+[2015-06-17 오후 5:37:16] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:37:16] [Socket 600] PASS aaa
+[2015-06-17 오후 5:37:16] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 5:37:16] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:37:16] Local IP = 10.160.77.201, Port = 11731
+[2015-06-17 오후 5:37:16] [Socket 600] SYST
+[2015-06-17 오후 5:37:16] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 5:37:16] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:37:16] Local IP = 10.160.77.201, Port = 11731
+[2015-06-17 오후 5:37:16] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 5:37:16] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 5:37:16] [Socket 600] 200 directory changed
+[2015-06-17 오후 5:37:16] [Socket 600] TYPE A
+[2015-06-17 오후 5:37:16] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:37:16] [Socket 600] PASV
+[2015-06-17 오후 5:37:16] [Socket 600] 227 Entering Passive Mode (10,160,114,132,100,4).
+[2015-06-17 오후 5:37:16] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:37:16] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:37:16] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:16] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:37:16] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:16] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:37:16] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:37:16] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:37 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:37:16] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:16] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:16] [Socket 600] 213 230766472
+[2015-06-17 오후 5:37:16] Server FileSize = 0
+[2015-06-17 오후 5:37:16] [Socket 600] TYPE I
+[2015-06-17 오후 5:37:16] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:37:16] [Socket 600] PASV
+[2015-06-17 오후 5:37:16] [Socket 600] 227 Entering Passive Mode (10,160,114,132,100,5).
+[2015-06-17 오후 5:37:16] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:37:16] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:37:16] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:16] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:37:16] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:37:21] [Socket 600] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:37:21] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 0, CopySize = 226396256
+[2015-06-17 오후 5:37:21] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:37:21] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:38:25] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:38:25] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:38:25] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:38:25] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:38:25] [Socket 596] USER aaa
+[2015-06-17 오후 5:38:25] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:38:25] [Socket 596] PASS aaa
+[2015-06-17 오후 5:38:25] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:38:25] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:38:25] Local IP = 10.160.77.201, Port = 15571
+[2015-06-17 오후 5:38:25] [Socket 596] SYST
+[2015-06-17 오후 5:38:25] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:38:25] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:38:25] Local IP = 10.160.77.201, Port = 15571
+[2015-06-17 오후 5:38:25] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:38:25] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:38:25] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:38:25] [Socket 596] TYPE A
+[2015-06-17 오후 5:38:25] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:38:25] [Socket 596] PASV
+[2015-06-17 오후 5:38:25] [Socket 596] 227 Entering Passive Mode (10,160,114,132,111,78).
+
+[2015-06-17 오후 5:38:25] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:38:25] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:38:25] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:25] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:38:25] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:25] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:38:25] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:38:25] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:38 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:38:25] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:25] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:25] [Socket 596] 213 230766472
+[2015-06-17 오후 5:38:25] Server FileSize = 0
+[2015-06-17 오후 5:38:25] [Socket 596] TYPE I
+[2015-06-17 오후 5:38:25] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:38:25] [Socket 596] PASV
+[2015-06-17 오후 5:38:25] [Socket 596] 227 Entering Passive Mode (10,160,114,132,111,79).
+
+[2015-06-17 오후 5:38:25] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:38:25] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:38:25] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:25] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:38:25] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:38:30] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:38:30] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 0, CopySize = 226396256
+[2015-06-17 오후 5:38:30] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:38:30] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:03] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:03] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:03] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:03] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:39:03] [Socket 600] USER aaa
+[2015-06-17 오후 5:39:03] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:39:03] [Socket 600] PASS aaa
+[2015-06-17 오후 5:39:03] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 5:39:03] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:03] Local IP = 10.160.77.201, Port = 17363
+[2015-06-17 오후 5:39:03] [Socket 600] SYST
+[2015-06-17 오후 5:39:03] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 5:39:03] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:03] Local IP = 10.160.77.201, Port = 17363
+[2015-06-17 오후 5:39:03] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 5:39:03] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 5:39:03] [Socket 600] 200 directory changed
+[2015-06-17 오후 5:39:03] [Socket 600] TYPE A
+[2015-06-17 오후 5:39:03] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:39:03] [Socket 600] PASV
+[2015-06-17 오후 5:39:03] [Socket 600] 227 Entering Passive Mode (10,160,114,132,88,15).
+[2015-06-17 오후 5:39:03] [socket] [Socket 628] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:03] [WSAAsyncSelect] [Socket 628] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:03] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:03] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:39:03] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:03] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:39:03] [closesocket] [Socket 628] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:03] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:39 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:39:03] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:03] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:03] [Socket 600] 213 230766472
+[2015-06-17 오후 5:39:03] Server FileSize = 0
+[2015-06-17 오후 5:39:03] [Socket 600] TYPE I
+[2015-06-17 오후 5:39:03] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:39:03] [Socket 600] PASV
+[2015-06-17 오후 5:39:03] [Socket 600] 227 Entering Passive Mode (10,160,114,132,88,16).
+[2015-06-17 오후 5:39:03] [socket] [Socket 628] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:03] [WSAAsyncSelect] [Socket 628] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:03] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:03] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:39:03] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:07] [Socket 600] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:39:07] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 0, CopySize = 226396256
+[2015-06-17 오후 5:39:07] [closesocket] [Socket 628] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:07] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:38] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:38] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:38] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:38] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:39:38] [Socket 596] USER aaa
+[2015-06-17 오후 5:39:38] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:39:38] [Socket 596] PASS aaa
+[2015-06-17 오후 5:39:38] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:39:38] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:38] Local IP = 10.160.77.201, Port = 20179
+[2015-06-17 오후 5:39:38] [Socket 596] SYST
+[2015-06-17 오후 5:39:38] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:39:38] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:38] Local IP = 10.160.77.201, Port = 20179
+[2015-06-17 오후 5:39:38] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:39:38] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:39:38] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:39:38] [Socket 596] TYPE A
+[2015-06-17 오후 5:39:38] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:39:38] [Socket 596] PASV
+[2015-06-17 오후 5:39:38] [Socket 596] 227 Entering Passive Mode (10,160,114,132,52,206).
+
+[2015-06-17 오후 5:39:38] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:38] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:38] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:38] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:39:38] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:38] [recv] [Socket 636] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:39:38] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:39:38] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:38] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:39 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:39:38] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:38] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:38] [Socket 596] 213 230766472
+[2015-06-17 오후 5:39:44] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:44] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:44] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:44] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:39:44] [Socket 600] USER aaa
+[2015-06-17 오후 5:39:44] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:39:44] [Socket 600] PASS aaa
+[2015-06-17 오후 5:39:44] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 5:39:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:44] Local IP = 10.160.77.201, Port = 20691
+[2015-06-17 오후 5:39:44] [Socket 600] SYST
+[2015-06-17 오후 5:39:44] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 5:39:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:39:44] Local IP = 10.160.77.201, Port = 20691
+[2015-06-17 오후 5:39:44] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 5:39:44] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 5:39:44] [Socket 600] 200 directory changed
+[2015-06-17 오후 5:39:44] [Socket 600] TYPE A
+[2015-06-17 오후 5:39:44] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:39:44] [Socket 600] PASV
+[2015-06-17 오후 5:39:44] [Socket 600] 227 Entering Passive Mode (10,160,114,132,76,37).
+[2015-06-17 오후 5:39:44] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:39:44] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:39:44] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:44] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:39:44] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:44] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:39:44] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:39:44] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:39 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:39:44] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:44] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:39:44] [Socket 600] 213 230766472
+[2015-06-17 오후 5:40:01] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:01] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:02] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:02] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:40:02] [Socket 604] USER aaa
+[2015-06-17 오후 5:40:02] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:40:02] [Socket 604] PASS aaa
+[2015-06-17 오후 5:40:02] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 5:40:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:02] Local IP = 10.160.77.201, Port = 21715
+[2015-06-17 오후 5:40:02] [Socket 604] SYST
+[2015-06-17 오후 5:40:02] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 5:40:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:02] Local IP = 10.160.77.201, Port = 21715
+[2015-06-17 오후 5:40:02] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 5:40:02] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 5:40:02] [Socket 604] 200 directory changed
+[2015-06-17 오후 5:40:02] [Socket 604] TYPE A
+[2015-06-17 오후 5:40:02] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:40:02] [Socket 604] PASV
+[2015-06-17 오후 5:40:02] [Socket 604] 227 Entering Passive Mode (10,160,114,132,60,73).
+[2015-06-17 오후 5:40:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:02] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:02] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:40:02] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:02] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:40:02] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:40:02] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:40 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:40:02] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:02] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:02] [Socket 604] 213 230766472
+[2015-06-17 오후 5:40:29] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:29] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:29] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:29] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:40:29] [Socket 596] USER aaa
+[2015-06-17 오후 5:40:29] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:40:29] [Socket 596] PASS aaa
+[2015-06-17 오후 5:40:29] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:40:29] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:29] Local IP = 10.160.77.201, Port = 23507
+[2015-06-17 오후 5:40:29] [Socket 596] SYST
+[2015-06-17 오후 5:40:29] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:40:29] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:29] Local IP = 10.160.77.201, Port = 23507
+[2015-06-17 오후 5:40:29] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:40:29] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:40:29] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:40:29] [Socket 596] TYPE A
+[2015-06-17 오후 5:40:29] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:40:29] [Socket 596] PASV
+[2015-06-17 오후 5:40:29] [Socket 596] 227 Entering Passive Mode (10,160,114,132,80,4).
+
+[2015-06-17 오후 5:40:29] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:29] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:29] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:29] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:40:29] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:29] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:40:29] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:40:29] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:40 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:40:29] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:29] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:29] [Socket 596] 213 230766472
+[2015-06-17 오후 5:40:33] Server FileSize = 230766472
+[2015-06-17 오후 5:40:33] [Socket 596] TYPE I
+[2015-06-17 오후 5:40:33] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:40:33] [Socket 596] PASV
+[2015-06-17 오후 5:40:33] [Socket 596] 227 Entering Passive Mode (10,160,114,132,80,5).
+
+[2015-06-17 오후 5:40:33] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:33] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:33] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:33] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:40:33] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:37] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:40:37] [Error] Download Failed, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:37] [Error] Transmit Size : 226396256/230766472
+[2015-06-17 오후 5:40:37] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:40:37] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:40:57] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:57] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:57] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:57] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:40:57] [Socket 596] USER aaa
+[2015-06-17 오후 5:40:57] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:40:57] [Socket 596] PASS aaa
+[2015-06-17 오후 5:40:57] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:40:57] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:57] Local IP = 10.160.77.201, Port = 25299
+[2015-06-17 오후 5:40:57] [Socket 596] SYST
+[2015-06-17 오후 5:40:57] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:40:57] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:40:57] Local IP = 10.160.77.201, Port = 25299
+[2015-06-17 오후 5:40:57] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:40:57] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:40:57] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:40:57] [Socket 596] TYPE A
+[2015-06-17 오후 5:40:57] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:40:57] [Socket 596] PASV
+[2015-06-17 오후 5:40:57] [Socket 596] 227 Entering Passive Mode (10,160,114,132,103,87).
+
+[2015-06-17 오후 5:40:57] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:57] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:57] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:57] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:40:57] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:57] [recv] [Socket 648] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:40:57] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:40:57] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:40:57] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:41 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:40:57] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:57] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:57] [Socket 596] 213 230766472
+[2015-06-17 오후 5:40:57] Server FileSize = 230766472
+[2015-06-17 오후 5:40:57] [Socket 596] TYPE I
+[2015-06-17 오후 5:40:57] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:40:57] [Socket 596] PASV
+[2015-06-17 오후 5:40:57] [Socket 596] 227 Entering Passive Mode (10,160,114,132,103,88).
+
+[2015-06-17 오후 5:40:57] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:40:57] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:40:57] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:40:57] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:40:57] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:41:02] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:41:02] [Error] Download Failed, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:41:02] [Error] Transmit Size : 226396256/230766472
+[2015-06-17 오후 5:41:02] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:41:02] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:47:28] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:47:28] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:47:49] [Error] [FD_CONNECT] [Socket 596] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 5:47:49] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:47:49] [Error] [closesocket] [Socket 596] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:53:24] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:24] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:24] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:24] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:53:24] [Socket 604] USER aaa
+[2015-06-17 오후 5:53:24] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:53:24] [Socket 604] PASS aaa
+[2015-06-17 오후 5:53:24] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 5:53:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:24] Local IP = 10.160.77.201, Port = 41428
+[2015-06-17 오후 5:53:24] [Socket 604] SYST
+[2015-06-17 오후 5:53:24] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 5:53:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:24] Local IP = 10.160.77.201, Port = 41428
+[2015-06-17 오후 5:53:24] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 5:53:24] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 5:53:24] [Socket 604] 200 directory changed
+[2015-06-17 오후 5:53:24] [Socket 604] TYPE A
+[2015-06-17 오후 5:53:24] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:53:24] [Socket 604] PASV
+[2015-06-17 오후 5:53:24] [Socket 604] 227 Entering Passive Mode (10,160,114,132,101,218).
+[2015-06-17 오후 5:53:24] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:24] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:24] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:24] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:53:24] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:25] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:53:25] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:53:25] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:53 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:53:25] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:25] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:25] [Socket 604] 213 230766472
+[2015-06-17 오후 5:53:25] Server FileSize = 230766472
+[2015-06-17 오후 5:53:25] [Socket 604] TYPE I
+[2015-06-17 오후 5:53:25] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:53:25] [Socket 604] PASV
+[2015-06-17 오후 5:53:25] [Socket 604] 227 Entering Passive Mode (10,160,114,132,101,219).
+[2015-06-17 오후 5:53:25] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:25] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:25] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:25] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:53:25] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:29] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:53:29] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 5:53:29] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:53:29] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:53:32] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:32] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:32] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:32] [Socket 640] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:53:32] [Socket 640] USER aaa
+[2015-06-17 오후 5:53:47] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:47] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:48] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:48] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:53:48] [Socket 604] USER aaa
+[2015-06-17 오후 5:53:48] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:53:48] [Socket 604] PASS aaa
+[2015-06-17 오후 5:53:48] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 5:53:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:48] Local IP = 10.160.77.201, Port = 49620
+[2015-06-17 오후 5:53:48] [Socket 604] SYST
+[2015-06-17 오후 5:53:48] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 5:53:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:53:48] Local IP = 10.160.77.201, Port = 49620
+[2015-06-17 오후 5:53:48] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 5:53:48] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 5:53:48] [Socket 604] 200 directory changed
+[2015-06-17 오후 5:53:48] [Socket 604] TYPE A
+[2015-06-17 오후 5:53:48] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:53:48] [Socket 604] PASV
+[2015-06-17 오후 5:53:48] [Socket 604] 227 Entering Passive Mode (10,160,114,132,107,51).
+
+[2015-06-17 오후 5:53:48] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:48] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:48] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:48] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:53:48] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:48] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:53:48] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:53:48] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:53 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:53:48] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:48] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:48] [Socket 604] 213 230766472
+[2015-06-17 오후 5:53:48] Server FileSize = 230766472
+[2015-06-17 오후 5:53:48] [Socket 604] TYPE I
+[2015-06-17 오후 5:53:48] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:53:48] [Socket 604] PASV
+[2015-06-17 오후 5:53:48] [Socket 604] 227 Entering Passive Mode (10,160,114,132,107,52).
+
+[2015-06-17 오후 5:53:48] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:53:48] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:53:48] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:48] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:53:48] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:53:53] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 5:53:53] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 5:53:53] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:53:53] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:54:34] [socket] [Socket 628] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:54:34] [WSAAsyncSelect] [Socket 628] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:54:39] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:54:42] [Socket 628] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:54:42] [Socket 628] USER aaa
+[2015-06-17 오후 5:54:43] [Socket 628] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:54:43] [Socket 628] PASS aaa
+[2015-06-17 오후 5:54:44] [Socket 628] 230-logon successful
+230 ==========================
+
+[2015-06-17 오후 5:54:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:54:44] Local IP = 10.160.77.201, Port = 60116
+[2015-06-17 오후 5:54:44] [Socket 628] SYST
+[2015-06-17 오후 5:54:44] [Socket 628] 215 UNIX Type: L8
+[2015-06-17 오후 5:54:44] [Socket 628] CWD /MXFXD
+[2015-06-17 오후 5:54:45] [Socket 628] 200 directory changed
+[2015-06-17 오후 5:54:45] [Socket 628] TYPE A
+[2015-06-17 오후 5:54:45] [Socket 628] 200 TYPE command successful
+[2015-06-17 오후 5:54:45] [Socket 628] PASV
+[2015-06-17 오후 5:54:45] [Socket 628] 227 Entering Passive Mode (10,160,114,132,117,197).
+[2015-06-17 오후 5:54:45] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:54:45] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:54:45] [Socket 628] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:54:46] [Socket 628] 150 Opening ASCII mode data connection
+226 LIST Transfer Complete
+
+[2015-06-17 오후 5:54:46] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:54:46] [recv] [Socket 648] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:54:55] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:54:55] [Error] [closesocket] [Socket 648] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:54:55] [closesocket] [Socket 628] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:09] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:09] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:09] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:09] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:55:09] [Socket 596] USER aaa
+[2015-06-17 오후 5:55:09] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:55:09] [Socket 596] PASS aaa
+[2015-06-17 오후 5:55:09] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:55:09] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:09] Local IP = 10.160.77.201, Port = 1749
+[2015-06-17 오후 5:55:09] [Socket 596] SYST
+[2015-06-17 오후 5:55:09] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:55:09] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:09] Local IP = 10.160.77.201, Port = 1749
+[2015-06-17 오후 5:55:09] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:55:09] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:55:09] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:55:09] [Socket 596] TYPE A
+[2015-06-17 오후 5:55:09] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:55:09] [Socket 596] PASV
+[2015-06-17 오후 5:55:09] [Socket 596] 227 Entering Passive Mode (10,160,114,132,82,39).
+[2015-06-17 오후 5:55:09] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:09] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:09] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:09] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:55:09] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:10] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:55:10] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:10] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:55 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:55:10] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:10] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:10] [Socket 596] 213 230766472
+[2015-06-17 오후 5:55:10] Server FileSize = 230766472
+[2015-06-17 오후 5:55:10] [Socket 596] TYPE I
+[2015-06-17 오후 5:55:10] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:55:10] [Socket 596] PASV
+[2015-06-17 오후 5:55:10] [Socket 596] 227 Entering Passive Mode (10,160,114,132,82,40).
+[2015-06-17 오후 5:55:10] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:10] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:10] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:10] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:55:10] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:11] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:11] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:55:11] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:23] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:23] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:23] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:23] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:55:23] [Socket 596] USER aaa
+[2015-06-17 오후 5:55:23] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:55:23] [Socket 596] PASS aaa
+[2015-06-17 오후 5:55:23] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:55:23] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:23] Local IP = 10.160.77.201, Port = 5077
+[2015-06-17 오후 5:55:23] [Socket 596] SYST
+[2015-06-17 오후 5:55:23] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:55:23] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:55:23] Local IP = 10.160.77.201, Port = 5077
+[2015-06-17 오후 5:55:23] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:55:23] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:55:23] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:55:23] [Socket 596] TYPE A
+[2015-06-17 오후 5:55:23] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:55:23] [Socket 596] PASV
+[2015-06-17 오후 5:55:23] [Socket 596] 227 Entering Passive Mode (10,160,114,132,50,84).
+[2015-06-17 오후 5:55:23] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:23] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:23] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:23] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:55:23] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:23] [recv] [Socket 644] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:55:23] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:55:23] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:23] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:55 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:55:23] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:23] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:23] [Socket 596] 213 230766472
+[2015-06-17 오후 5:55:23] Server FileSize = 230766472
+[2015-06-17 오후 5:55:23] [Socket 596] TYPE I
+[2015-06-17 오후 5:55:23] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:55:23] [Socket 596] PASV
+[2015-06-17 오후 5:55:23] [Socket 596] 227 Entering Passive Mode (10,160,114,132,50,85).
+[2015-06-17 오후 5:55:23] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:23] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:55:23] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:23] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:55:23] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:55:29] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:29] [Error] [closesocket] [Socket 644] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:55:29] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:55:53] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:55:53] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:00] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:00] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:56:00] [Socket 596] USER aaa
+[2015-06-17 오후 5:56:00] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:56:00] [Socket 596] PASS aaa
+[2015-06-17 오후 5:56:00] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:56:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:00] Local IP = 10.160.77.201, Port = 13525
+[2015-06-17 오후 5:56:00] [Socket 596] SYST
+[2015-06-17 오후 5:56:00] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:56:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:00] Local IP = 10.160.77.201, Port = 13525
+[2015-06-17 오후 5:56:00] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:56:00] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:56:00] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:56:00] [Socket 596] TYPE A
+[2015-06-17 오후 5:56:00] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:56:00] [Socket 596] PASV
+[2015-06-17 오후 5:56:00] [Socket 596] 227 Entering Passive Mode (10,160,114,132,109,155).
+[2015-06-17 오후 5:56:00] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:00] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:00] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:00] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:56:00] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:00] [recv] [Socket 636] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:56:01] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:56:01] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:01] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:56 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:56:01] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:01] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:01] [Socket 596] 213 230766472
+[2015-06-17 오후 5:56:01] Server FileSize = 230766472
+[2015-06-17 오후 5:56:01] [Socket 596] TYPE I
+[2015-06-17 오후 5:56:01] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:56:01] [Socket 596] PASV
+[2015-06-17 오후 5:56:01] [Socket 596] 227 Entering Passive Mode (10,160,114,132,109,156).
+[2015-06-17 오후 5:56:01] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:01] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:01] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:01] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:56:01] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:05] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:05] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:56:05] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:24] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:24] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:24] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:24] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:56:24] [Socket 600] USER aaa
+[2015-06-17 오후 5:56:24] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:56:24] [Socket 600] PASS aaa
+[2015-06-17 오후 5:56:24] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 5:56:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:24] Local IP = 10.160.77.201, Port = 17621
+[2015-06-17 오후 5:56:24] [Socket 600] SYST
+[2015-06-17 오후 5:56:24] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 5:56:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:24] Local IP = 10.160.77.201, Port = 17621
+[2015-06-17 오후 5:56:24] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 5:56:24] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 5:56:24] [Socket 600] 200 directory changed
+[2015-06-17 오후 5:56:24] [Socket 600] TYPE A
+[2015-06-17 오후 5:56:24] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:56:24] [Socket 600] PASV
+[2015-06-17 오후 5:56:24] [Socket 600] 227 Entering Passive Mode (10,160,114,132,115,97).
+
+[2015-06-17 오후 5:56:24] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:24] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:24] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:24] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:56:24] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:24] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:56:24] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:24] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:56 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:56:24] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:24] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:24] [Socket 600] 213 230766472
+[2015-06-17 오후 5:56:24] Server FileSize = 230766472
+[2015-06-17 오후 5:56:24] [Socket 600] TYPE I
+[2015-06-17 오후 5:56:24] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:56:24] [Socket 600] PASV
+[2015-06-17 오후 5:56:24] [Socket 600] 227 Entering Passive Mode (10,160,114,132,115,98).
+
+[2015-06-17 오후 5:56:24] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:24] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:24] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:24] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:56:24] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:25] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:25] [Error] [closesocket] [Socket 632] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:56:25] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:52] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:52] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:52] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:52] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:56:52] [Socket 604] USER aaa
+[2015-06-17 오후 5:56:52] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:56:52] [Socket 604] PASS aaa
+[2015-06-17 오후 5:56:52] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 5:56:52] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:52] Local IP = 10.160.77.201, Port = 23509
+[2015-06-17 오후 5:56:52] [Socket 604] SYST
+[2015-06-17 오후 5:56:52] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 5:56:52] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:56:52] Local IP = 10.160.77.201, Port = 23509
+[2015-06-17 오후 5:56:52] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 5:56:52] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 5:56:52] [Socket 604] 200 directory changed
+[2015-06-17 오후 5:56:52] [Socket 604] TYPE A
+[2015-06-17 오후 5:56:52] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:56:52] [Socket 604] PASV
+[2015-06-17 오후 5:56:52] [Socket 604] 227 Entering Passive Mode (10,160,114,132,53,112).
+
+[2015-06-17 오후 5:56:52] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:52] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:52] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:52] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:56:52] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:52] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:56:52] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:52] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:57 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:56:52] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:52] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:52] [Socket 604] 213 230766472
+[2015-06-17 오후 5:56:52] Server FileSize = 230766472
+[2015-06-17 오후 5:56:52] [Socket 604] TYPE I
+[2015-06-17 오후 5:56:52] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:56:52] [Socket 604] PASV
+[2015-06-17 오후 5:56:52] [Socket 604] 227 Entering Passive Mode (10,160,114,132,53,113).
+
+[2015-06-17 오후 5:56:52] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:56:52] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:56:52] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:52] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:56:52] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:56:53] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:56:53] [Error] [closesocket] [Socket 640] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:56:53] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:18] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:18] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:18] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:18] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:57:18] [Socket 600] USER aaa
+[2015-06-17 오후 5:57:18] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:57:18] [Socket 600] PASS aaa
+[2015-06-17 오후 5:57:18] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 5:57:18] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:18] Local IP = 10.160.77.201, Port = 29653
+[2015-06-17 오후 5:57:18] [Socket 600] SYST
+[2015-06-17 오후 5:57:18] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 5:57:18] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:18] Local IP = 10.160.77.201, Port = 29653
+[2015-06-17 오후 5:57:18] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 5:57:18] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 5:57:18] [Socket 600] 200 directory changed
+[2015-06-17 오후 5:57:18] [Socket 600] TYPE A
+[2015-06-17 오후 5:57:18] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:57:18] [Socket 600] PASV
+[2015-06-17 오후 5:57:18] [Socket 600] 227 Entering Passive Mode (10,160,114,132,71,8).
+
+[2015-06-17 오후 5:57:18] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:18] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:18] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:18] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:57:18] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:19] [recv] [Socket 632] Receive 데이타가 없습니다.
+[2015-06-17 오후 5:57:19] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:57:19] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:19] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:57 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:57:19] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:19] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:19] [Socket 600] 213 230766472
+[2015-06-17 오후 5:57:19] Server FileSize = 230766472
+[2015-06-17 오후 5:57:19] [Socket 600] TYPE I
+[2015-06-17 오후 5:57:19] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 5:57:19] [Socket 600] PASV
+[2015-06-17 오후 5:57:19] [Socket 600] 227 Entering Passive Mode (10,160,114,132,71,9).
+
+[2015-06-17 오후 5:57:19] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:19] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:19] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:19] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:57:19] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:20] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:20] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:57:20] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:44] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:44] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:44] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:44] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:57:44] [Socket 596] USER aaa
+[2015-06-17 오후 5:57:44] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:57:44] [Socket 596] PASS aaa
+[2015-06-17 오후 5:57:44] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:57:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:44] Local IP = 10.160.77.201, Port = 34261
+[2015-06-17 오후 5:57:44] [Socket 596] SYST
+[2015-06-17 오후 5:57:44] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:57:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:57:44] Local IP = 10.160.77.201, Port = 34261
+[2015-06-17 오후 5:57:44] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:57:44] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:57:44] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:57:44] [Socket 596] TYPE A
+[2015-06-17 오후 5:57:44] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:57:44] [Socket 596] PASV
+[2015-06-17 오후 5:57:44] [Socket 596] 227 Entering Passive Mode (10,160,114,132,86,127).
+
+[2015-06-17 오후 5:57:44] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:44] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:44] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:44] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:57:44] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:45] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:57:45] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:45] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:57 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:57:45] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:45] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:45] [Socket 596] 213 230766472
+[2015-06-17 오후 5:57:45] Server FileSize = 230766472
+[2015-06-17 오후 5:57:45] [Socket 596] TYPE I
+[2015-06-17 오후 5:57:45] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:57:45] [Socket 596] PASV
+[2015-06-17 오후 5:57:45] [Socket 596] 227 Entering Passive Mode (10,160,114,132,86,128).
+
+[2015-06-17 오후 5:57:45] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:57:45] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:57:45] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:45] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:57:45] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:57:47] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:57:47] [Error] [closesocket] [Socket 644] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:57:47] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:02] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:02] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:02] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:02] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:59:02] [Socket 596] USER aaa
+[2015-06-17 오후 5:59:02] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:59:02] [Socket 596] PASS aaa
+[2015-06-17 오후 5:59:02] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 5:59:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:02] Local IP = 10.160.77.201, Port = 39381
+[2015-06-17 오후 5:59:02] [Socket 596] SYST
+[2015-06-17 오후 5:59:02] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 5:59:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:02] Local IP = 10.160.77.201, Port = 39381
+[2015-06-17 오후 5:59:03] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 5:59:03] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 5:59:03] [Socket 596] 200 directory changed
+[2015-06-17 오후 5:59:03] [Socket 596] TYPE A
+[2015-06-17 오후 5:59:03] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:59:03] [Socket 596] PASV
+[2015-06-17 오후 5:59:03] [Socket 596] 227 Entering Passive Mode (10,160,114,132,47,236).
+
+[2015-06-17 오후 5:59:03] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:03] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:03] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:03] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:59:03] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:03] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:59:03] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:03] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:59 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:59:03] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:03] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:03] [Socket 596] 213 230766472
+[2015-06-17 오후 5:59:03] Server FileSize = 230766472
+[2015-06-17 오후 5:59:03] [Socket 596] TYPE I
+[2015-06-17 오후 5:59:03] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 5:59:03] [Socket 596] PASV
+[2015-06-17 오후 5:59:03] [Socket 596] 227 Entering Passive Mode (10,160,114,132,47,237).
+
+[2015-06-17 오후 5:59:03] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:03] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:03] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:03] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:59:03] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:08] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:08] [Error] [closesocket] [Socket 632] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:59:08] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:48] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:48] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:48] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:48] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 5:59:48] [Socket 604] USER aaa
+[2015-06-17 오후 5:59:48] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 5:59:48] [Socket 604] PASS aaa
+[2015-06-17 오후 5:59:48] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 5:59:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:48] Local IP = 10.160.77.201, Port = 42197
+[2015-06-17 오후 5:59:48] [Socket 604] SYST
+[2015-06-17 오후 5:59:48] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 5:59:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 5:59:48] Local IP = 10.160.77.201, Port = 42197
+[2015-06-17 오후 5:59:48] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 5:59:48] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 5:59:48] [Socket 604] 200 directory changed
+[2015-06-17 오후 5:59:48] [Socket 604] TYPE A
+[2015-06-17 오후 5:59:48] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:59:48] [Socket 604] PASV
+[2015-06-17 오후 5:59:48] [Socket 604] 227 Entering Passive Mode (10,160,114,132,55,99).
+[2015-06-17 오후 5:59:48] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:48] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:48] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:48] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 5:59:48] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:49] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 5:59:49] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:49] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 17:59 20150424151359_1.mxfxd
+
+[2015-06-17 오후 5:59:49] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:49] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:49] [Socket 604] 213 230766472
+[2015-06-17 오후 5:59:49] Server FileSize = 230766472
+[2015-06-17 오후 5:59:49] [Socket 604] TYPE I
+[2015-06-17 오후 5:59:49] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 5:59:49] [Socket 604] PASV
+[2015-06-17 오후 5:59:49] [Socket 604] 227 Entering Passive Mode (10,160,114,132,55,100).
+
+[2015-06-17 오후 5:59:49] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 5:59:49] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 5:59:49] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:49] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 5:59:49] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 5:59:50] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 5:59:50] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 5:59:50] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:03] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:03] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:03] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:03] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:00:03] [Socket 604] USER aaa
+[2015-06-17 오후 6:00:03] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:00:03] [Socket 604] PASS aaa
+[2015-06-17 오후 6:00:03] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:00:03] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:03] Local IP = 10.160.77.201, Port = 43221
+[2015-06-17 오후 6:00:03] [Socket 604] SYST
+[2015-06-17 오후 6:00:03] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:00:03] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:03] Local IP = 10.160.77.201, Port = 43221
+[2015-06-17 오후 6:00:03] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:00:03] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:00:03] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:00:03] [Socket 604] TYPE A
+[2015-06-17 오후 6:00:03] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:03] [Socket 604] PASV
+[2015-06-17 오후 6:00:03] [Socket 604] 227 Entering Passive Mode (10,160,114,132,113,25).
+
+[2015-06-17 오후 6:00:03] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:03] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:03] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:03] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:00:03] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:03] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:00:03] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:03] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:00 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:00:03] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:03] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:03] [Socket 604] 213 230766472
+[2015-06-17 오후 6:00:03] Server FileSize = 230766472
+[2015-06-17 오후 6:00:03] [Socket 604] TYPE I
+[2015-06-17 오후 6:00:03] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:03] [Socket 604] PASV
+[2015-06-17 오후 6:00:03] [Socket 604] 227 Entering Passive Mode (10,160,114,132,113,26).
+
+[2015-06-17 오후 6:00:03] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:03] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:03] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:03] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:00:03] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:05] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:05] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:00:05] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:20] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:20] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:21] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:21] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:00:21] [Socket 604] USER aaa
+[2015-06-17 오후 6:00:21] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:00:21] [Socket 604] PASS aaa
+[2015-06-17 오후 6:00:21] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:00:21] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:21] Local IP = 10.160.77.201, Port = 44757
+[2015-06-17 오후 6:00:21] [Socket 604] SYST
+[2015-06-17 오후 6:00:21] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:00:21] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:21] Local IP = 10.160.77.201, Port = 44757
+[2015-06-17 오후 6:00:21] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:00:21] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:00:21] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:00:21] [Socket 604] TYPE A
+[2015-06-17 오후 6:00:21] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:21] [Socket 604] PASV
+[2015-06-17 오후 6:00:21] [Socket 604] 227 Entering Passive Mode (10,160,114,132,95,230).
+
+[2015-06-17 오후 6:00:21] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:21] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:21] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:21] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:00:21] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:22] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:00:22] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:22] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:00 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:00:22] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:22] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:22] [Socket 604] 213 230766472
+[2015-06-17 오후 6:00:22] Server FileSize = 230766472
+[2015-06-17 오후 6:00:22] [Socket 604] TYPE I
+[2015-06-17 오후 6:00:22] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:22] [Socket 604] PASV
+[2015-06-17 오후 6:00:22] [Socket 604] 227 Entering Passive Mode (10,160,114,132,95,231).
+
+[2015-06-17 오후 6:00:22] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:22] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:22] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:22] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:00:22] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:27] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:27] [Error] [closesocket] [Socket 640] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:00:27] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:48] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:48] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:49] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:49] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:00:49] [Socket 604] USER aaa
+[2015-06-17 오후 6:00:49] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:00:49] [Socket 604] PASS aaa
+[2015-06-17 오후 6:00:49] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:00:49] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:49] Local IP = 10.160.77.201, Port = 46549
+[2015-06-17 오후 6:00:49] [Socket 604] SYST
+[2015-06-17 오후 6:00:49] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:00:49] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:00:49] Local IP = 10.160.77.201, Port = 46549
+[2015-06-17 오후 6:00:49] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:00:49] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:00:49] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:00:49] [Socket 604] TYPE A
+[2015-06-17 오후 6:00:49] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:49] [Socket 604] PASV
+[2015-06-17 오후 6:00:49] [Socket 604] 227 Entering Passive Mode (10,160,114,132,119,41).
+
+[2015-06-17 오후 6:00:49] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:49] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:49] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:49] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:00:49] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:49] [recv] [Socket 632] Receive 데이타가 없습니다.
+[2015-06-17 오후 6:00:49] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:00:49] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:49] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:00 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:00:49] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:49] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:49] [Socket 604] 213 230766472
+[2015-06-17 오후 6:00:49] Server FileSize = 230766472
+[2015-06-17 오후 6:00:49] [Socket 604] TYPE I
+[2015-06-17 오후 6:00:49] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:00:49] [Socket 604] PASV
+[2015-06-17 오후 6:00:49] [Socket 604] 227 Entering Passive Mode (10,160,114,132,119,42).
+
+[2015-06-17 오후 6:00:49] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:00:49] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:00:49] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:49] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:00:49] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:00:51] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:00:51] [Error] [closesocket] [Socket 632] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:00:51] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:01:46] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:01:46] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:01:46] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:01:46] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:01:46] [Socket 604] USER aaa
+[2015-06-17 오후 6:01:46] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:01:46] [Socket 604] PASS aaa
+[2015-06-17 오후 6:01:46] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:01:46] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:01:46] Local IP = 10.160.77.201, Port = 49365
+[2015-06-17 오후 6:01:46] [Socket 604] SYST
+[2015-06-17 오후 6:01:46] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:01:46] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:01:46] Local IP = 10.160.77.201, Port = 49365
+[2015-06-17 오후 6:01:46] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:01:46] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:01:46] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:01:46] [Socket 604] TYPE A
+[2015-06-17 오후 6:01:46] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:01:46] [Socket 604] PASV
+[2015-06-17 오후 6:01:46] [Socket 604] 227 Entering Passive Mode (10,160,114,132,84,129).
+
+[2015-06-17 오후 6:01:46] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:01:46] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:01:46] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:46] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:01:46] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:46] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:01:46] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:01:46] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:01 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:01:46] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:46] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:46] [Socket 604] 213 230766472
+[2015-06-17 오후 6:01:46] Server FileSize = 230766472
+[2015-06-17 오후 6:01:46] [Socket 604] TYPE I
+[2015-06-17 오후 6:01:46] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:01:46] [Socket 604] PASV
+[2015-06-17 오후 6:01:46] [Socket 604] 227 Entering Passive Mode (10,160,114,132,84,130).
+
+[2015-06-17 오후 6:01:46] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:01:46] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:01:46] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:46] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:01:46] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:01:47] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:01:47] [Error] [closesocket] [Socket 632] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:01:47] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:02] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:02] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:02] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:02] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:04:02] [Socket 596] USER aaa
+[2015-06-17 오후 6:04:02] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:04:02] [Socket 596] PASS aaa
+[2015-06-17 오후 6:04:02] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 6:04:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:02] Local IP = 10.160.77.201, Port = 54741
+[2015-06-17 오후 6:04:02] [Socket 596] SYST
+[2015-06-17 오후 6:04:02] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 6:04:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:02] Local IP = 10.160.77.201, Port = 54741
+[2015-06-17 오후 6:04:02] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 6:04:02] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 6:04:02] [Socket 596] 200 directory changed
+[2015-06-17 오후 6:04:02] [Socket 596] TYPE A
+[2015-06-17 오후 6:04:02] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:04:02] [Socket 596] PASV
+[2015-06-17 오후 6:04:02] [Socket 596] 227 Entering Passive Mode (10,160,114,132,100,175).
+[2015-06-17 오후 6:04:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:02] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:02] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:04:02] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:02] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:04:02] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:02] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:04 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:04:02] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:02] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:02] [Socket 596] 213 230766472
+[2015-06-17 오후 6:04:02] Server FileSize = 230766472
+[2015-06-17 오후 6:04:02] [Socket 596] TYPE I
+[2015-06-17 오후 6:04:02] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:04:02] [Socket 596] PASV
+[2015-06-17 오후 6:04:02] [Socket 596] 227 Entering Passive Mode (10,160,114,132,100,176).
+[2015-06-17 오후 6:04:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:02] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:02] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:04:02] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:04] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:04] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:04:04] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:23] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:23] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:23] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:23] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:04:23] [Socket 600] USER aaa
+[2015-06-17 오후 6:04:23] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:04:23] [Socket 600] PASS aaa
+[2015-06-17 오후 6:04:23] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:04:23] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:23] Local IP = 10.160.77.201, Port = 56789
+[2015-06-17 오후 6:04:23] [Socket 600] SYST
+[2015-06-17 오후 6:04:23] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:04:23] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:04:23] Local IP = 10.160.77.201, Port = 56789
+[2015-06-17 오후 6:04:23] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:04:23] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:04:23] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:04:23] [Socket 600] TYPE A
+[2015-06-17 오후 6:04:23] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:04:23] [Socket 600] PASV
+[2015-06-17 오후 6:04:23] [Socket 600] 227 Entering Passive Mode (10,160,114,132,96,25).
+[2015-06-17 오후 6:04:23] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:23] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:23] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:23] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:04:23] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:23] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:04:23] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:23] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:04 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:04:23] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:23] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:23] [Socket 600] 213 230766472
+[2015-06-17 오후 6:04:23] Server FileSize = 230766472
+[2015-06-17 오후 6:04:23] [Socket 600] TYPE I
+[2015-06-17 오후 6:04:23] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:04:23] [Socket 600] PASV
+[2015-06-17 오후 6:04:23] [Socket 600] 227 Entering Passive Mode (10,160,114,132,96,26).
+[2015-06-17 오후 6:04:23] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:23] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:04:23] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:23] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:04:23] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:04:25] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:25] [Error] [closesocket] [Socket 640] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:04:25] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:04:35] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:04:35] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:12] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:12] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:12] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:12] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:07:12] [Socket 600] USER aaa
+[2015-06-17 오후 6:07:12] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:07:12] [Socket 600] PASS aaa
+[2015-06-17 오후 6:07:12] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:07:12] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:12] Local IP = 10.160.77.201, Port = 63445
+[2015-06-17 오후 6:07:12] [Socket 600] SYST
+[2015-06-17 오후 6:07:12] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:07:12] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:12] Local IP = 10.160.77.201, Port = 63445
+[2015-06-17 오후 6:07:12] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:07:12] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:07:12] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:07:12] [Socket 600] TYPE A
+[2015-06-17 오후 6:07:12] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:07:12] [Socket 600] PASV
+[2015-06-17 오후 6:07:12] [Socket 600] 227 Entering Passive Mode (10,160,114,132,69,57).
+[2015-06-17 오후 6:07:12] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:12] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:12] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:12] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:07:12] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:12] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:07:12] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:07:12] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:07 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:07:12] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:12] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:12] [Socket 600] 213 230766472
+[2015-06-17 오후 6:07:12] Server FileSize = 230766472
+[2015-06-17 오후 6:07:12] [Socket 600] TYPE I
+[2015-06-17 오후 6:07:12] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:07:12] [Socket 600] PASV
+[2015-06-17 오후 6:07:12] [Socket 600] 227 Entering Passive Mode (10,160,114,132,69,58).
+[2015-06-17 오후 6:07:12] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:12] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:12] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:12] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:07:12] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:13] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:07:13] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:07:13] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:07:19] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:19] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:19] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:19] [Socket 644] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:07:19] [Socket 644] USER aaa
+[2015-06-17 오후 6:07:19] [Socket 644] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:07:19] [Socket 644] PASS aaa
+[2015-06-17 오후 6:07:19] [Socket 644] 230-logon successful
+
+[2015-06-17 오후 6:07:19] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:19] Local IP = 10.160.77.201, Port = 64725
+[2015-06-17 오후 6:07:19] [Socket 644] SYST
+[2015-06-17 오후 6:07:19] [Socket 644] 230 ==========================
+
+[2015-06-17 오후 6:07:19] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:07:19] Local IP = 10.160.77.201, Port = 64725
+[2015-06-17 오후 6:07:19] [Socket 644] 215 UNIX Type: L8
+[2015-06-17 오후 6:07:19] [Socket 644] CWD /MXFXD
+[2015-06-17 오후 6:07:19] [Socket 644] 200 directory changed
+[2015-06-17 오후 6:07:19] [Socket 644] TYPE A
+[2015-06-17 오후 6:07:19] [Socket 644] 200 TYPE command successful
+[2015-06-17 오후 6:07:19] [Socket 644] PASV
+[2015-06-17 오후 6:07:19] [Socket 644] 227 Entering Passive Mode (10,160,114,132,98,12).
+[2015-06-17 오후 6:07:19] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:19] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:19] [Socket 644] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:19] [Socket 644] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:07:19] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:20] [Socket 644] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:07:20] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:07:20] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:07 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:07:20] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:20] [Socket 644] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:20] [Socket 644] 213 230766472
+[2015-06-17 오후 6:07:20] Server FileSize = 230766472
+[2015-06-17 오후 6:07:20] [Socket 644] TYPE I
+[2015-06-17 오후 6:07:20] [Socket 644] 200 TYPE command successful
+[2015-06-17 오후 6:07:20] [Socket 644] PASV
+[2015-06-17 오후 6:07:20] [Socket 644] 227 Entering Passive Mode (10,160,114,132,98,13).
+[2015-06-17 오후 6:07:20] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:07:20] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:07:20] [Socket 644] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:20] [Socket 644] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:07:20] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:07:23] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:07:23] [Error] [closesocket] [Socket 648] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:07:23] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:02] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:02] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:02] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:02] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:08:02] [Socket 604] USER aaa
+[2015-06-17 오후 6:08:02] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:08:02] [Socket 604] PASS aaa
+[2015-06-17 오후 6:08:02] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:08:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:02] Local IP = 10.160.77.201, Port = 1238
+[2015-06-17 오후 6:08:02] [Socket 604] SYST
+[2015-06-17 오후 6:08:02] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:08:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:02] Local IP = 10.160.77.201, Port = 1238
+[2015-06-17 오후 6:08:02] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:08:02] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:08:02] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:08:02] [Socket 604] TYPE A
+[2015-06-17 오후 6:08:02] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:08:02] [Socket 604] PASV
+[2015-06-17 오후 6:08:02] [Socket 604] 227 Entering Passive Mode (10,160,114,132,93,161).
+
+[2015-06-17 오후 6:08:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:02] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:02] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:08:02] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:02] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:08:02] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:02] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:08 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:08:02] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:02] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:02] [Socket 604] 213 230766472
+[2015-06-17 오후 6:08:02] Server FileSize = 230766472
+[2015-06-17 오후 6:08:02] [Socket 604] TYPE I
+[2015-06-17 오후 6:08:02] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:08:02] [Socket 604] PASV
+[2015-06-17 오후 6:08:02] [Socket 604] 227 Entering Passive Mode (10,160,114,132,93,162).
+
+[2015-06-17 오후 6:08:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:02] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:02] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:08:02] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:07] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:08:07] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:08:07] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:07] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:22] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:22] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:22] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:22] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:08:22] [Socket 600] USER aaa
+[2015-06-17 오후 6:08:22] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:08:22] [Socket 600] PASS aaa
+[2015-06-17 오후 6:08:22] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:08:22] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:22] Local IP = 10.160.77.201, Port = 2774
+[2015-06-17 오후 6:08:22] [Socket 600] SYST
+[2015-06-17 오후 6:08:22] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:08:22] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:22] Local IP = 10.160.77.201, Port = 2774
+[2015-06-17 오후 6:08:23] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:08:23] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:08:23] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:08:23] [Socket 600] TYPE A
+[2015-06-17 오후 6:08:23] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:08:23] [Socket 600] PASV
+[2015-06-17 오후 6:08:23] [Socket 600] 227 Entering Passive Mode (10,160,114,132,87,40).
+[2015-06-17 오후 6:08:23] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:23] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:23] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:23] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:08:23] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:23] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:08:23] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:23] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:08 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:08:23] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:23] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:23] [Socket 600] 213 230766472
+[2015-06-17 오후 6:08:23] Server FileSize = 230766472
+[2015-06-17 오후 6:08:23] [Socket 600] TYPE I
+[2015-06-17 오후 6:08:23] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:08:23] [Socket 600] PASV
+[2015-06-17 오후 6:08:23] [Socket 600] 227 Entering Passive Mode (10,160,114,132,87,41).
+[2015-06-17 오후 6:08:23] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:23] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:23] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:23] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:08:23] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:27] [Socket 600] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:08:27] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:08:27] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:27] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:30] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:30] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:30] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:30] [Socket 632] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:08:30] [Socket 632] USER aaa
+[2015-06-17 오후 6:08:30] [Socket 632] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:08:30] [Socket 632] PASS aaa
+[2015-06-17 오후 6:08:30] [Socket 632] 230-logon successful
+
+[2015-06-17 오후 6:08:30] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:30] Local IP = 10.160.77.201, Port = 3798
+[2015-06-17 오후 6:08:30] [Socket 632] SYST
+[2015-06-17 오후 6:08:30] [Socket 632] 230 ==========================
+
+[2015-06-17 오후 6:08:30] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:30] Local IP = 10.160.77.201, Port = 3798
+[2015-06-17 오후 6:08:30] [Socket 632] 215 UNIX Type: L8
+[2015-06-17 오후 6:08:30] [Socket 632] CWD /MXFXD
+[2015-06-17 오후 6:08:30] [Socket 632] 200 directory changed
+[2015-06-17 오후 6:08:30] [Socket 632] TYPE A
+[2015-06-17 오후 6:08:30] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:08:30] [Socket 632] PASV
+[2015-06-17 오후 6:08:30] [Socket 632] 227 Entering Passive Mode (10,160,114,132,115,79).
+
+[2015-06-17 오후 6:08:30] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:30] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:30] [Socket 632] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:30] [Socket 632] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:08:30] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:30] [Socket 632] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:08:30] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:30] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:08 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:08:30] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:30] [Socket 632] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:30] [Socket 632] 213 230766472
+[2015-06-17 오후 6:08:30] Server FileSize = 230766472
+[2015-06-17 오후 6:08:30] [Socket 632] TYPE I
+[2015-06-17 오후 6:08:30] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:08:30] [Socket 632] PASV
+[2015-06-17 오후 6:08:30] [Socket 632] 227 Entering Passive Mode (10,160,114,132,115,80).
+
+[2015-06-17 오후 6:08:30] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:30] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:30] [Socket 632] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:30] [Socket 632] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:08:30] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:35] [Socket 632] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:08:35] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:08:35] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:35] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:47] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:47] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:47] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:47] [Socket 644] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:08:47] [Socket 644] USER aaa
+[2015-06-17 오후 6:08:47] [Socket 644] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:08:47] [Socket 644] PASS aaa
+[2015-06-17 오후 6:08:47] [Socket 644] 230-logon successful
+
+[2015-06-17 오후 6:08:47] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:47] Local IP = 10.160.77.201, Port = 5334
+[2015-06-17 오후 6:08:47] [Socket 644] SYST
+[2015-06-17 오후 6:08:47] [Socket 644] 230 ==========================
+
+[2015-06-17 오후 6:08:47] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:47] Local IP = 10.160.77.201, Port = 5334
+[2015-06-17 오후 6:08:47] [Socket 644] 215 UNIX Type: L8
+[2015-06-17 오후 6:08:47] [Socket 644] CWD /MXFXD
+[2015-06-17 오후 6:08:47] [Socket 644] 200 directory changed
+[2015-06-17 오후 6:08:47] [Socket 644] TYPE A
+[2015-06-17 오후 6:08:47] [Socket 644] 200 TYPE command successful
+[2015-06-17 오후 6:08:47] [Socket 644] PASV
+[2015-06-17 오후 6:08:47] [Socket 644] 227 Entering Passive Mode (10,160,114,132,95,219).
+
+[2015-06-17 오후 6:08:47] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:47] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:47] [Socket 644] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:47] [Socket 644] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:08:47] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:47] [Socket 644] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:08:47] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:47] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:08 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:08:47] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:47] [Socket 644] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:47] [Socket 644] 213 230766472
+[2015-06-17 오후 6:08:47] Server FileSize = 230766472
+[2015-06-17 오후 6:08:47] [Socket 644] TYPE I
+[2015-06-17 오후 6:08:47] [Socket 644] 200 TYPE command successful
+[2015-06-17 오후 6:08:47] [Socket 644] PASV
+[2015-06-17 오후 6:08:47] [Socket 644] 227 Entering Passive Mode (10,160,114,132,95,220).
+
+[2015-06-17 오후 6:08:47] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:47] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:47] [Socket 644] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:47] [Socket 644] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:08:47] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:52] [Socket 644] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:08:52] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:08:52] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:52] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:55] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:55] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:55] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:55] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:08:55] [Socket 600] USER aaa
+[2015-06-17 오후 6:08:55] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:08:55] [Socket 600] PASS aaa
+[2015-06-17 오후 6:08:55] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:08:55] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:55] Local IP = 10.160.77.201, Port = 6102
+[2015-06-17 오후 6:08:55] [Socket 600] SYST
+[2015-06-17 오후 6:08:55] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:08:55] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:08:55] Local IP = 10.160.77.201, Port = 6102
+[2015-06-17 오후 6:08:55] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:08:55] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:08:55] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:08:55] [Socket 600] TYPE A
+[2015-06-17 오후 6:08:55] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:08:55] [Socket 600] PASV
+[2015-06-17 오후 6:08:55] [Socket 600] 227 Entering Passive Mode (10,160,114,132,42,148).
+
+[2015-06-17 오후 6:08:55] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:55] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:55] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:55] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:08:55] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:55] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:08:55] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:55] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:09 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:08:55] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:55] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:55] [Socket 600] 213 230766472
+[2015-06-17 오후 6:08:55] Server FileSize = 230766472
+[2015-06-17 오후 6:08:55] [Socket 600] TYPE I
+[2015-06-17 오후 6:08:55] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:08:55] [Socket 600] PASV
+[2015-06-17 오후 6:08:55] [Socket 600] 227 Entering Passive Mode (10,160,114,132,42,149).
+
+[2015-06-17 오후 6:08:55] [socket] [Socket 652] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:08:55] [WSAAsyncSelect] [Socket 652] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:08:55] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:55] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:08:55] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:08:57] [closesocket] [Socket 652] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:08:57] [Error] [closesocket] [Socket 652] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:08:57] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:37] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:37] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:37] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:37] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:09:37] [Socket 596] USER aaa
+[2015-06-17 오후 6:09:37] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:09:37] [Socket 596] PASS aaa
+[2015-06-17 오후 6:09:37] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 6:09:37] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:37] Local IP = 10.160.77.201, Port = 8150
+[2015-06-17 오후 6:09:37] [Socket 596] SYST
+[2015-06-17 오후 6:09:37] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 6:09:37] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:37] Local IP = 10.160.77.201, Port = 8150
+[2015-06-17 오후 6:09:37] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 6:09:37] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 6:09:37] [Socket 596] 200 directory changed
+[2015-06-17 오후 6:09:37] [Socket 596] TYPE A
+[2015-06-17 오후 6:09:37] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:09:37] [Socket 596] PASV
+[2015-06-17 오후 6:09:37] [Socket 596] 227 Entering Passive Mode (10,160,114,132,120,129).
+[2015-06-17 오후 6:09:37] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:37] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:37] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:37] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:09:37] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:37] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:09:37] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:37] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:09 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:09:37] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:37] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:37] [Socket 596] 213 230766472
+[2015-06-17 오후 6:09:37] Server FileSize = 230766472
+[2015-06-17 오후 6:09:37] [Socket 596] TYPE I
+[2015-06-17 오후 6:09:37] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:09:37] [Socket 596] PASV
+[2015-06-17 오후 6:09:37] [Socket 596] 227 Entering Passive Mode (10,160,114,132,120,130).
+[2015-06-17 오후 6:09:37] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:37] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:37] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:37] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:09:37] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:42] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:09:42] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:09:42] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:42] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:45] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:46] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:46] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:46] [Socket 640] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:09:46] [Socket 640] USER aaa
+[2015-06-17 오후 6:09:46] [Socket 640] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:09:46] [Socket 640] PASS aaa
+[2015-06-17 오후 6:09:46] [Socket 640] 230-logon successful
+
+[2015-06-17 오후 6:09:46] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:46] Local IP = 10.160.77.201, Port = 9686
+[2015-06-17 오후 6:09:46] [Socket 640] SYST
+[2015-06-17 오후 6:09:46] [Socket 640] 230 ==========================
+
+[2015-06-17 오후 6:09:46] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:46] Local IP = 10.160.77.201, Port = 9686
+[2015-06-17 오후 6:09:46] [Socket 640] 215 UNIX Type: L8
+[2015-06-17 오후 6:09:46] [Socket 640] CWD /MXFXD
+[2015-06-17 오후 6:09:46] [Socket 640] 200 directory changed
+[2015-06-17 오후 6:09:46] [Socket 640] TYPE A
+[2015-06-17 오후 6:09:46] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:09:46] [Socket 640] PASV
+[2015-06-17 오후 6:09:46] [Socket 640] 227 Entering Passive Mode (10,160,114,132,68,115).
+
+[2015-06-17 오후 6:09:46] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:46] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:46] [Socket 640] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:46] [Socket 640] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:09:46] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:46] [Socket 640] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:09:46] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:46] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:09 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:09:46] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:46] [Socket 640] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:46] [Socket 640] 213 230766472
+[2015-06-17 오후 6:09:46] Server FileSize = 230766472
+[2015-06-17 오후 6:09:46] [Socket 640] TYPE I
+[2015-06-17 오후 6:09:46] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:09:46] [Socket 640] PASV
+[2015-06-17 오후 6:09:46] [Socket 640] 227 Entering Passive Mode (10,160,114,132,68,116).
+
+[2015-06-17 오후 6:09:46] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:46] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:46] [Socket 640] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:46] [Socket 640] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:09:46] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:50] [Socket 640] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:09:50] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:09:50] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:50] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:54] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:54] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:54] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:54] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:09:54] [Socket 596] USER aaa
+[2015-06-17 오후 6:09:54] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:09:54] [Socket 596] PASS aaa
+[2015-06-17 오후 6:09:54] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 6:09:54] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:54] Local IP = 10.160.77.201, Port = 10454
+[2015-06-17 오후 6:09:54] [Socket 596] SYST
+[2015-06-17 오후 6:09:54] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 6:09:54] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:09:54] Local IP = 10.160.77.201, Port = 10454
+[2015-06-17 오후 6:09:54] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 6:09:54] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 6:09:54] [Socket 596] 200 directory changed
+[2015-06-17 오후 6:09:54] [Socket 596] TYPE A
+[2015-06-17 오후 6:09:54] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:09:54] [Socket 596] PASV
+[2015-06-17 오후 6:09:54] [Socket 596] 227 Entering Passive Mode (10,160,114,132,102,6).
+[2015-06-17 오후 6:09:54] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:54] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:54] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:54] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:09:54] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:55] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:09:55] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:55] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:10 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:09:55] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:55] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:55] [Socket 596] 213 230766472
+[2015-06-17 오후 6:09:55] Server FileSize = 230766472
+[2015-06-17 오후 6:09:55] [Socket 596] TYPE I
+[2015-06-17 오후 6:09:55] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:09:55] [Socket 596] PASV
+[2015-06-17 오후 6:09:55] [Socket 596] 227 Entering Passive Mode (10,160,114,132,102,7).
+[2015-06-17 오후 6:09:55] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:09:55] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:09:55] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:55] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:09:55] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:09:59] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:09:59] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:09:59] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:09:59] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:24] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:24] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:24] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:24] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:10:24] [Socket 600] USER aaa
+[2015-06-17 오후 6:10:24] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:10:24] [Socket 600] PASS aaa
+[2015-06-17 오후 6:10:24] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:10:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:24] Local IP = 10.160.77.201, Port = 12246
+[2015-06-17 오후 6:10:24] [Socket 600] SYST
+[2015-06-17 오후 6:10:24] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:10:24] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:24] Local IP = 10.160.77.201, Port = 12246
+[2015-06-17 오후 6:10:24] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:10:24] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:10:24] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:10:24] [Socket 600] TYPE A
+[2015-06-17 오후 6:10:24] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:10:24] [Socket 600] PASV
+[2015-06-17 오후 6:10:24] [Socket 600] 227 Entering Passive Mode (10,160,114,132,46,232).
+
+[2015-06-17 오후 6:10:24] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:24] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:24] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:24] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:10:24] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:24] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:10:24] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:24] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:10 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:10:24] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:24] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:24] [Socket 600] 213 230766472
+[2015-06-17 오후 6:10:24] Server FileSize = 230766472
+[2015-06-17 오후 6:10:24] [Socket 600] TYPE I
+[2015-06-17 오후 6:10:24] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:10:24] [Socket 600] PASV
+[2015-06-17 오후 6:10:24] [Socket 600] 227 Entering Passive Mode (10,160,114,132,46,233).
+
+[2015-06-17 오후 6:10:24] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:24] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:24] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:24] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:10:24] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:29] [Socket 600] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:10:29] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:10:29] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:29] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:48] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:48] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:48] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:48] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:10:48] [Socket 604] USER aaa
+[2015-06-17 오후 6:10:48] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:10:48] [Socket 604] PASS aaa
+[2015-06-17 오후 6:10:48] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:10:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:48] Local IP = 10.160.77.201, Port = 14038
+[2015-06-17 오후 6:10:48] [Socket 604] SYST
+[2015-06-17 오후 6:10:48] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:10:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:48] Local IP = 10.160.77.201, Port = 14038
+[2015-06-17 오후 6:10:49] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:10:49] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:10:49] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:10:49] [Socket 604] TYPE A
+[2015-06-17 오후 6:10:49] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:10:49] [Socket 604] PASV
+[2015-06-17 오후 6:10:49] [Socket 604] 227 Entering Passive Mode (10,160,114,132,55,249).
+
+[2015-06-17 오후 6:10:49] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:49] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:49] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:49] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:10:49] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:49] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:10:49] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:49] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:10 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:10:49] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:49] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:49] [Socket 604] 213 230766472
+[2015-06-17 오후 6:10:49] Server FileSize = 230766472
+[2015-06-17 오후 6:10:49] [Socket 604] TYPE I
+[2015-06-17 오후 6:10:49] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:10:49] [Socket 604] PASV
+[2015-06-17 오후 6:10:49] [Socket 604] 227 Entering Passive Mode (10,160,114,132,55,250).
+
+[2015-06-17 오후 6:10:49] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:49] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:49] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:49] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:10:49] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:53] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:10:53] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:10:53] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:53] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:54] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:54] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:54] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:54] [Socket 632] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:10:54] [Socket 632] USER aaa
+[2015-06-17 오후 6:10:54] [Socket 632] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:10:54] [Socket 632] PASS aaa
+[2015-06-17 오후 6:10:54] [Socket 632] 230-logon successful
+
+[2015-06-17 오후 6:10:54] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:54] Local IP = 10.160.77.201, Port = 14806
+[2015-06-17 오후 6:10:54] [Socket 632] SYST
+[2015-06-17 오후 6:10:54] [Socket 632] 230 ==========================
+
+[2015-06-17 오후 6:10:54] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:10:54] Local IP = 10.160.77.201, Port = 14806
+[2015-06-17 오후 6:10:54] [Socket 632] 215 UNIX Type: L8
+[2015-06-17 오후 6:10:54] [Socket 632] CWD /MXFXD
+[2015-06-17 오후 6:10:54] [Socket 632] 200 directory changed
+[2015-06-17 오후 6:10:54] [Socket 632] TYPE A
+[2015-06-17 오후 6:10:54] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:10:54] [Socket 632] PASV
+[2015-06-17 오후 6:10:54] [Socket 632] 227 Entering Passive Mode (10,160,114,132,76,36).
+[2015-06-17 오후 6:10:54] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:54] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:54] [Socket 632] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:54] [Socket 632] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:10:54] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:54] [Socket 632] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:10:54] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:54] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:11 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:10:54] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:54] [Socket 632] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:54] [Socket 632] 213 230766472
+[2015-06-17 오후 6:10:54] Server FileSize = 230766472
+[2015-06-17 오후 6:10:54] [Socket 632] TYPE I
+[2015-06-17 오후 6:10:54] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:10:54] [Socket 632] PASV
+[2015-06-17 오후 6:10:54] [Socket 632] 227 Entering Passive Mode (10,160,114,132,76,37).
+[2015-06-17 오후 6:10:54] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:10:54] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:10:54] [Socket 632] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:54] [Socket 632] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:10:54] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:10:59] [Socket 632] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:10:59] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:10:59] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:10:59] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:12:00] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:00] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:00] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:00] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:12:00] [Socket 604] USER aaa
+[2015-06-17 오후 6:12:00] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:12:00] [Socket 604] PASS aaa
+[2015-06-17 오후 6:12:00] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:12:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:00] Local IP = 10.160.77.201, Port = 18134
+[2015-06-17 오후 6:12:00] [Socket 604] SYST
+[2015-06-17 오후 6:12:00] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:12:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:00] Local IP = 10.160.77.201, Port = 18134
+[2015-06-17 오후 6:12:00] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:12:00] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:12:00] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:12:00] [Socket 604] TYPE A
+[2015-06-17 오후 6:12:00] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:12:00] [Socket 604] PASV
+[2015-06-17 오후 6:12:00] [Socket 604] 227 Entering Passive Mode (10,160,114,132,78,74).
+[2015-06-17 오후 6:12:00] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:00] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:00] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:00] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:12:00] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:01] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:12:01] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:12:01] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:12 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:12:01] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:01] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:01] [Socket 604] 213 230766472
+[2015-06-17 오후 6:12:01] Server FileSize = 230766472
+[2015-06-17 오후 6:12:01] [Socket 604] TYPE I
+[2015-06-17 오후 6:12:01] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:12:01] [Socket 604] PASV
+[2015-06-17 오후 6:12:01] [Socket 604] 227 Entering Passive Mode (10,160,114,132,78,75).
+[2015-06-17 오후 6:12:01] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:01] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:01] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:01] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:12:01] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:03] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:12:03] [Error] [closesocket] [Socket 636] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:12:03] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:12:54] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:54] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:55] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:55] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:12:55] [Socket 596] USER aaa
+[2015-06-17 오후 6:12:55] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:12:55] [Socket 596] PASS aaa
+[2015-06-17 오후 6:12:55] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 6:12:55] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:55] Local IP = 10.160.77.201, Port = 20694
+[2015-06-17 오후 6:12:55] [Socket 596] SYST
+[2015-06-17 오후 6:12:55] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 6:12:55] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:12:55] Local IP = 10.160.77.201, Port = 20694
+[2015-06-17 오후 6:12:55] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 6:12:55] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 6:12:55] [Socket 596] 200 directory changed
+[2015-06-17 오후 6:12:55] [Socket 596] TYPE A
+[2015-06-17 오후 6:12:55] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:12:55] [Socket 596] PASV
+[2015-06-17 오후 6:12:55] [Socket 596] 227 Entering Passive Mode (10,160,114,132,119,116).
+[2015-06-17 오후 6:12:55] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:55] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:55] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:55] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:12:55] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:55] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:12:55] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:12:55] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:13 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:12:55] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:55] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:55] [Socket 596] 213 230766472
+[2015-06-17 오후 6:12:55] Server FileSize = 230766472
+[2015-06-17 오후 6:12:55] [Socket 596] TYPE I
+[2015-06-17 오후 6:12:55] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:12:55] [Socket 596] PASV
+[2015-06-17 오후 6:12:55] [Socket 596] 227 Entering Passive Mode (10,160,114,132,119,117).
+[2015-06-17 오후 6:12:55] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:12:55] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:12:55] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:12:55] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:12:55] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:13:00] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:13:00] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:00] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:00] [socket] [Socket 624] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:00] [WSAAsyncSelect] [Socket 624] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:00] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:00] [Socket 624] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:13:00] [Socket 624] USER aaa
+[2015-06-17 오후 6:13:00] [Socket 624] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:13:00] [Socket 624] PASS aaa
+[2015-06-17 오후 6:13:00] [Socket 624] 230-logon successful
+
+[2015-06-17 오후 6:13:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:00] Local IP = 10.160.77.201, Port = 21462
+[2015-06-17 오후 6:13:00] [Socket 624] SYST
+[2015-06-17 오후 6:13:00] [Socket 624] 230 ==========================
+
+[2015-06-17 오후 6:13:00] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:00] Local IP = 10.160.77.201, Port = 21462
+[2015-06-17 오후 6:13:00] [Socket 624] 215 UNIX Type: L8
+[2015-06-17 오후 6:13:00] [Socket 624] CWD /MXFXD
+[2015-06-17 오후 6:13:00] [Socket 624] 200 directory changed
+[2015-06-17 오후 6:13:00] [Socket 624] TYPE A
+[2015-06-17 오후 6:13:00] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:13:00] [Socket 624] PASV
+[2015-06-17 오후 6:13:00] [Socket 624] 227 Entering Passive Mode (10,160,114,132,53,207).
+
+[2015-06-17 오후 6:13:00] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:00] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:00] [Socket 624] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [Socket 624] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:13:00] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [recv] [Socket 644] Receive 데이타가 없습니다.
+[2015-06-17 오후 6:13:00] [Socket 624] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:13:00] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:00] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:13 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:13:00] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [Socket 624] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [Socket 624] 213 230766472
+[2015-06-17 오후 6:13:00] Server FileSize = 230766472
+[2015-06-17 오후 6:13:00] [Socket 624] TYPE I
+[2015-06-17 오후 6:13:00] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:13:00] [Socket 624] PASV
+[2015-06-17 오후 6:13:00] [Socket 624] 227 Entering Passive Mode (10,160,114,132,53,208).
+
+[2015-06-17 오후 6:13:00] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:00] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:00] [Socket 624] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:00] [Socket 624] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:13:00] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:05] [Socket 624] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:13:05] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:13:05] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:05] [closesocket] [Socket 624] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:20] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:20] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:20] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:20] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:13:20] [Socket 604] USER aaa
+[2015-06-17 오후 6:13:20] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:13:20] [Socket 604] PASS aaa
+[2015-06-17 오후 6:13:20] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:13:20] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:20] Local IP = 10.160.77.201, Port = 23254
+[2015-06-17 오후 6:13:20] [Socket 604] SYST
+[2015-06-17 오후 6:13:20] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:13:20] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:20] Local IP = 10.160.77.201, Port = 23254
+[2015-06-17 오후 6:13:20] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:13:20] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:13:20] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:13:20] [Socket 604] TYPE A
+[2015-06-17 오후 6:13:20] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:13:20] [Socket 604] PASV
+[2015-06-17 오후 6:13:20] [Socket 604] 227 Entering Passive Mode (10,160,114,132,46,123).
+
+[2015-06-17 오후 6:13:20] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:20] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:20] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:20] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:13:20] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:20] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:13:20] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:20] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:13 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:13:20] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:20] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:20] [Socket 604] 213 230766472
+[2015-06-17 오후 6:13:20] Server FileSize = 230766472
+[2015-06-17 오후 6:13:20] [Socket 604] TYPE I
+[2015-06-17 오후 6:13:20] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:13:20] [Socket 604] PASV
+[2015-06-17 오후 6:13:20] [Socket 604] 227 Entering Passive Mode (10,160,114,132,46,124).
+
+[2015-06-17 오후 6:13:20] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:20] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:20] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:20] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:13:20] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:13:26] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:13:26] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:26] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:26] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:26] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:26] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:26] [Socket 636] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:13:26] [Socket 636] USER aaa
+[2015-06-17 오후 6:13:26] [Socket 636] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:13:26] [Socket 636] PASS aaa
+[2015-06-17 오후 6:13:26] [Socket 636] 230-logon successful
+
+[2015-06-17 오후 6:13:26] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:26] Local IP = 10.160.77.201, Port = 24022
+[2015-06-17 오후 6:13:26] [Socket 636] SYST
+[2015-06-17 오후 6:13:26] [Socket 636] 230 ==========================
+
+[2015-06-17 오후 6:13:26] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:13:26] Local IP = 10.160.77.201, Port = 24022
+[2015-06-17 오후 6:13:26] [Socket 636] 215 UNIX Type: L8
+[2015-06-17 오후 6:13:26] [Socket 636] CWD /MXFXD
+[2015-06-17 오후 6:13:26] [Socket 636] 200 directory changed
+[2015-06-17 오후 6:13:26] [Socket 636] TYPE A
+[2015-06-17 오후 6:13:26] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:13:26] [Socket 636] PASV
+[2015-06-17 오후 6:13:26] [Socket 636] 227 Entering Passive Mode (10,160,114,132,69,148).
+
+[2015-06-17 오후 6:13:26] [socket] [Socket 576] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:26] [WSAAsyncSelect] [Socket 576] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:26] [Socket 636] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 636] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:13:26] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 636] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:13:26] [closesocket] [Socket 576] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:26] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:13 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:13:26] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 636] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 636] 213 230766472
+[2015-06-17 오후 6:13:26] Server FileSize = 230766472
+[2015-06-17 오후 6:13:26] [Socket 636] TYPE I
+[2015-06-17 오후 6:13:26] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:13:26] [Socket 636] PASV
+[2015-06-17 오후 6:13:26] [Socket 636] 227 Entering Passive Mode (10,160,114,132,69,149).
+
+[2015-06-17 오후 6:13:26] [socket] [Socket 576] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:13:26] [WSAAsyncSelect] [Socket 576] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:13:26] [Socket 636] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:26] [Socket 636] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:13:26] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:13:31] [Socket 636] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:13:31] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:13:31] [closesocket] [Socket 576] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:13:31] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:02] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:02] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:02] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:02] [Socket 636] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:14:02] [Socket 636] USER aaa
+[2015-06-17 오후 6:14:02] [Socket 636] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:14:02] [Socket 636] PASS aaa
+[2015-06-17 오후 6:14:02] [Socket 636] 230-logon successful
+
+[2015-06-17 오후 6:14:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:02] Local IP = 10.160.77.201, Port = 26070
+[2015-06-17 오후 6:14:02] [Socket 636] SYST
+[2015-06-17 오후 6:14:02] [Socket 636] 230 ==========================
+
+[2015-06-17 오후 6:14:02] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:02] Local IP = 10.160.77.201, Port = 26070
+[2015-06-17 오후 6:14:02] [Socket 636] 215 UNIX Type: L8
+[2015-06-17 오후 6:14:02] [Socket 636] CWD /MXFXD
+[2015-06-17 오후 6:14:02] [Socket 636] 200 directory changed
+[2015-06-17 오후 6:14:02] [Socket 636] TYPE A
+[2015-06-17 오후 6:14:02] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:14:02] [Socket 636] PASV
+[2015-06-17 오후 6:14:02] [Socket 636] 227 Entering Passive Mode (10,160,114,132,124,104).
+[2015-06-17 오후 6:14:02] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:02] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:02] [Socket 636] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:02] [Socket 636] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:14:02] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:02] [Socket 636] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:14:02] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:02] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:14 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:14:02] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:02] [Socket 636] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:02] [Socket 636] 213 230766472
+[2015-06-17 오후 6:14:02] Server FileSize = 230766472
+[2015-06-17 오후 6:14:02] [Socket 636] TYPE I
+[2015-06-17 오후 6:14:02] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:14:02] [Socket 636] PASV
+[2015-06-17 오후 6:14:02] [Socket 636] 227 Entering Passive Mode (10,160,114,132,124,105).
+[2015-06-17 오후 6:14:02] [socket] [Socket 576] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:02] [WSAAsyncSelect] [Socket 576] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:02] [Socket 636] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:02] [Socket 636] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:14:02] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:07] [Socket 636] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:14:07] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:14:07] [closesocket] [Socket 576] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:07] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:07] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:07] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:07] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:07] [Socket 640] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:14:07] [Socket 640] USER aaa
+[2015-06-17 오후 6:14:07] [Socket 640] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:14:07] [Socket 640] PASS aaa
+[2015-06-17 오후 6:14:07] [Socket 640] 230-logon successful
+
+[2015-06-17 오후 6:14:07] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:07] Local IP = 10.160.77.201, Port = 27606
+[2015-06-17 오후 6:14:07] [Socket 640] SYST
+[2015-06-17 오후 6:14:07] [Socket 640] 230 ==========================
+
+[2015-06-17 오후 6:14:07] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:14:07] Local IP = 10.160.77.201, Port = 27606
+[2015-06-17 오후 6:14:07] [Socket 640] 215 UNIX Type: L8
+[2015-06-17 오후 6:14:07] [Socket 640] CWD /MXFXD
+[2015-06-17 오후 6:14:07] [Socket 640] 200 directory changed
+[2015-06-17 오후 6:14:07] [Socket 640] TYPE A
+[2015-06-17 오후 6:14:07] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:14:07] [Socket 640] PASV
+[2015-06-17 오후 6:14:07] [Socket 640] 227 Entering Passive Mode (10,160,114,132,58,226).
+
+[2015-06-17 오후 6:14:07] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:07] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:07] [Socket 640] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:07] [Socket 640] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:14:07] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:07] [Socket 640] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:14:07] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:07] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:14 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:14:07] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:07] [Socket 640] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:07] [Socket 640] 213 230766472
+[2015-06-17 오후 6:14:07] Server FileSize = 230766472
+[2015-06-17 오후 6:14:07] [Socket 640] TYPE I
+[2015-06-17 오후 6:14:07] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:14:07] [Socket 640] PASV
+[2015-06-17 오후 6:14:07] [Socket 640] 227 Entering Passive Mode (10,160,114,132,58,227).
+
+[2015-06-17 오후 6:14:07] [socket] [Socket 656] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:14:07] [WSAAsyncSelect] [Socket 656] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:14:07] [Socket 640] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:08] [Socket 640] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:14:08] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:14:12] [Socket 640] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:14:12] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:14:12] [closesocket] [Socket 656] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:14:12] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:15:59] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:15:59] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:15:59] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:15:59] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:15:59] [Socket 604] USER aaa
+[2015-06-17 오후 6:15:59] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:15:59] [Socket 604] PASS aaa
+[2015-06-17 오후 6:15:59] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:15:59] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:15:59] Local IP = 10.160.77.201, Port = 31446
+[2015-06-17 오후 6:15:59] [Socket 604] SYST
+[2015-06-17 오후 6:15:59] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:15:59] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:15:59] Local IP = 10.160.77.201, Port = 31446
+[2015-06-17 오후 6:16:00] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:16:00] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:16:00] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:16:00] [Socket 604] TYPE A
+[2015-06-17 오후 6:16:00] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:16:00] [Socket 604] PASV
+[2015-06-17 오후 6:16:00] [Socket 604] 227 Entering Passive Mode (10,160,114,132,67,180).
+
+[2015-06-17 오후 6:16:00] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:00] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:00] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:00] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:16:00] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:00] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:16:00] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:00] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:16 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:16:00] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:00] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:00] [Socket 604] 213 230766472
+[2015-06-17 오후 6:16:00] Server FileSize = 230766472
+[2015-06-17 오후 6:16:00] [Socket 604] TYPE I
+[2015-06-17 오후 6:16:00] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:16:00] [Socket 604] PASV
+[2015-06-17 오후 6:16:00] [Socket 604] 227 Entering Passive Mode (10,160,114,132,67,181).
+
+[2015-06-17 오후 6:16:00] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:00] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:00] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:00] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:16:00] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:16:04] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:16:04] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:04] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:04] [socket] [Socket 628] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:04] [WSAAsyncSelect] [Socket 628] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:04] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:04] [Socket 628] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:16:04] [Socket 628] USER aaa
+[2015-06-17 오후 6:16:04] [Socket 628] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:16:04] [Socket 628] PASS aaa
+[2015-06-17 오후 6:16:04] [Socket 628] 230-logon successful
+
+[2015-06-17 오후 6:16:04] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:04] Local IP = 10.160.77.201, Port = 32470
+[2015-06-17 오후 6:16:04] [Socket 628] SYST
+[2015-06-17 오후 6:16:04] [Socket 628] 230 ==========================
+
+[2015-06-17 오후 6:16:04] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:04] Local IP = 10.160.77.201, Port = 32470
+[2015-06-17 오후 6:16:04] [Socket 628] 215 UNIX Type: L8
+[2015-06-17 오후 6:16:04] [Socket 628] CWD /MXFXD
+[2015-06-17 오후 6:16:04] [Socket 628] 200 directory changed
+[2015-06-17 오후 6:16:04] [Socket 628] TYPE A
+[2015-06-17 오후 6:16:04] [Socket 628] 200 TYPE command successful
+[2015-06-17 오후 6:16:04] [Socket 628] PASV
+[2015-06-17 오후 6:16:04] [Socket 628] 227 Entering Passive Mode (10,160,114,132,85,128).
+
+[2015-06-17 오후 6:16:04] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:04] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:04] [Socket 628] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [Socket 628] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:16:04] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [recv] [Socket 648] Receive 데이타가 없습니다.
+[2015-06-17 오후 6:16:04] [Socket 628] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:16:04] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:04] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:16 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:16:04] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [Socket 628] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [Socket 628] 213 230766472
+[2015-06-17 오후 6:16:04] Server FileSize = 230766472
+[2015-06-17 오후 6:16:04] [Socket 628] TYPE I
+[2015-06-17 오후 6:16:04] [Socket 628] 200 TYPE command successful
+[2015-06-17 오후 6:16:04] [Socket 628] PASV
+[2015-06-17 오후 6:16:04] [Socket 628] 227 Entering Passive Mode (10,160,114,132,85,129).
+
+[2015-06-17 오후 6:16:04] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:04] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:04] [Socket 628] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:04] [Socket 628] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:16:04] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:09] [Socket 628] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:16:09] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:16:09] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:09] [closesocket] [Socket 628] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:42] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:42] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:42] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:42] [Socket 640] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:16:42] [Socket 640] USER aaa
+[2015-06-17 오후 6:16:42] [Socket 640] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:16:42] [Socket 640] PASS aaa
+[2015-06-17 오후 6:16:42] [Socket 640] 230-logon successful
+
+[2015-06-17 오후 6:16:42] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:42] Local IP = 10.160.77.201, Port = 34774
+[2015-06-17 오후 6:16:42] [Socket 640] SYST
+[2015-06-17 오후 6:16:42] [Socket 640] 230 ==========================
+
+[2015-06-17 오후 6:16:42] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:42] Local IP = 10.160.77.201, Port = 34774
+[2015-06-17 오후 6:16:43] [Socket 640] 215 UNIX Type: L8
+[2015-06-17 오후 6:16:43] [Socket 640] CWD /MXFXD
+[2015-06-17 오후 6:16:43] [Socket 640] 200 directory changed
+[2015-06-17 오후 6:16:43] [Socket 640] TYPE A
+[2015-06-17 오후 6:16:43] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:16:43] [Socket 640] PASV
+[2015-06-17 오후 6:16:43] [Socket 640] 227 Entering Passive Mode (10,160,114,132,64,36).
+[2015-06-17 오후 6:16:43] [socket] [Socket 652] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:43] [WSAAsyncSelect] [Socket 652] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:43] [Socket 640] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:43] [Socket 640] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:16:43] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:43] [Socket 640] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:16:43] [closesocket] [Socket 652] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:43] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:16 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:16:43] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:43] [Socket 640] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:43] [Socket 640] 213 230766472
+[2015-06-17 오후 6:16:43] Server FileSize = 230766472
+[2015-06-17 오후 6:16:43] [Socket 640] TYPE I
+[2015-06-17 오후 6:16:43] [Socket 640] 200 TYPE command successful
+[2015-06-17 오후 6:16:43] [Socket 640] PASV
+[2015-06-17 오후 6:16:43] [Socket 640] 227 Entering Passive Mode (10,160,114,132,64,37).
+[2015-06-17 오후 6:16:43] [socket] [Socket 652] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:43] [WSAAsyncSelect] [Socket 652] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:43] [Socket 640] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:43] [Socket 640] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:16:43] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 640] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:16:48] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:16:48] [closesocket] [Socket 652] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:48] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:48] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:48] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:48] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:48] [Socket 648] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:16:48] [Socket 648] USER aaa
+[2015-06-17 오후 6:16:48] [Socket 648] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:16:48] [Socket 648] PASS aaa
+[2015-06-17 오후 6:16:48] [Socket 648] 230-logon successful
+
+[2015-06-17 오후 6:16:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:48] Local IP = 10.160.77.201, Port = 36310
+[2015-06-17 오후 6:16:48] [Socket 648] SYST
+[2015-06-17 오후 6:16:48] [Socket 648] 230 ==========================
+
+[2015-06-17 오후 6:16:48] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:16:48] Local IP = 10.160.77.201, Port = 36310
+[2015-06-17 오후 6:16:48] [Socket 648] 215 UNIX Type: L8
+[2015-06-17 오후 6:16:48] [Socket 648] CWD /MXFXD
+[2015-06-17 오후 6:16:48] [Socket 648] 200 directory changed
+[2015-06-17 오후 6:16:48] [Socket 648] TYPE A
+[2015-06-17 오후 6:16:48] [Socket 648] 200 TYPE command successful
+[2015-06-17 오후 6:16:48] [Socket 648] PASV
+[2015-06-17 오후 6:16:48] [Socket 648] 227 Entering Passive Mode (10,160,114,132,85,42).
+[2015-06-17 오후 6:16:48] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:48] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:48] [Socket 648] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 648] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:16:48] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 648] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:16:48] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:48] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:16 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:16:48] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 648] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 648] 213 230766472
+[2015-06-17 오후 6:16:48] Server FileSize = 230766472
+[2015-06-17 오후 6:16:48] [Socket 648] TYPE I
+[2015-06-17 오후 6:16:48] [Socket 648] 200 TYPE command successful
+[2015-06-17 오후 6:16:48] [Socket 648] PASV
+[2015-06-17 오후 6:16:48] [Socket 648] 227 Entering Passive Mode (10,160,114,132,85,43).
+[2015-06-17 오후 6:16:48] [socket] [Socket 660] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:16:48] [WSAAsyncSelect] [Socket 660] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:16:48] [Socket 648] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:48] [Socket 648] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:16:48] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:16:53] [Socket 648] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:16:53] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:16:53] [closesocket] [Socket 660] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:16:53] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:33] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:33] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:33] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:33] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:17:33] [Socket 604] USER aaa
+[2015-06-17 오후 6:17:33] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:17:33] [Socket 604] PASS aaa
+[2015-06-17 오후 6:17:33] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:17:33] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:33] Local IP = 10.160.77.201, Port = 38102
+[2015-06-17 오후 6:17:33] [Socket 604] SYST
+[2015-06-17 오후 6:17:33] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:17:33] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:33] Local IP = 10.160.77.201, Port = 38102
+[2015-06-17 오후 6:17:33] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:17:33] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:17:33] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:17:33] [Socket 604] TYPE A
+[2015-06-17 오후 6:17:33] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:17:33] [Socket 604] PASV
+[2015-06-17 오후 6:17:33] [Socket 604] 227 Entering Passive Mode (10,160,114,132,90,2).
+
+[2015-06-17 오후 6:17:33] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:33] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:33] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:33] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:17:33] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:33] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:17:33] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:33] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:17 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:17:33] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:33] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:33] [Socket 604] 213 230766472
+[2015-06-17 오후 6:17:33] Server FileSize = 230766472
+[2015-06-17 오후 6:17:33] [Socket 604] TYPE I
+[2015-06-17 오후 6:17:34] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:17:34] [Socket 604] PASV
+[2015-06-17 오후 6:17:34] [Socket 604] 227 Entering Passive Mode (10,160,114,132,90,3).
+
+[2015-06-17 오후 6:17:34] [socket] [Socket 640] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:34] [WSAAsyncSelect] [Socket 640] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:34] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:34] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:17:34] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:17:38] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:17:38] [closesocket] [Socket 640] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:38] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:38] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:38] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:38] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:38] [Socket 636] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:17:38] [Socket 636] USER aaa
+[2015-06-17 오후 6:17:38] [Socket 636] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:17:38] [Socket 636] PASS aaa
+[2015-06-17 오후 6:17:38] [Socket 636] 230-logon successful
+
+[2015-06-17 오후 6:17:38] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:38] Local IP = 10.160.77.201, Port = 39126
+[2015-06-17 오후 6:17:38] [Socket 636] SYST
+[2015-06-17 오후 6:17:38] [Socket 636] 230 ==========================
+
+[2015-06-17 오후 6:17:38] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:17:38] Local IP = 10.160.77.201, Port = 39126
+[2015-06-17 오후 6:17:38] [Socket 636] 215 UNIX Type: L8
+[2015-06-17 오후 6:17:38] [Socket 636] CWD /MXFXD
+[2015-06-17 오후 6:17:38] [Socket 636] 200 directory changed
+[2015-06-17 오후 6:17:38] [Socket 636] TYPE A
+[2015-06-17 오후 6:17:38] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:17:38] [Socket 636] PASV
+[2015-06-17 오후 6:17:38] [Socket 636] 227 Entering Passive Mode (10,160,114,132,107,190).
+[2015-06-17 오후 6:17:38] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:38] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:38] [Socket 636] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [Socket 636] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:17:38] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [recv] [Socket 604] Receive 데이타가 없습니다.
+[2015-06-17 오후 6:17:38] [Socket 636] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:17:38] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:38] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:17 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:17:38] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [Socket 636] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [Socket 636] 213 230766472
+[2015-06-17 오후 6:17:38] Server FileSize = 230766472
+[2015-06-17 오후 6:17:38] [Socket 636] TYPE I
+[2015-06-17 오후 6:17:38] [Socket 636] 200 TYPE command successful
+[2015-06-17 오후 6:17:38] [Socket 636] PASV
+[2015-06-17 오후 6:17:38] [Socket 636] 227 Entering Passive Mode (10,160,114,132,107,191).
+[2015-06-17 오후 6:17:38] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:17:38] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:17:38] [Socket 636] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:38] [Socket 636] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:17:38] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:17:43] [Socket 636] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:17:43] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:17:43] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:17:43] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:16] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:16] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:16] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:16] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:19:16] [Socket 604] USER aaa
+[2015-06-17 오후 6:19:16] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:19:16] [Socket 604] PASS aaa
+[2015-06-17 오후 6:19:16] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:19:16] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:16] Local IP = 10.160.77.201, Port = 43734
+[2015-06-17 오후 6:19:16] [Socket 604] SYST
+[2015-06-17 오후 6:19:16] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:19:16] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:16] Local IP = 10.160.77.201, Port = 43734
+[2015-06-17 오후 6:19:16] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:19:16] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:19:16] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:19:16] [Socket 604] TYPE A
+[2015-06-17 오후 6:19:16] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:19:16] [Socket 604] PASV
+[2015-06-17 오후 6:19:16] [Socket 604] 227 Entering Passive Mode (10,160,114,132,62,162).
+
+[2015-06-17 오후 6:19:16] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:16] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:16] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:16] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:19:16] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:16] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:19:16] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:16] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:19 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:19:16] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:16] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:16] [Socket 604] 213 230766472
+[2015-06-17 오후 6:19:16] Server FileSize = 230766472
+[2015-06-17 오후 6:19:16] [Socket 604] TYPE I
+[2015-06-17 오후 6:19:16] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:19:16] [Socket 604] PASV
+[2015-06-17 오후 6:19:16] [Socket 604] 227 Entering Passive Mode (10,160,114,132,62,163).
+
+[2015-06-17 오후 6:19:16] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:16] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:16] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:16] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:19:16] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:21] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:19:21] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:19:21] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:21] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:21] [socket] [Socket 624] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:21] [WSAAsyncSelect] [Socket 624] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:21] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:21] [Socket 624] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:19:21] [Socket 624] USER aaa
+[2015-06-17 오후 6:19:21] [Socket 624] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:19:21] [Socket 624] PASS aaa
+[2015-06-17 오후 6:19:21] [Socket 624] 230-logon successful
+
+[2015-06-17 오후 6:19:21] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:21] Local IP = 10.160.77.201, Port = 44502
+[2015-06-17 오후 6:19:21] [Socket 624] SYST
+[2015-06-17 오후 6:19:21] [Socket 624] 230 ==========================
+
+[2015-06-17 오후 6:19:21] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:19:21] Local IP = 10.160.77.201, Port = 44502
+[2015-06-17 오후 6:19:21] [Socket 624] 215 UNIX Type: L8
+[2015-06-17 오후 6:19:21] [Socket 624] CWD /MXFXD
+[2015-06-17 오후 6:19:21] [Socket 624] 200 directory changed
+[2015-06-17 오후 6:19:21] [Socket 624] TYPE A
+[2015-06-17 오후 6:19:21] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:19:21] [Socket 624] PASV
+[2015-06-17 오후 6:19:21] [Socket 624] 227 Entering Passive Mode (10,160,114,132,82,128).
+
+[2015-06-17 오후 6:19:21] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:21] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:21] [Socket 624] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:21] [Socket 624] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:19:21] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:21] [recv] [Socket 604] Receive 데이타가 없습니다.
+[2015-06-17 오후 6:19:22] [Socket 624] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:19:22] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:22] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:19 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:19:22] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:22] [Socket 624] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:22] [Socket 624] 213 230766472
+[2015-06-17 오후 6:19:22] Server FileSize = 230766472
+[2015-06-17 오후 6:19:22] [Socket 624] TYPE I
+[2015-06-17 오후 6:19:22] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:19:22] [Socket 624] PASV
+[2015-06-17 오후 6:19:22] [Socket 624] 227 Entering Passive Mode (10,160,114,132,82,129).
+
+[2015-06-17 오후 6:19:22] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:19:22] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:19:22] [Socket 624] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:22] [Socket 624] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:19:22] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:19:26] [Socket 624] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:19:26] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:19:26] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:19:26] [closesocket] [Socket 624] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:44] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:44] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:44] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:44] [Socket 604] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:25:44] [Socket 604] USER aaa
+[2015-06-17 오후 6:25:44] [Socket 604] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:25:44] [Socket 604] PASS aaa
+[2015-06-17 오후 6:25:44] [Socket 604] 230-logon successful
+
+[2015-06-17 오후 6:25:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:44] Local IP = 10.160.77.201, Port = 58838
+[2015-06-17 오후 6:25:44] [Socket 604] SYST
+[2015-06-17 오후 6:25:44] [Socket 604] 230 ==========================
+
+[2015-06-17 오후 6:25:44] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:44] Local IP = 10.160.77.201, Port = 58838
+[2015-06-17 오후 6:25:44] [Socket 604] 215 UNIX Type: L8
+[2015-06-17 오후 6:25:44] [Socket 604] CWD /MXFXD
+[2015-06-17 오후 6:25:44] [Socket 604] 200 directory changed
+[2015-06-17 오후 6:25:44] [Socket 604] TYPE A
+[2015-06-17 오후 6:25:44] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:25:44] [Socket 604] PASV
+[2015-06-17 오후 6:25:44] [Socket 604] 227 Entering Passive Mode (10,160,114,132,116,141).
+[2015-06-17 오후 6:25:44] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:44] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:44] [Socket 604] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:44] [Socket 604] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:25:44] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:44] [Socket 604] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:25:44] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:44] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:25 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:25:44] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:44] [Socket 604] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:44] [Socket 604] 213 230766472
+[2015-06-17 오후 6:25:44] Server FileSize = 230766472
+[2015-06-17 오후 6:25:44] [Socket 604] TYPE I
+[2015-06-17 오후 6:25:44] [Socket 604] 200 TYPE command successful
+[2015-06-17 오후 6:25:44] [Socket 604] PASV
+[2015-06-17 오후 6:25:44] [Socket 604] 227 Entering Passive Mode (10,160,114,132,116,142).
+[2015-06-17 오후 6:25:44] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:44] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:44] [Socket 604] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:44] [Socket 604] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:25:44] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 604] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:25:49] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:25:49] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:49] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:49] [socket] [Socket 624] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:49] [WSAAsyncSelect] [Socket 624] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:49] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:49] [Socket 624] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:25:49] [Socket 624] USER aaa
+[2015-06-17 오후 6:25:49] [Socket 624] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:25:49] [Socket 624] PASS aaa
+[2015-06-17 오후 6:25:49] [Socket 624] 230-logon successful
+
+[2015-06-17 오후 6:25:49] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:49] Local IP = 10.160.77.201, Port = 59606
+[2015-06-17 오후 6:25:49] [Socket 624] SYST
+[2015-06-17 오후 6:25:49] [Socket 624] 230 ==========================
+
+[2015-06-17 오후 6:25:49] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:49] Local IP = 10.160.77.201, Port = 59606
+[2015-06-17 오후 6:25:49] [Socket 624] 215 UNIX Type: L8
+[2015-06-17 오후 6:25:49] [Socket 624] CWD /MXFXD
+[2015-06-17 오후 6:25:49] [Socket 624] 200 directory changed
+[2015-06-17 오후 6:25:49] [Socket 624] TYPE A
+[2015-06-17 오후 6:25:49] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:25:49] [Socket 624] PASV
+[2015-06-17 오후 6:25:49] [Socket 624] 227 Entering Passive Mode (10,160,114,132,50,123).
+
+[2015-06-17 오후 6:25:49] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:49] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:49] [Socket 624] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 624] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:25:49] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 624] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:25:49] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:49] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:25 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:25:49] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 624] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 624] 213 230766472
+[2015-06-17 오후 6:25:49] Server FileSize = 230766472
+[2015-06-17 오후 6:25:49] [Socket 624] TYPE I
+[2015-06-17 오후 6:25:49] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:25:49] [Socket 624] PASV
+[2015-06-17 오후 6:25:49] [Socket 624] 227 Entering Passive Mode (10,160,114,132,50,124).
+
+[2015-06-17 오후 6:25:49] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:49] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:49] [Socket 624] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:49] [Socket 624] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:25:49] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:54] [Socket 624] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:25:54] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:25:54] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:54] [closesocket] [Socket 624] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:25:59] [socket] [Socket 624] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:59] [WSAAsyncSelect] [Socket 624] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:59] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:59] [Socket 624] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:25:59] [Socket 624] USER aaa
+[2015-06-17 오후 6:25:59] [Socket 624] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:25:59] [Socket 624] PASS aaa
+[2015-06-17 오후 6:25:59] [Socket 624] 230-logon successful
+
+[2015-06-17 오후 6:25:59] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:59] Local IP = 10.160.77.201, Port = 60374
+[2015-06-17 오후 6:25:59] [Socket 624] SYST
+[2015-06-17 오후 6:25:59] [Socket 624] 230 ==========================
+
+[2015-06-17 오후 6:25:59] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:25:59] Local IP = 10.160.77.201, Port = 60374
+[2015-06-17 오후 6:25:59] [Socket 624] 215 UNIX Type: L8
+[2015-06-17 오후 6:25:59] [Socket 624] CWD /MXFXD
+[2015-06-17 오후 6:25:59] [Socket 624] 200 directory changed
+[2015-06-17 오후 6:25:59] [Socket 624] TYPE A
+[2015-06-17 오후 6:25:59] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:25:59] [Socket 624] PASV
+[2015-06-17 오후 6:25:59] [Socket 624] 227 Entering Passive Mode (10,160,114,132,90,225).
+
+[2015-06-17 오후 6:25:59] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:25:59] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:25:59] [Socket 624] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:25:59] [Socket 624] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:25:59] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:00] [Socket 624] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:26:00] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:00] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:26 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:26:00] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:00] [Socket 624] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:00] [Socket 624] 213 230766472
+[2015-06-17 오후 6:26:00] Server FileSize = 230766472
+[2015-06-17 오후 6:26:00] [Socket 624] TYPE I
+[2015-06-17 오후 6:26:00] [Socket 624] 200 TYPE command successful
+[2015-06-17 오후 6:26:00] [Socket 624] PASV
+[2015-06-17 오후 6:26:00] [Socket 624] 227 Entering Passive Mode (10,160,114,132,90,226).
+
+[2015-06-17 오후 6:26:00] [socket] [Socket 604] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:00] [WSAAsyncSelect] [Socket 604] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:00] [Socket 624] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:00] [Socket 624] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:26:00] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:04] [Socket 624] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:26:04] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:26:04] [closesocket] [Socket 604] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:04] [closesocket] [Socket 624] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:04] [socket] [Socket 576] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:04] [WSAAsyncSelect] [Socket 576] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:04] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:04] [Socket 576] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:26:04] [Socket 576] USER aaa
+[2015-06-17 오후 6:26:04] [Socket 576] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:26:04] [Socket 576] PASS aaa
+[2015-06-17 오후 6:26:04] [Socket 576] 230-logon successful
+
+[2015-06-17 오후 6:26:04] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:04] Local IP = 10.160.77.201, Port = 61654
+[2015-06-17 오후 6:26:04] [Socket 576] SYST
+[2015-06-17 오후 6:26:04] [Socket 576] 230 ==========================
+
+[2015-06-17 오후 6:26:04] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:04] Local IP = 10.160.77.201, Port = 61654
+[2015-06-17 오후 6:26:05] [Socket 576] 215 UNIX Type: L8
+[2015-06-17 오후 6:26:05] [Socket 576] CWD /MXFXD
+[2015-06-17 오후 6:26:05] [Socket 576] 200 directory changed
+[2015-06-17 오후 6:26:05] [Socket 576] TYPE A
+[2015-06-17 오후 6:26:05] [Socket 576] 200 TYPE command successful
+[2015-06-17 오후 6:26:05] [Socket 576] PASV
+[2015-06-17 오후 6:26:05] [Socket 576] 227 Entering Passive Mode (10,160,114,132,110,207).
+[2015-06-17 오후 6:26:05] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:05] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:05] [Socket 576] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:05] [Socket 576] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:26:05] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:05] [Socket 576] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:26:05] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:05] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:26 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:26:05] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:05] [Socket 576] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:05] [Socket 576] 213 230766472
+[2015-06-17 오후 6:26:05] Server FileSize = 230766472
+[2015-06-17 오후 6:26:05] [Socket 576] TYPE I
+[2015-06-17 오후 6:26:05] [Socket 576] 200 TYPE command successful
+[2015-06-17 오후 6:26:05] [Socket 576] PASV
+[2015-06-17 오후 6:26:05] [Socket 576] 227 Entering Passive Mode (10,160,114,132,110,208).
+[2015-06-17 오후 6:26:05] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:05] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:05] [Socket 576] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:05] [Socket 576] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:26:05] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:09] [Socket 576] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:26:09] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:26:09] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:09] [closesocket] [Socket 576] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:27] [socket] [Socket 600] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:27] [WSAAsyncSelect] [Socket 600] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:27] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:27] [Socket 600] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:26:27] [Socket 600] USER aaa
+[2015-06-17 오후 6:26:27] [Socket 600] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:26:27] [Socket 600] PASS aaa
+[2015-06-17 오후 6:26:27] [Socket 600] 230-logon successful
+
+[2015-06-17 오후 6:26:27] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:27] Local IP = 10.160.77.201, Port = 63190
+[2015-06-17 오후 6:26:27] [Socket 600] SYST
+[2015-06-17 오후 6:26:27] [Socket 600] 230 ==========================
+
+[2015-06-17 오후 6:26:27] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:26:27] Local IP = 10.160.77.201, Port = 63190
+[2015-06-17 오후 6:26:27] [Socket 600] 215 UNIX Type: L8
+[2015-06-17 오후 6:26:27] [Socket 600] CWD /MXFXD
+[2015-06-17 오후 6:26:27] [Socket 600] 200 directory changed
+[2015-06-17 오후 6:26:27] [Socket 600] TYPE A
+[2015-06-17 오후 6:26:27] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:26:27] [Socket 600] PASV
+[2015-06-17 오후 6:26:27] [Socket 600] 227 Entering Passive Mode (10,160,114,132,112,159).
+[2015-06-17 오후 6:26:27] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:27] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:27] [Socket 600] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:27] [Socket 600] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:26:27] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:27] [Socket 600] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:26:27] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:27] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:26 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:26:27] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:27] [Socket 600] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:27] [Socket 600] 213 230766472
+[2015-06-17 오후 6:26:27] Server FileSize = 230766472
+[2015-06-17 오후 6:26:27] [Socket 600] TYPE I
+[2015-06-17 오후 6:26:27] [Socket 600] 200 TYPE command successful
+[2015-06-17 오후 6:26:27] [Socket 600] PASV
+[2015-06-17 오후 6:26:27] [Socket 600] 227 Entering Passive Mode (10,160,114,132,112,160).
+[2015-06-17 오후 6:26:27] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:27] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:27] [Socket 600] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:27] [Socket 600] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:26:27] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:26:32] [Socket 600] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:26:32] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:26:32] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:32] [closesocket] [Socket 600] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:32] [socket] [Socket 620] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:26:32] [WSAAsyncSelect] [Socket 620] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:26:32] [Error] [FD_CONNECT] 원인을 알 수 없는 에러입니다.
+[2015-06-17 오후 6:26:32] [closesocket] [Socket 620] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:26:32] [Error] [closesocket] [Socket 620] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 6:29:05] [socket] [Socket 596] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:05] [WSAAsyncSelect] [Socket 596] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:05] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:05] [Socket 596] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:29:06] [Socket 596] USER aaa
+[2015-06-17 오후 6:29:06] [Socket 596] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:29:06] [Socket 596] PASS aaa
+[2015-06-17 오후 6:29:06] [Socket 596] 230-logon successful
+
+[2015-06-17 오후 6:29:06] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:06] Local IP = 10.160.77.201, Port = 4055
+[2015-06-17 오후 6:29:06] [Socket 596] SYST
+[2015-06-17 오후 6:29:06] [Socket 596] 230 ==========================
+
+[2015-06-17 오후 6:29:06] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:06] Local IP = 10.160.77.201, Port = 4055
+[2015-06-17 오후 6:29:06] [Socket 596] 215 UNIX Type: L8
+[2015-06-17 오후 6:29:06] [Socket 596] CWD /MXFXD
+[2015-06-17 오후 6:29:06] [Socket 596] 200 directory changed
+[2015-06-17 오후 6:29:06] [Socket 596] TYPE A
+[2015-06-17 오후 6:29:06] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:29:06] [Socket 596] PASV
+[2015-06-17 오후 6:29:06] [Socket 596] 227 Entering Passive Mode (10,160,114,132,45,57).
+[2015-06-17 오후 6:29:06] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:06] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:06] [Socket 596] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:06] [Socket 596] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:29:06] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:06] [Socket 596] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:29:06] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:29:06] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:29 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:29:06] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:06] [Socket 596] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:06] [Socket 596] 213 230766472
+[2015-06-17 오후 6:29:06] Server FileSize = 230766472
+[2015-06-17 오후 6:29:06] [Socket 596] TYPE I
+[2015-06-17 오후 6:29:06] [Socket 596] 200 TYPE command successful
+[2015-06-17 오후 6:29:06] [Socket 596] PASV
+[2015-06-17 오후 6:29:06] [Socket 596] 227 Entering Passive Mode (10,160,114,132,45,58).
+[2015-06-17 오후 6:29:06] [socket] [Socket 636] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:06] [WSAAsyncSelect] [Socket 636] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:06] [Socket 596] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:06] [Socket 596] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:29:06] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 596] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:29:11] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:29:11] [closesocket] [Socket 636] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:29:11] [closesocket] [Socket 596] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:29:11] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:11] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:11] Connect Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:11] [Socket 632] 220 Connected to - FTP Server V7.5.14.0(Unicode), LLM instance 0
+
+[2015-06-17 오후 6:29:11] [Socket 632] USER aaa
+[2015-06-17 오후 6:29:11] [Socket 632] 331 if anonymous access, send email name as PASS
+
+[2015-06-17 오후 6:29:11] [Socket 632] PASS aaa
+[2015-06-17 오후 6:29:11] [Socket 632] 230-logon successful
+
+[2015-06-17 오후 6:29:11] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:11] Local IP = 10.160.77.201, Port = 5079
+[2015-06-17 오후 6:29:11] [Socket 632] SYST
+[2015-06-17 오후 6:29:11] [Socket 632] 230 ==========================
+
+[2015-06-17 오후 6:29:11] Login Success, IP = 10.160.114.138, Port = 2098
+[2015-06-17 오후 6:29:11] Local IP = 10.160.77.201, Port = 5079
+[2015-06-17 오후 6:29:11] [Socket 632] 215 UNIX Type: L8
+[2015-06-17 오후 6:29:11] [Socket 632] CWD /MXFXD
+[2015-06-17 오후 6:29:11] [Socket 632] 200 directory changed
+[2015-06-17 오후 6:29:11] [Socket 632] TYPE A
+[2015-06-17 오후 6:29:11] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:29:11] [Socket 632] PASV
+[2015-06-17 오후 6:29:11] [Socket 632] 227 Entering Passive Mode (10,160,114,132,65,7).
+
+[2015-06-17 오후 6:29:11] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:11] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:11] [Socket 632] LIST 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 632] 150 Opening ASCII mode data connection
+
+[2015-06-17 오후 6:29:11] File List Download Start, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 632] 226 LIST Transfer Complete
+
+[2015-06-17 오후 6:29:11] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:29:11] List = -r-xr-xrw-   1 owner    group       230766472 Jun 17 18:29 20150424151359_1.mxfxd
+
+[2015-06-17 오후 6:29:11] File List Download Success, FilePath = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 632] SIZE 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 632] 213 230766472
+[2015-06-17 오후 6:29:11] Server FileSize = 230766472
+[2015-06-17 오후 6:29:11] [Socket 632] TYPE I
+[2015-06-17 오후 6:29:11] [Socket 632] 200 TYPE command successful
+[2015-06-17 오후 6:29:11] [Socket 632] PASV
+[2015-06-17 오후 6:29:11] [Socket 632] 227 Entering Passive Mode (10,160,114,132,65,8).
+
+[2015-06-17 오후 6:29:11] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 6:29:11] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 6:29:11] [Socket 632] RETR 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:11] [Socket 632] 150 RETR command opening data connection
+
+[2015-06-17 오후 6:29:11] Download Start, TaskID = 1, FileName = 20150424151359_1.mxfxd
+[2015-06-17 오후 6:29:16] [Socket 632] 226 RETR Transfer Complete(TRANSACTION_SUCCESS)
+[2015-06-17 오후 6:29:16] Download Success, TaskID = 1, FileName = 20150424151359_1.mxfxd, FileSize = 230766472, CopySize = 226396256
+[2015-06-17 오후 6:29:16] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 6:29:16] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:11:11] [socket] [Socket 632] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:11:11] [WSAAsyncSelect] [Socket 632] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:11:32] [Error] [FD_CONNECT] [Socket 632] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:11:32] [closesocket] [Socket 632] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:11:32] [Error] [closesocket] [Socket 632] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 9:15:32] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:15:32] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:15:54] [Error] [FD_CONNECT] [Socket 644] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:15:54] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:16:16] [Error] [closesocket] [Socket 644] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 9:16:56] [socket] [Socket 648] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:16:56] [WSAAsyncSelect] [Socket 648] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:17:17] [Error] [FD_CONNECT] [Socket 648] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:17:17] [closesocket] [Socket 648] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:19:57] [socket] [Socket 652] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:19:57] [WSAAsyncSelect] [Socket 652] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:20:18] [Error] [FD_CONNECT] [Socket 652] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:20:18] [closesocket] [Socket 652] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:20:18] [Error] [closesocket] [Socket 652] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 9:20:54] [socket] [Socket 684] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:20:54] [WSAAsyncSelect] [Socket 684] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:21:15] [Error] [FD_CONNECT] [Socket 684] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:21:15] [closesocket] [Socket 684] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:21:28] [Error] [closesocket] [Socket 684] 기술자(descriptor)가 소켓 기술자가 아닙니다.
+[2015-06-17 오후 9:23:05] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:23:05] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:23:26] [Error] [FD_CONNECT] [Socket 644] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:23:26] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.
+[2015-06-17 오후 9:32:23] [socket] [Socket 644] 소켓이 정상적으로 생성되었습니다.
+[2015-06-17 오후 9:32:23] [WSAAsyncSelect] [Socket 644] 정상적으로 AsyncSelect 되었습니다.
+[2015-06-17 오후 9:32:45] [Error] [FD_CONNECT] [Socket 644] 접속이 네트웍 실패나 상대방 시스템의 응답 실패로 인하여 드랍 되어 버렸습니다.
+[2015-06-17 오후 9:32:45] [closesocket] [Socket 644] 소켓이 정상적으로 해제되었습니다.

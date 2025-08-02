@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.690,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\AudioControl.dproj=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\AudioContr.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.571,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\AudioContr.dproj=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\AudioControl.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.313,D:\User Data\Projects\2013\프로젝트 지원\Audio Play Control Interface\UnitAudioPlayControl.pas=D:\User Data\Projects\2013\프로젝트 지원\Audio Play Control Interface\UnitAudioControl.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.783,C:\Users\Administrator\Documents\RAD Studio\Projects\Project16.dproj=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\AudioControl.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.546,D:\User Data\Projects\2013\Supported Project\Audio Play Control Interface\UnitVUMeterFilter.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.763,=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.052,D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\Unit1.pas=D:\User Data\Projects\2013\프로젝트 지원\Audio Control Interface\UnitAudioControl.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.714,D:\User Data\Projects\2013\프로젝트 지원\Audio Play Control Interface\AudioPlayControl.dproj=D:\User Data\Projects\2013\프로젝트 지원\Audio Play Control Interface\AudioControl.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.021,=D:\User Data\Projects\2013\Supported Project\Audio Play Control Interface\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.846,D:\User Data\Projects\2013\Supported Project\Audio Play Control Interface\Unit1.pas=D:\User Data\Projects\2013\Supported Project\Audio Play Control Interface\UnitVUMeterFilter.pas</Transaction>
+  </Transactions>
+</BorlandProject>

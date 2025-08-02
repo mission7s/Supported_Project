@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="DD" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="SW">{33D9A760-90C8-11D0-BD43-00A0C911CE86}</Codec>
+          <CodecName>Windows Media Screen V7</CodecName>
+          <Width>640</Width>
+          <Height>480</Height>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>700000</Bitrate>
+        </StandardSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="SW">{33D9A761-90C8-11D0-BD43-00A0C911CE86}</Codec>
+          <CodecName>ACELP.net</CodecName>
+          <SampleRate>44100</SampleRate>
+          <Channels>2</Channels>
+          <Bitrate>48000</Bitrate>
+        </StandardSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

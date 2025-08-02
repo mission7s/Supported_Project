@@ -1,0 +1,136 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(FEA6E420-D018-4871-992C-EADB5EA6620A), 
+  version(1.0), 
+  helpstring("gsAudioConforming Filter Library")
+]
+library gsAudioConformingLib
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(F70BAFA1-64D5-4073-B7E1-B36470B8574D), 
+		version(1.0),
+		helpstring("Audio mixer modes enumeration")
+	]
+	typedef enum gsMixerModes
+	{
+		mmAsIs			= 0,
+		mmCustom		= 1
+	} gsMixerModes;
+
+	[
+		uuid(96499BA9-0BA8-4397-96C3-C27264963A1B), 
+		version(1.0),
+		helpstring("Audio stream parameters")
+	]
+	typedef struct gsAudioParams
+	{
+		int			SampleRate;	
+		int			ChannelsCount;
+	} gsAudioParams;
+
+	[
+		uuid(2B97CCBB-D600-4720-BAE3-AC38435E668E), 
+		version(1.0),
+		helpstring("Conforming parameters")
+	]
+	typedef struct gsAudioConformingParams
+	{
+		gsAudioParams		Params;
+		int					UseSampleRate;
+		int					UseChannelsCount;
+		gsMixerModes		MixerMode;
+	} gsAudioConformingParams;
+
+	[
+		uuid(042EB234-D0FF-474A-BE0A-56351B87DCE0), 
+		version(1.0),
+		helpstring("Quantization formats enumeration")
+	]
+	typedef enum gsBitsPerSampleFormats
+	{
+		bpsf8Integer		= 1,
+		bpsf16Integer		= 2,
+		bpsf24Integer		= 4,
+		bpsf32Integer		= 8,
+		bpsf32Float			= 16
+	} gsBitsPerSampleFormats;
+
+	[
+		uuid(9D338E03-2B8E-4914-AAD6-5BFF75778E00), 
+		version(1.0),
+		helpstring("Audio stream parameters version 2")
+	]
+	typedef struct gsAudioParams2
+	{
+		int						SampleRate;	
+		int						ChannelsCount;
+		gsBitsPerSampleFormats	Format;
+	} gsAudioParams2;
+
+	[
+		uuid(6930216E-A718-448D-B6A0-5B59B4D9D961), 
+		version(1.0),
+		helpstring("Conforming parameters version 2")
+	]
+	typedef struct gsAudioConformingParams2
+	{
+		gsAudioParams2			Params;
+		int						UseSampleRate;
+		int						UseChannelsCount;
+		int						UseFormat;
+		gsMixerModes			MixerMode;
+		int						AllowedInputFormats;
+	} gsAudioConformingParams2;
+
+	[
+		uuid(2B91F6BD-7CCB-467f-B650-72838761DF71), 
+		version(1.0), 
+		helpstring("Interface for gsAudioConformingFilter Object")
+	]
+	 interface IgsAudioConforming: IUnknown
+	{
+		HRESULT _stdcall SetParams([in] gsAudioConformingParams *pParams);
+		HRESULT _stdcall GetParams([out, retval] gsAudioConformingParams *pParams);
+		HRESULT _stdcall GetInputAudioParams([out, retval] gsAudioParams *pParams);
+		HRESULT _stdcall GetMatrix([in] int OutChannelIndex, [in] int InChannelIndex, [out] float *pValue);
+		HRESULT _stdcall SetMatrix([in] int OutChannelIndex, [in] int InChannelIndex, [in] float Value);
+	};
+
+	[
+		uuid(D4BB55EC-81CC-4765-A939-F4F85E729A0B), 
+		version(1.0), 
+		helpstring("Interface version 2 for gsAudioConformingFilter Object")
+	]
+	 interface IgsAudioConforming2: IgsAudioConforming
+	{
+		HRESULT _stdcall SetParams2([in] gsAudioConformingParams2 *pParams2);
+		HRESULT _stdcall GetParams2([out, retval] gsAudioConformingParams2 *pParams2);
+		HRESULT _stdcall GetInputAudioParams2([out, retval] gsAudioParams2 *pParams);
+	};
+
+	[
+		uuid(19877E56-DD13-4aeb-86BD-46102CE2D34A), 
+		version(1.1), 
+		helpstring("gsAudioConforming Filter")
+	]
+	coclass gsAudioConformingFilter
+	{
+		[default] interface IgsAudioConforming;
+		interface IgsAudioConforming2;
+	};
+
+	[
+	uuid(AEEB070F-942A-4742-8B64-2E2CC0C09AE2), 
+	version(1.0), 
+	helpstring("gsAudioConforming Filter property pages")
+	]
+	coclass gsAudioConformingProp
+	{
+		[default] interface IUnknown;
+	};
+
+};

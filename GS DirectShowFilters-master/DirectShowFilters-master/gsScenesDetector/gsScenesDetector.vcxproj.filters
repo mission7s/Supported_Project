@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Class">
+      <UniqueIdentifier>{0f0df363-f9da-4fa6-a293-53f19f3f9847}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Properties">
+      <UniqueIdentifier>{e39735de-a249-41f3-896c-e1b81dc5b224}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Detector">
+      <UniqueIdentifier>{7dc1d00e-d60f-405e-b84d-a405c7341e4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logging">
+      <UniqueIdentifier>{26b3bded-632f-483e-a405-73285562f660}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Filter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="gsScenesDetector_i.c">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FilterClass.cpp">
+      <Filter>Class</Filter>
+    </ClCompile>
+    <ClCompile Include="FilterProps.cpp">
+      <Filter>Properties</Filter>
+    </ClCompile>
+    <ClCompile Include="CScenesDetector.cpp">
+      <Filter>Detector</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="VclAnalogs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="gsScenesDetector.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="gsScenesDetector.tlb" />
+    <None Include="Readme.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="gsScenesDetector.idl">
+      <Filter>Header Files</Filter>
+    </Midl>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FilterClass.h">
+      <Filter>Class</Filter>
+    </ClInclude>
+    <ClInclude Include="FilterProps.h">
+      <Filter>Properties</Filter>
+    </ClInclude>
+    <ClInclude Include="CScenesDetector.h">
+      <Filter>Detector</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="VclAnalogs.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="gsScenesDetector.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

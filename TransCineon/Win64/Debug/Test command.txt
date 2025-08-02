@@ -1,0 +1,11 @@
+cd D:\User Data\Git\Supported Project\TransCineon\Win64\Debug
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample"
+
+- success
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\22350_25937_3588" | ffmpeg -f rawvideo -video_size 2048:872 -pixel_format bgra -i \\.\pipe\cineon_pipe -r 25 -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y Encoded.mp4
+
+
+

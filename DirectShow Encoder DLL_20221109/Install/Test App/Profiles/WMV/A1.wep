@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="A1" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Video 9</CodecName>
+          <Width>320</Width>
+          <Height>240</Height>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>300000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>4</CodingMethod>
+          <Quality>85</Quality>
+          <MaxBitrate>1000000</MaxBitrate>
+          <MaxBufferWindow>3000</MaxBufferWindow>
+          <DecoderComplexity>0</DecoderComplexity>
+          <KeyframeEvery>3</KeyframeEvery>
+          <BufferWindow>3000</BufferWindow>
+          <Interlaced>0</Interlaced>
+        </AdvancedSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">0</Codec>
+          <CodecName>Windows Media Audio 9.2</CodecName>
+          <SampleRate>44100</SampleRate>
+          <Channels>2</Channels>
+          <Bitrate>128000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>4</CodingMethod>
+          <FormatIndex>10002</FormatIndex>
+          <Quality>10</Quality>
+          <MaxBitrate>768000</MaxBitrate>
+          <MaxBufferWindow>4000</MaxBufferWindow>
+          <BufferWindow>3000</BufferWindow>
+        </AdvancedSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

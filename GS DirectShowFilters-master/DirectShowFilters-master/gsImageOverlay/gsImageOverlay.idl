@@ -1,0 +1,185 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(CCFF591F-E060-4b31-B191-F1B109A9C12C), 
+  version(1.0), 
+  helpstring("gsImageOverlay Filter Library")
+]
+library gsImageOverlay
+{
+    importlib("stdole2.tlb");
+
+
+    [
+        uuid(CBF12A26-34F8-454e-9A7F-D284AA960757), 
+        version(1.0)
+    ]
+     typedef enum
+    {
+        otStillImage	= 0, 
+        otImageSequence	= 1,
+        otRectangle		= 2,
+        otTextString	= 3,
+        otTimecode		= 4,
+        otCrawl			= 5
+    } ObjectType;
+
+    [
+        uuid(F3F71A22-7CCC-42A3-8644-E9CCBFDB28F6), 
+        version(1.0)
+    ]
+     typedef enum
+    {
+        oaBottomLeft	= 0, 
+        oaBottom		= 1, 
+        oaBottomRight	= 2,
+        oaLeft			= 3, 
+        oaCenter		= 4, 
+        oaRight			= 5,
+        oaTopLeft		= 6, 
+        oaTop			= 7, 
+        oaTopRight		= 8,
+        oaUnaligned		= 9,
+    } ObjectAlignment;
+
+
+    [
+        uuid(85A6DB3B-244E-4260-9EBF-681208CA7BD0), 
+        version(1.0), 
+    ]
+     typedef struct GS_COLOR
+    {
+        BYTE	A;
+        BYTE	R;
+        BYTE	G;
+        BYTE	B;
+    } GS_COLOR;
+
+    [
+        uuid(C32F8156-9744-4ae4-BB02-9E8228538C14), 
+        version(1.0), 
+    ]
+    typedef enum {
+        fsRegular = 0,
+        fsBold = 1,
+        fsItalic = 2,
+        fsBoldItalic = 3,
+        fsUnderline = 4,
+        fsStrikeout = 8
+    } gsFontStyle;
+
+    [
+        uuid(9746B8D8-1CE0-4531-B726-9C638588079F), 
+        version(1.0)
+    ]
+     typedef enum
+    {
+        ttFrames			        = 0, 
+        ttSmpte				        = 1,
+        ttSmpteDropFrame	        = 2,
+        ttSmpteDropFrameLastOnly    = 3
+    } gsTimecodeType;
+
+    [
+        uuid(90A9BD32-0C1F-4067-9D4E-0B2F1B356E6F), 
+        version(1.0)
+    ]
+     typedef enum
+    {
+        nmObjectDisabled		= 0
+    } gsNotifyMessage;
+
+     [
+        uuid(871F4587-D7A6-4754-BB14-5B68BFB87239), 
+        version(1.0)
+    ]
+     typedef enum
+    {
+        ftAuto				= 0, 
+        ftProgressive		= 1,
+        ftTopFieldFirst		= 2,
+        ftBottomFieldFirst	= 3
+    } gsVideoFrameType;
+
+    [
+        uuid(B707AF3D-F6D5-4140-B9B5-E559E8C7C3A9), 
+        version(1.0), 
+    ]
+     typedef struct GS_OVERLAY_OBJECT
+    {
+        ObjectType		Type;
+        BOOL			Visible;
+        BSTR			TextString;
+        ObjectAlignment	Alignment;
+        int				X;
+        int				Y;
+        int				SafeArea;
+        BYTE			Alpha;
+        int				FadeInMsec;
+        int				FadeOutMsec;
+        BOOL			Looped;
+        double			FrameRate;
+        gsVideoFrameType FrameType;
+        int				FrameWidth;
+        int				FrameHeight;
+        int				CornerWidth;
+        int				CornerHeight;
+        GS_COLOR		InnerColor;
+        int				StrokeWidth;
+        GS_COLOR		OuterColor;
+        BOOL			Antialiasing;
+        GS_COLOR		BackColor;
+        BSTR			FontName;
+        int				FontSize;
+        int				FontStyle;				
+        GS_COLOR		ShadowColor;
+        int				ShadowOffset;
+        int				ShadowAngle;
+        int				ShadowBlur;
+        gsTimecodeType	TimecodeType;
+        double			TimecodeOffset;
+        int				VerticalOffset;
+        int				Speed;
+        int				RepeatTimes;
+        BOOL			InsertEmptyPageInFront;
+        BOOL			AddEmptyPageAtEnd;
+        BOOL			TurnOffAfter;
+
+    } GS_OVERLAY_OBJECT;
+
+    [
+        uuid(988B57FD-FB0E-4362-9B6D-BF66BC38EEC8), 
+        version(1.0), 
+        helpstring("Interface for gsImageOverlay Object")
+    ]
+     interface IgsImageOverlay: IUnknown
+    {
+        HRESULT _stdcall SetEnabled([in]BOOL Enabled);
+        HRESULT _stdcall GetEnabled([out,retval]BOOL *pEnabled);
+        HRESULT _stdcall AddObject([in] GS_OVERLAY_OBJECT *pObject, [out] DWORD  *ID);
+        HRESULT _stdcall InsertObject([in] GS_OVERLAY_OBJECT *pObject, [out] DWORD  *ID, [in] int Index);
+        HRESULT _stdcall DeleteObject([in] DWORD ID);
+        HRESULT _stdcall MoveObject([in] DWORD ID, [in] int NewIndex);
+        HRESULT _stdcall GetCount([out, retval] int *pCount);
+        HRESULT _stdcall GetObjectProp([in] int Index, [out] DWORD  *ID, [out, retval] GS_OVERLAY_OBJECT *pObject);
+        HRESULT _stdcall GetObjectProp2([in] DWORD  ID, [out, retval] GS_OVERLAY_OBJECT *pObject);
+        HRESULT _stdcall SetObjectProp([in] DWORD  ID, [in] GS_OVERLAY_OBJECT *pObject);
+        HRESULT _stdcall SetFrameType([in] gsVideoFrameType  ForceFrameType);
+        HRESULT _stdcall GetFrameType([out] gsVideoFrameType  *pForceFrameType, [out] gsVideoFrameType  *pDetectedFrameType);
+        HRESULT _stdcall RegisterNotifySink([in] HWND hWindow, [in] UINT Msg);
+        HRESULT _stdcall UnregisterNotifySink([in] HWND hWindow, [in] UINT Msg);
+    };
+
+
+    [
+    uuid(D0371580-1C89-41aa-B806-31F74B4184BA), 
+    version(1.0), 
+    helpstring("gsImageOverlay")
+    ]
+    coclass gsImageOverlay
+    {
+        [default] interface IgsImageOverlay;
+    };
+
+};

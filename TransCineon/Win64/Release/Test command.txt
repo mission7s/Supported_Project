@@ -1,0 +1,14 @@
+cd D:\User Data\Git\Supported Project\TransCineon\Win64\Release
+
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample"
+
+
+- success
+
+TransCineon "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\cin_sample" | ffmpeg -f rawvideo -video_size 2048:872 -pixel_format bgr24 -i \\.\pipe\cineon_pipe -r 25 -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y Encoded.mp4
+
+"D:\User Data\Git\Supported Project\TransCineon\Win64\Release\TransCineon.exe" "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\22350_25937_3588" | ffmpeg -f rawvideo -video_size 1828:1556 -pixel_format bgr24 -i \\.\pipe\cineon_pipe -r 24 -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y Encoded1.mp4
+
+
+"C:\Users\Administrator\Documents\카카오톡 받은 파일\GMSerialConverter_1.0.0.5_x64_Release\GMSerialConverter.exe" -i "D:\User Data\Git\xe_lib\Digital Cinema\Samples\Cineon Samples\22350_25937_3588" | ffmpeg -r 25 -i - -c:v libx264 -b:v 1M -s 1920x1080 -pix_fmt yuv420p -y GMEncoded1.mp4

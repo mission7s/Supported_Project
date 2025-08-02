@@ -1,0 +1,38 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(945E6C42-8D77-48a0-8479-66DD9D374654), 
+  version(1.0), 
+  helpstring("gsSilenceGenerator Filter Library")
+]
+library gsSilenceGenerator
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(4911B69A-F844-41e0-87FA-DE50D03C4279), 
+		version(1.0), 
+		helpstring("Interface for gsSilenceGenerator Object")
+	]
+	 interface IgsSilenceGenerator: IUnknown
+	{
+
+		HRESULT _stdcall SetParam([in] DWORD SamplesPerSec, [in] WORD  Channels, [in] WORD  BitsPerSample);
+		HRESULT _stdcall GetParam([out] DWORD *pSamplesPerSec, [out] WORD  *pChannels, [out] WORD  *pBitsPerSample);
+		HRESULT _stdcall SetMediaDuration([in] LONGLONG Duration);
+		HRESULT _stdcall GetMediaDuration([out, retval] LONGLONG *pDuration);
+	};
+
+
+	[
+	uuid(14CF2CB2-7910-477c-AA40-354E2EBCE9FC), 
+	version(1.0), 
+	helpstring("gsSilenceGenerator")
+	]
+	coclass gsSilenceGenerator
+	{
+		[default] interface IgsSilenceGenerator;
+	};
+
+};

@@ -1,0 +1,24 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(DA8C84F5-2D31-4B65-B7F8-1220DCB44CD7), 
+  version(1.0), 
+  helpstring("gsAudioMultiplexer Filter Library")
+]
+library gsAudioMultiplexerLib
+{
+	importlib("stdole2.tlb");
+
+
+	[
+		uuid(E3E8305B-5764-4766-B921-12EDEC386E86), 
+		version(1.0), 
+		helpstring("gsAudioMultiplexer Filter")
+	]
+	coclass gsAudioMultiplexerFilter
+	{
+		[default] interface IUnknown;
+	};
+
+};

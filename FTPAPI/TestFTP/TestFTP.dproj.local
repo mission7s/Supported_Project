@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.829,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project3.dproj=D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\TestFTP.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.377,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.924,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit3.pas=D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\UnitTestFTP.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.680,=D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.721,D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\Unit1.pas=D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\UnitConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.924,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit3.dfm=D:\User Data\Projects\2013\Supported Project\FTPAPI\TestFTP\UnitTestFTP.dfm</Transaction>
+  </Transactions>
+</BorlandProject>

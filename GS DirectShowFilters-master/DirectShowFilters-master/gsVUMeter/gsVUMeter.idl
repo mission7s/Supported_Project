@@ -1,0 +1,124 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(9F645065-62D2-4E14-8E5B-D9D0C861AB2C), 
+  version(1.0), 
+  helpstring("VUMeter Filter Library")
+]
+library gsVUMeterLib
+{
+	importlib("stdole2.tlb");
+
+	[
+	uuid(EADEE04D-5196-41a9-BFF2-ADEC68673A9B), 
+	version(1.0)
+	]
+	typedef struct VUMeterSample
+	{
+		double	PeakLevel[8];
+		double	RMSLevel[8];
+		BYTE    IsClipped[8];
+		double  Start;
+		double  Stop;
+		double 	FullScale;
+		int     Count;
+		SYSTEMTIME	RenderStarted;
+	} VUMeterSample;
+
+	[
+	uuid(75FDE077-C56D-40F8-BFA4-2F9E8EEB0C0A), 
+	version(1.0)
+	]
+	typedef struct VUMeterSample2
+	{
+		double	PeakLevel[16];
+		double	RMSLevel[16];
+		BYTE    IsClipped[16];
+		double  Start;
+		double  Stop;
+		double 	FullScale;
+		int     Count;
+		SYSTEMTIME	RenderStarted;
+	} VUMeterSample2;
+
+	[
+		uuid(062B9CFE-4785-4B1B-9F0A-4AF9477D744B), 
+		version(1.0), 
+		helpstring("Interface for gsVUMeterDecoder Object")
+	]
+	 interface IgsVUMeterDecoder: IUnknown
+	{
+
+		HRESULT _stdcall put_Period([in] double Period );
+		HRESULT _stdcall get_Period([out, retval] double *pPeriod );
+	};
+
+
+	[
+	  uuid(9C01D85B-E49E-44B0-BB56-D1463E8ECC45), 
+	  version(1.0), 
+	  helpstring("Callback interface for gsVUMeterRender Object")
+	]
+	interface IgsVUMeterRenderCallback : IUnknown
+	{
+		HRESULT _stdcall RenderSample([in] VUMeterSample Sample);
+	};
+
+	[
+	  uuid(AB7B19CD-AC92-4CCF-9CC8-C3D1429AB808), 
+	  version(1.0), 
+	  helpstring("Second version of callback interface for gsVUMeterRender Object")
+	]
+	interface IgsVUMeterRenderCallback2 : IUnknown
+	{
+		HRESULT _stdcall RenderSample([in] VUMeterSample2 Sample);
+	};
+
+	[
+	uuid(7793BA1B-DF03-44B4-850B-3690F2719564), 
+	version(1.0),
+	helpstring("Interface for gsVUMeterRender Object")
+	]
+	interface IgsVUMeterRender: IUnknown
+	{
+		HRESULT _stdcall RegisterWinMessage([in] LONG_PTR Window, [in] long Message);
+		HRESULT _stdcall UnregisterWinMessage([in] LONG_PTR Window, [in] long Message);
+		HRESULT _stdcall RegisterEvent([in] IgsVUMeterRenderCallback *pEventHandler);
+		HRESULT _stdcall UnregisterEvent([in] IgsVUMeterRenderCallback *pEventHandler);
+		HRESULT _stdcall GetLastSample([out, retval] VUMeterSample *pSample);
+	};
+
+	[
+	uuid(D792BD0D-C6E1-48A4-92D9-4485E77CAEE0), 
+	version(1.0),
+	helpstring("Interface for gsVUMeterRender Object. Second version")
+	]
+	interface IgsVUMeterRender2: IgsVUMeterRender
+	{
+		HRESULT _stdcall RegisterEvent2([in] IgsVUMeterRenderCallback2 *pEventHandler);
+		HRESULT _stdcall UnregisterEvent2([in] IgsVUMeterRenderCallback2 *pEventHandler);
+		HRESULT _stdcall GetLastSample2([out, retval] VUMeterSample2 *pSample);
+	};
+
+	[
+	uuid(7CA92D75-72C2-4355-AC1E-B999B57CD07C), 
+	version(1.0), 
+	helpstring("gsVUMeterDecoder")
+	]
+	coclass gsVUMeterDecoder
+	{
+		[default] interface IgsVUMeterDecoder;
+	};
+
+	[
+	uuid(2AB7E5C8-E954-4870-AFA1-0F01E2B98300), 
+	version(1.0), 
+	helpstring("gsVUMeterRender")
+	]
+	coclass gsVUMeterRender
+	{
+		[default] interface IgsVUMeterRender2;
+	};
+
+};

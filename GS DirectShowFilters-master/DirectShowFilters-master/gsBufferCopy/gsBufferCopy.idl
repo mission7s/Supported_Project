@@ -1,0 +1,37 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(757410E1-AFD6-4b2a-9D79-285C8B936988), 
+  version(1.0), 
+  helpstring("gsBufferCopy Filter Library")
+]
+library gsBufferCopyLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(9306E008-95ED-4b02-B52D-678CDEA05E0E), 
+		version(1.0), 
+		helpstring("Interface for gsBufferFilter Object")
+	
+	]
+	 interface IgsBufferCopy: IUnknown
+	{
+		HRESULT _stdcall SetCopyMode([in] BOOL DoCopy);
+		HRESULT _stdcall GetCopyMode([out, retval] BOOL *pDoCopy);
+		HRESULT _stdcall SetBufferMode([in] BOOL DoBuffering, [in] int MinBuffers);
+		HRESULT _stdcall GetBufferMode([out] BOOL *pDoBuffering, [out] int *pMinBuffers);
+	};
+
+	[
+	uuid(6706F3EA-3C42-4446-AA52-37CBCFC72498), 
+	version(1.0), 
+	helpstring("gsBufferFilter")
+	]
+	coclass gsBufferFilter
+	{
+		[default] interface IgsBufferCopy;
+	};
+
+
+};

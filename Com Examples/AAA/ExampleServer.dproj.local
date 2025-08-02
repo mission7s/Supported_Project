@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2014-09-29 20:55:32.961,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+    <Transaction>2014-09-29 20:55:32.972,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:56:00.090,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2014-09-29 20:56:57.572,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\UnitExampleServer.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2014-09-29 20:57:17.301,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\ExsampleServer.ridl=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+    <Transaction>2014-09-29 20:57:17.311,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\Project1_TLB.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:57:17.315,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\ExsampleServer_TLB.pas=D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\Project1_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:57:28.869,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\ExampleServer.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2014-09-29 20:57:41.715,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\Project1_TLB.pas=D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\ExsampleServer_TLB.pas</Transaction>
+    <Transaction>2014-09-29 20:58:12.769,D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\ExampleServer_TLB.pas=D:\User Data\Projects\2013\Supported Project\Com Examples\AAA\Project1_TLB.pas</Transaction>
+  </Transactions>
+</BorlandProject>

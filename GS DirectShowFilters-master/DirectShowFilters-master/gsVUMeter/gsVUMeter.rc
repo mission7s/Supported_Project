@@ -1,0 +1,186 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Russian (Russia) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_RUS)
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+#pragma code_page(1251)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Russian (Russia) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,21
+ PRODUCTVERSION 2,0,0,21
+ FILEFLAGSMASK 0x17L
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000904b0"
+        BEGIN
+            VALUE "CompanyName", "GeminiSoft Co., Ltd."
+            VALUE "FileDescription", "GeminiSoft VUMeter Filters"
+            VALUE "FileVersion", "2.0.0.21"
+            VALUE "InternalName", "gsVUMeter"
+            VALUE "LegalCopyright", "GeminiSoft Co., Ltd."
+            VALUE "OriginalFilename", "gsVUMeter.dll"
+            VALUE "ProductName", "GeminiSoft VUMeter Filters"
+            VALUE "ProductVersion", "2.0.0.21"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x9, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PROPPAGE_SMALL DIALOGEX 0, 0, 195, 127
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "VUMeter period(sec):",IDC_STATIC,7,7,73,8
+    EDITTEXT        IDC_EDIT1,81,7,72,14,ES_AUTOHSCROLL
+END
+
+IDD_PROPPAGE_SMALL2 DIALOGEX 0, 0, 239, 152
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_PROGRESS1,"msctls_progress32",PBS_SMOOTH,7,7,225,8
+    CONTROL         "",IDC_PROGRESS2,"msctls_progress32",PBS_SMOOTH,7,15,225,8
+    CONTROL         "",IDC_PROGRESS3,"msctls_progress32",PBS_SMOOTH,7,23,225,8
+    CONTROL         "",IDC_PROGRESS4,"msctls_progress32",PBS_SMOOTH,7,31,225,8
+    CONTROL         "",IDC_PROGRESS5,"msctls_progress32",PBS_SMOOTH,7,39,225,8
+    CONTROL         "",IDC_PROGRESS6,"msctls_progress32",PBS_SMOOTH,7,47,225,8
+    CONTROL         "",IDC_PROGRESS7,"msctls_progress32",PBS_SMOOTH,7,55,225,8
+    CONTROL         "",IDC_PROGRESS8,"msctls_progress32",PBS_SMOOTH,7,63,225,8
+    GROUPBOX        " Meter type ",IDC_STATIC,7,76,61,35
+    CONTROL         "Peak",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,14,86,31,10
+    CONTROL         "RMS",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,14,96,30,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_PROPPAGE_SMALL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 188
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 120
+    END
+
+    IDD_PROPPAGE_SMALL2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 232
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 145
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// TYPELIB
+//
+
+1                       TYPELIB                 "gsVUMeter.tlb"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_STRING101           "Properties"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

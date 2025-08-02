@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="EBS WMV" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Video 9</CodecName>
+          <Width>480</Width>
+          <Height>272</Height>
+          <UseCut>False</UseCut>
+          <UseResize>False</UseResize>
+          <ResizeMethod>0</ResizeMethod>
+          <ResizeAlgorithm>0</ResizeAlgorithm>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>568000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <Quality>0</Quality>
+          <MaxBitrate>0</MaxBitrate>
+          <MaxBufferWindow>0</MaxBufferWindow>
+          <DecoderComplexity>0</DecoderComplexity>
+          <KeyframeEvery>30</KeyframeEvery>
+          <BufferWindow>5000</BufferWindow>
+          <FrameType>0</FrameType>
+          <PixelAspectRatio>0</PixelAspectRatio>
+        </AdvancedSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">2</Codec>
+          <CodecName>Windows Media Audio 9.2</CodecName>
+          <SampleRate>44100</SampleRate>
+          <Channels>2</Channels>
+          <Bits>16</Bits>
+          <Bitrate>48000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <FormatIndex>71</FormatIndex>
+          <Quality>0</Quality>
+          <MaxBitrate>0</MaxBitrate>
+          <MaxBufferWindow>0</MaxBufferWindow>
+          <BufferWindow>5000</BufferWindow>
+        </AdvancedSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

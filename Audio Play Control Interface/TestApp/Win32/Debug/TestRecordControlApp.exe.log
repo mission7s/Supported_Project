@@ -1,0 +1,52 @@
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.
+오전 10:34:53 > [TWavDestFilter: WavDest filter] CREATE
+오전 10:34:53 > [TWavDestOutputPin: WavDest output pin] CREATE
+오전 10:34:53 > Object: WavDest output pin, msg: TBCTransformOutputPin.Create.
+오전 10:34:53 > [TBCTransformInputPin: Transform input pin] CREATE
+오전 10:34:53 > Object: Transform input pin, msg: TBCTransformInputPin.Create.
+오전 10:35:06 > TBCEnumMediaTypes.Create
+오전 10:35:06 > TBCEnumMediaTypes.Destroy
+오전 10:35:06 > TBCEnumMediaTypes.Create
+오전 10:35:06 > TBCEnumMediaTypes.Destroy
+오전 10:35:06 > Object: WavDest output pin, msg: Trying to connect Pins :.
+오전 10:35:06 > Object: WavDest output pin, msg:     <Out>.
+오전 10:35:06 > Object: WavDest output pin, msg:     <in>.
+오전 10:35:06 > TBCEnumMediaTypes.Create
+오전 10:35:06 > Object: WavDest output pin, msg: Trying media type:.
+오전 10:35:06 > Object: WavDest output pin, msg:     major type:  {E436EB83-524F-11CE-9F53-0020AF0BA770}.
+오전 10:35:06 > Object: WavDest output pin, msg:     sub type  :  {E436EB8B-524F-11CE-9F53-0020AF0BA770}.
+오전 10:35:06 > Object: WavDest output pin, msg: Major Type: Stream - Sub Type: WAVE Format: Unknown.
+오전 10:35:06 > TBCEnumMediaTypes.Destroy
+오전 10:35:06 > Object: WavDest output pin, msg: Connection succeeded.
+FactoryCount: 0, ObjectCount: 0.
+FactoryCount: 0, ObjectCount: 0.

@@ -1,0 +1,10 @@
+오전 10:33:28 > [TGMSVUMeterDecoder: _GMSVUMeterDecoder] CREATE
+오전 10:33:28 > TGMSVUMeterDecoder. Created.
+오전 10:33:28 > [TGMSVUMeterRenderer: _GMSVUMeterRenderer] CREATE
+오전 10:33:28 > TGMSVUMeterRenderer. Created.
+오전 10:33:31 > TGMSVUMeterRenderer. Destroyed.
+오전 10:33:31 > [TGMSVUMeterRenderer: _GMSVUMeterRenderer] FREE
+오전 10:33:31 > TGMSVUMeterDecoder. Destroy.
+오전 10:33:31 > Object: _GMSVUMeterDecoder, msg: TBCTransformFilter.destroy.
+오전 10:33:31 > [TGMSVUMeterDecoder: _GMSVUMeterDecoder] FREE
+FactoryCount: 0, ObjectCount: 0.

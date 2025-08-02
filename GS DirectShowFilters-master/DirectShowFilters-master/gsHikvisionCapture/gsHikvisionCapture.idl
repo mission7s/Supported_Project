@@ -1,0 +1,66 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(73A33F5B-822B-48cd-90D3-E09D3EF64A20), 
+  version(1.0), 
+  helpstring("gsHikvisionCapture Filter Library")
+]
+library gsHikvisionCapture
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(444CE059-0279-4025-A83F-D40F9AE57522), 
+		version(1.0)
+	]
+	typedef struct CaptureParameters
+	{
+		int				ChannelNum;
+		int				ChannelsCount;
+		BOOL			IsOsdVisible;
+		int				OsdX;
+		int				OsdY;
+		int				OsdBrightness;
+		int				EncoderPictureFormat;
+		int				IQuantVal;
+		int				PQuantVal;
+		int				BQuantVal;
+		int				KeyFrameIntervals;
+		int				BFrames;
+		int				PFrames;
+		int				FrameRate;
+		int				Maxbps;
+		int				BitrateControlMode;
+		int				Brightness;
+		int				Contrast;
+		int				Saturation;
+		int				Hue;
+
+	} CaptureParameters;
+
+	[
+		oleautomation,
+		uuid(9D0C2428-0BCE-4292-8C12-D9391E0AADAA), 
+		version(1.0), 
+		helpstring("Interface for gsHikvisionCapture Object"),
+		pointer_default(unique)
+	]
+	 interface IgsHikvisionCapture: IUnknown
+	{
+		HRESULT _stdcall SetParam([in] CaptureParameters *pParam);
+		HRESULT _stdcall GetParam([out] CaptureParameters *pParam);
+	};
+
+
+	[
+	uuid(0C8A02CD-0FF1-4c27-AE70-EF077AB50916), 
+	version(1.0), 
+	helpstring("gsHikvisionCapture")
+	]
+	coclass gsHikvisionCapture
+	{
+		[default] interface IgsHikvisionCapture;
+	};
+
+};

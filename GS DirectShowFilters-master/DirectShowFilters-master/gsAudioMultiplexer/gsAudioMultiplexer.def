@@ -1,0 +1,12 @@
+;===========================================================================
+;  Copyright (c) 2011  GeminiSoft Co., Ltd.  All Rights Reserved.
+;===========================================================================
+
+LIBRARY	"gsAudioMultiplexer"
+
+EXPORTS 
+    DllMain             PRIVATE
+    DllGetClassObject   PRIVATE
+    DllCanUnloadNow     PRIVATE
+    DllRegisterServer   PRIVATE
+    DllUnregisterServer PRIVATE

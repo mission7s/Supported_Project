@@ -1,0 +1,135 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+
+[
+  uuid(8931AEEE-41B9-4429-B0C9-E2CCEA3EFD9E), 
+  version(1.0), 
+  helpstring("gsScenesDetector Filter Library")
+]
+library gsScenesDetectorLib
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(B8223EB2-DFB5-4876-947C-F1FF1AC3555F), 
+		version(1.0),
+		helpstring("One frame bitmap")
+	]
+	typedef struct _CFrameImage
+	{
+		BYTE 		*pBuffer;
+		int 		BufferSize;
+		int			Width;
+		int			Height;
+		LONGLONG	Time;
+	} _CFrameImage;
+
+	[
+		uuid(1841BB96-180D-48c0-927E-ADCAEB2C3E57), 
+		version(1.0),
+		helpstring("Kind of cuts definition masks. Test CutKind with these masks to know cut kind")
+	]
+	 typedef enum
+	{
+		ckNoCut				= 0, 
+		ckNormalCut			= 0x0001,
+		ckMixCut			= 0x0002,
+		ckLowLumaBeginCut	= 0x0004,
+		ckLowLumaEndCut		= 0x0008,
+		ckHighLumaBeginCut	= 0x0010,
+		ckHighLumaEndCut	= 0x0020,
+		ckBeginCut			= 0x0040,
+		ckEndCut			= 0x0080,
+		ckColorBeginCut		= 0x0100,
+		ckColorEndCut		= 0x0200,
+		ckSameImageBeginCut = 0x0400,
+		ckSameImageEndCut	= 0x0800,
+		ckTargetImageBeginCut	= 0x1000,
+		ckTargetImageEndCut		= 0x2000,
+		ckPeriodicalCut		= 0x4000
+	} CutKindMasks;
+
+	[
+		uuid(D1569D59-07A5-4b75-8A24-B23CC9437195), 
+		version(1.0), 
+		helpstring("Callback interface for gsScenesDetectorFilter Object")
+	]
+	interface IgsScenesDetectorFilterCallback : IUnknown
+	{
+		HRESULT _stdcall AtBegin();
+		HRESULT _stdcall AtEnd();
+		HRESULT _stdcall AtNewScene([in] LONGLONG Time, [in] int CutKind, [in] _CFrameImage *pImage, [in] _CFrameImage *pPreviousImage);
+	};
+
+	[
+		uuid(17F0FDC9-DB3D-4194-8CA2-D03A0D9FC74A), 
+		version(1.0),
+		helpstring("YUV/RGB triple")
+	]
+	typedef struct _ColorTriple
+	{
+		int		RY;
+		int		GU;
+		int		BV;
+	} _ColorTriple;
+
+	[
+		uuid(E8C1C6C0-816D-40b4-9AB5-409971D19A84), 
+		version(1.0),
+		helpstring("Scene detection parameters")
+	]
+	typedef struct _ScenesDetectorParameters
+	{
+		BOOL			CanUseYuvInput;
+		BOOL			CanUseRgbInput;
+		BOOL			WorkInYuv;
+		int				Threshold;
+		int				LowLumaThreshold;
+		int				HighLumaThreshold;
+		int				TargetImageThreshold;
+		_ColorTriple	ColorThresholds;
+		_ColorTriple	ColorValues;
+		double			SameImageThreshold;
+		__int64			PeriodicalCutInterval;
+		BOOL			GiveImages;
+	} _ScenesDetectorParameters;
+
+	[
+		uuid(C833EADD-A529-4941-BB3B-CA17E1E844E5), 
+		version(1.0), 
+		helpstring("Interface for gsScenesDetectorFilter Object")
+	]
+	 interface IgsScenesDetector: IUnknown
+	{
+		HRESULT _stdcall SetParams([in] _ScenesDetectorParameters *pParams);
+		HRESULT _stdcall GetParams([out, retval] _ScenesDetectorParameters *pParams);
+		HRESULT _stdcall SetTargetImage([in] BYTE *pBuffer, [in] int BufferSize, [in] int Width, [in] int Height);
+		HRESULT _stdcall GetTargetImage([in, out] BYTE *pBuffer, [in, out] int *pBufferSize, [out] int *pWidth, [out] int *pHeight);
+		HRESULT _stdcall RegisterCallback([in] IgsScenesDetectorFilterCallback *pCallback);
+		HRESULT _stdcall UnregisterCallback([in] IgsScenesDetectorFilterCallback *pCallback);
+		HRESULT _stdcall GetScenesCount([out, retval] int *pCount);
+		HRESULT _stdcall GetScene([in] int Index, [out] LONGLONG *pTime, [out] int *pCutKind);
+	};
+
+	[
+	uuid(E5F095A7-18BF-43e9-869B-210ECEBD22F2), 
+	version(1.0), 
+	helpstring("gsScenesDetectorFilter")
+	]
+	coclass gsScenesDetectorFilter
+	{
+		[default] interface IgsScenesDetector;
+	};
+
+	[
+	uuid(0D2D0A18-7E59-4fe9-81CE-CF5566BA6CC1), 
+	version(1.0), 
+	helpstring("gsScenesDetector Filter property pages")
+	]
+	coclass gsScenesDetectorProp
+	{
+		[default] interface IUnknown;
+	};
+
+
+};

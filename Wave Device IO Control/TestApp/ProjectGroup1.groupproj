@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{24921223-3F21-424C-B11A-757F15ED30F3}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Project1.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\..\..\..\XE6 Component\WiseMedia Tools\WiseMideaPack.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\..\..\..\XE6 Component\WiseMedia Tools\dcWiseMediaPack.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Project1">
+        <MSBuild Projects="Project1.dproj"/>
+    </Target>
+    <Target Name="Project1:Clean">
+        <MSBuild Projects="Project1.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project1:Make">
+        <MSBuild Projects="Project1.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="WiseMideaPack">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\WiseMideaPack.dproj"/>
+    </Target>
+    <Target Name="WiseMideaPack:Clean">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\WiseMideaPack.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="WiseMideaPack:Make">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\WiseMideaPack.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="dcWiseMediaPack">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\dcWiseMediaPack.dproj"/>
+    </Target>
+    <Target Name="dcWiseMediaPack:Clean">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\dcWiseMediaPack.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="dcWiseMediaPack:Make">
+        <MSBuild Projects="..\..\..\..\XE6 Component\WiseMedia Tools\dcWiseMediaPack.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Project1;WiseMideaPack;dcWiseMediaPack"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Project1:Clean;WiseMideaPack:Clean;dcWiseMediaPack:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Project1:Make;WiseMideaPack:Make;dcWiseMediaPack:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

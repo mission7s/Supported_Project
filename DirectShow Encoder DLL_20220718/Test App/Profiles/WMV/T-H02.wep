@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="T-H02" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">6</Codec>
+          <CodecName>Windows Media Video 9 Advanced Profile</CodecName>
+          <Width>640</Width>
+          <Height>360</Height>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>1000000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <Quality>85</Quality>
+          <MaxBitrate>1000000</MaxBitrate>
+          <MaxBufferWindow>3000</MaxBufferWindow>
+          <DecoderComplexity>0</DecoderComplexity>
+          <KeyframeEvery>3</KeyframeEvery>
+          <BufferWindow>3000</BufferWindow>
+          <FrameType>0</FrameType>
+          <PixelAspectRatio>0</PixelAspectRatio>
+        </AdvancedSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Audio 10 Professional</CodecName>
+          <SampleRate>48000</SampleRate>
+          <Channels>2</Channels>
+          <Bitrate>96000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <FormatIndex>114</FormatIndex>
+          <Quality>98</Quality>
+          <MaxBitrate>192000</MaxBitrate>
+          <MaxBufferWindow>4000</MaxBufferWindow>
+          <BufferWindow>3000</BufferWindow>
+        </AdvancedSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

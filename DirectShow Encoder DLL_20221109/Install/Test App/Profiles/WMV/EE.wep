@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="EE" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">7</Codec>
+          <CodecName>Windows Media Video 9 Advanced Profile</CodecName>
+          <Width>640</Width>
+          <Height>480</Height>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>10000000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <Quality>85</Quality>
+          <MaxBitrate>0</MaxBitrate>
+          <MaxBufferWindow>0</MaxBufferWindow>
+          <DecoderComplexity>0</DecoderComplexity>
+          <KeyframeEvery>5</KeyframeEvery>
+          <BufferWindow>3000</BufferWindow>
+          <Interlaced>0</Interlaced>
+        </AdvancedSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Audio 10 Professional</CodecName>
+          <SampleRate>44100</SampleRate>
+          <Channels>2</Channels>
+          <Bitrate>48000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <FormatIndex>92</FormatIndex>
+        </AdvancedSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

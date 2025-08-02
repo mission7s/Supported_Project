@@ -1,0 +1,200 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Russian (Russia) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_RUS)
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+#pragma code_page(1251)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Russian (Russia) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,32
+ PRODUCTVERSION 1,0,0,32
+ FILEFLAGSMASK 0x17L
+#ifdef _DEBUG
+ FILEFLAGS 0x21L
+#else
+ FILEFLAGS 0x20L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000904b0"
+        BEGIN
+            VALUE "CompanyName", "GeminiSoft Co., Ltd."
+            VALUE "FileDescription", "GeminiSoft Scenes Detector Filter"
+            VALUE "FileVersion", "1.0.0.32"
+            VALUE "InternalName", "gsScenesDetector"
+            VALUE "LegalCopyright", "GeminiSoft Co., Ltd."
+            VALUE "OriginalFilename", "gsScenesDetector.dll"
+            VALUE "ProductName", "GeminiSoft Scenes Detector Filter"
+            VALUE "ProductVersion", "1.0.0.32"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x9, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PROPPAGE_SMALL DIALOGEX 0, 0, 270, 274
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+EXSTYLE WS_EX_CONTROLPARENT
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    GROUPBOX        " Input space ",IDC_STATIC,7,7,51,35
+    CONTROL         "YUV",IDC_RADIO1,"Button",BS_AUTOCHECKBOX | WS_GROUP | WS_TABSTOP,15,17,29,10
+    CONTROL         "RGB",IDC_RADIO2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,28,29,10
+    GROUPBOX        " Work space ",IDC_STATIC,63,7,51,35
+    CONTROL         "YUV",IDC_RADIO3,"Button",BS_AUTORADIOBUTTON | WS_GROUP,72,18,29,10
+    CONTROL         "RGB",IDC_RADIO4,"Button",BS_AUTORADIOBUTTON,72,29,29,10
+    LTEXT           "Scene threshold:",IDC_STATIC,14,50,55,8
+    EDITTEXT        IDC_EDIT_THRESHOLD,75,47,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_THRESHOLD,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,94,48,11,14
+    LTEXT           "White threshold:",IDC_STATIC,15,65,54,8
+    EDITTEXT        IDC_EDIT_UPLUMA,75,62,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_UPLUMA,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,94,63,11,14
+    LTEXT           "Black threshold:",IDC_STATIC,17,80,52,8
+    EDITTEXT        IDC_EDIT_BOTLUMA,75,77,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_BOTLUMA,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,94,77,11,14
+    EDITTEXT        IDC_EDIT2,120,18,138,248,ES_MULTILINE | ES_AUTOHSCROLL | ES_READONLY | WS_VSCROLL
+    LTEXT           "Cuts list (time:kind)",IDC_STATIC,120,7,62,8
+    RTEXT           "R(Y):",IDC_STATIC,15,134,18,8
+    EDITTEXT        IDC_EDIT_TARGETR,37,129,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_TARGETR,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,55,129,11,14
+    RTEXT           "G(U):",IDC_STATIC,15,148,18,8
+    EDITTEXT        IDC_EDIT_TARGETG,37,145,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_TARGETG,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,55,145,11,14
+    RTEXT           "B(V):",IDC_STATIC,15,164,17,8
+    EDITTEXT        IDC_EDIT_TARGETB,37,161,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_TARGETB,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,55,161,11,14
+    GROUPBOX        " Solid Color Detector ",IDC_STATIC,7,111,107,72
+    LTEXT           "Chnl",IDC_STATIC_T1,15,121,15,8
+    LTEXT           "Tolerance",IDC_STATIC_T2,75,119,32,8
+    LTEXT           "Target",IDC_STATIC,37,119,22,8
+    EDITTEXT        IDC_EDIT_COLOR_TR,75,129,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_COLOR_TR,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,95,129,11,14
+    EDITTEXT        IDC_EDIT_COLOR_TG,75,145,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_COLOR_TG,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,94,145,11,14
+    EDITTEXT        IDC_EDIT_COLOR_TB,75,161,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_COLOR_TB,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,94,159,11,14
+    LTEXT           "Same image thr-ld:",IDC_STATIC,8,94,61,8
+    EDITTEXT        IDC_EDIT_SAMEIMAGE,75,92,33,14,ES_AUTOHSCROLL
+    GROUPBOX        " Target Image Detector ",IDC_STATIC,7,183,107,64
+    LTEXT           "Similarity thrl-d:",IDC_STATIC,16,194,51,8
+    EDITTEXT        IDC_EDIT_TARGETIMAGETHR,75,191,33,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SPIN_TARGETIMAGETHR,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | UDS_HOTTRACK,96,192,11,14
+    CONTROL         "",IDC_STATIC_TARGETIMAGE,"Static",SS_OWNERDRAW | SS_REALSIZEIMAGE | SS_SUNKEN,15,207,48,36
+    PUSHBUTTON      "Set...",IDC_BUTTON_SETIMAGE,74,208,34,14
+    PUSHBUTTON      "Clear",IDC_BUTTON_CLEARIMAGE,74,224,34,14
+    LTEXT           "Periodical:",IDC_STATIC,35,254,34,8
+    EDITTEXT        IDC_EDIT_PERIODICALINTERVAL,75,251,33,14,ES_AUTOHSCROLL
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_PROPPAGE_SMALL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 263
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 272
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_STRING101           "Properties"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

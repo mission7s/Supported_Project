@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.043,=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.956,=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.141,=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.042,D:\User Data\Git\Supported Project\WMV9 Encoder DLL\UnitWMV9EncodeThread.pas=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.303,D:\User Data\Git\Supported Project\WMV9 Encoder DLL\WMV9Encoder.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.124,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\UnitEncodeWMVThread.pas=D:\User Data\Git\Supported Project\DirectShow Encoder DLL\UnitWMV9EncodeThread.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.725,D:\User Data\Git\Supported Project\WMV9 Encoder DLL\UnitEncodeThread.pas=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.590,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\DSEncoder.dproj=D:\User Data\Git\Supported Project\DirectShow Encoder DLL\WMV9Encoder.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.096,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\UnitConsts.pas=D:\User Data\Git\Supported Project\DirectShow Encoder DLL\UnitWMV9EncodeConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.581,=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\UnitProfileConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.831,D:\User Data\Git\Supported Project\WMV9 Encoder DLL\UnitWMV9EncodeConsts.pas=D:\User Data\Git\Supported Project\WMV9 Encoder DLL\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
