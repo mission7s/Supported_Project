@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.493,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.659,C:\Users\Administrator\Documents\RAD Studio\Projects\Project16.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\TestFilter.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.273,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.391,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit26.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.191,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit26.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.578,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\Unit1.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\UnitSoundDevice.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.717,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\Unit1.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\UnitTestFilter.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.362,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.910,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\UnitSoundDevice.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.200,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\Test Filter\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

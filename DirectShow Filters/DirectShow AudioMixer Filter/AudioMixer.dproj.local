@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.261,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.554,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\AudioMixer.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\WMAudioMixer.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.234,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.030,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixer.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\AudioMixer.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.438,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.658,D:\User Data\Projects\XE7 Component\FastShareMem\FastShareMem.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.307,D:\User Data\Projects\XE7 Component\FastShareMem\FastShareMem.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.077,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.438,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.dfm=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.407,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.pas=</Transaction>
+  </Transactions>
+</BorlandProject>

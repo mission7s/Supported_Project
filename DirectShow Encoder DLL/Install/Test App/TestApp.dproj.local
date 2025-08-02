@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.329,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\UnitDSEncoderConsts.pas=D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\DSEncoderConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.753,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\TestMain.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\TestApp.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.448,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\TestApp.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\UnitMain.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.642,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\DSEncoderConsts.pas=D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.197,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\UnitMain.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.753,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\TestMain.dfm=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\TestApp.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.088,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.636,D:\User Data\Git\Supported Project\DirectShow Encoder DLL\Test App\Unit1.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.462,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.854,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\TestApp.dfm=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.854,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\TestApp.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="TestMain.pas"/>
+    <File Path="TestMain.dfm"/>
+    <File Path="UnitDSEncoderConsts.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>

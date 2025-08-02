@@ -1,0 +1,47 @@
+import "oaidl.idl";
+import "ocidl.idl";	
+import "strmif.idl";
+
+[
+  uuid(5C9C568F-F305-4D72-BC22-680FE62C1FF7), 
+  version(1.0), 
+  helpstring("gsPushSourceGenerator Filter Library")
+]
+library gsPushSourceGenerator
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(D2CC7FF0-5D5D-41E3-9AE5-EC6541198E35), 
+		version(1.0), 
+		helpstring("Callback interface for gsPushSourceGenerator Object")
+	]
+	 interface IgsPushSourceGeneratorCallback: IUnknown
+	{
+		HRESULT _stdcall FillBuffer([in] IMediaSample *pSample, INT_PTR Cookie);
+	};
+
+	[
+		uuid(968E12E6-7861-4F8C-93B8-05D4F37F5333), 
+		version(1.0), 
+		helpstring("Interface for gsPushSourceGenerator Object")
+	]
+	 interface IgsPushSourceGenerator: IUnknown
+	{
+		HRESULT _stdcall SetParam([in] AM_MEDIA_TYPE *pMediaType);
+		HRESULT _stdcall GetParam([out] AM_MEDIA_TYPE *pMediaType);
+		HRESULT _stdcall SetCallback([in] IgsPushSourceGeneratorCallback *pCallback, [in] INT_PTR Cookie);
+	};
+
+
+	[
+	uuid(BF494D29-CCE4-4C70-9435-C0FD236F0D98), 
+	version(1.0), 
+	helpstring("gsPushSourceGenerator")
+	]
+	coclass gsPushSourceGenerator
+	{
+		[default] interface IgsPushSourceGenerator;
+	};
+
+};

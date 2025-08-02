@@ -1,0 +1,4 @@
+- VUMeter Renderer
+	- Capture 장치에서 연결 시 Decoder의 Period를 0.1 미만으로 설정했을 경우 타이머의 설정 문제로 인해 CleaeMeter가 계속 호출됨
+	- Capture 장치에서 연결 시 Level이 약간 느리게 반응함
+	- Capture 장치에서 Preview로 연결 시 Level이 동작하지 않음

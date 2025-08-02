@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.467,=D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.907,D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\Unit1.pas=D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\ScrollText.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.988,D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\ScrollText.pas=D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\ScrollTextFilter.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.341,C:\Users\Administrator\Documents\RAD Studio\Projects\Project12.dproj=D:\User Data\Projects\2013\YTN\DirectShow Scroll Text Filter\GMSScrollText.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

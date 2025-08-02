@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{45733053-9888-4E52-AEFD-E6750021BCD0}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="ScrollTextPushSource.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="TestApp.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="ScrollTextPushSource">
+        <MSBuild Projects="ScrollTextPushSource.dproj"/>
+    </Target>
+    <Target Name="ScrollTextPushSource:Clean">
+        <MSBuild Projects="ScrollTextPushSource.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ScrollTextPushSource:Make">
+        <MSBuild Projects="ScrollTextPushSource.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="TestApp">
+        <MSBuild Projects="TestApp.dproj"/>
+    </Target>
+    <Target Name="TestApp:Clean">
+        <MSBuild Projects="TestApp.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="TestApp:Make">
+        <MSBuild Projects="TestApp.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="ScrollTextPushSource;TestApp"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="ScrollTextPushSource:Clean;TestApp:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="ScrollTextPushSource:Make;TestApp:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

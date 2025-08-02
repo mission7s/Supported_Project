@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.263,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\WavDest.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\WaveformDest.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.872,D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow PeakmeterDest Filter\UnitPeakmeterDest.pas=D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDest.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.975,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\WavDest.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\WaveDest.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.920,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\Unit1.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDestProp.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.563,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.744,D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitPeakmeterDestPropEdit.pas=D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDestPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.734,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\UnitWavDest.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDest.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.559,D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow PeakmeterDest Filter\PeakmeterDest.dproj=D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\WaveformDest.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.668,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDestProp.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitWaveformDestPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.359,D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow PeakmeterDest Filter\UnitPeakmeterDestPropEdit.pas=D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow WaveformDest Filter\UnitPeakmeterDestPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.796,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\main.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow WavDest Filter\UnitWavDest.pas</Transaction>
+  </Transactions>
+</BorlandProject>

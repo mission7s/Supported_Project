@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.121,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow JPEG Source Filter\JPEGPushSource.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow Scroll Text Push Source Filter\ScrollTextPushSource.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.371,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow JPEG Source Filter\UnitJPEGPushSource.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow Scroll Text Push Source Filter\UnitScrollTextPushSource.pas</Transaction>
+  </Transactions>
+</BorlandProject>

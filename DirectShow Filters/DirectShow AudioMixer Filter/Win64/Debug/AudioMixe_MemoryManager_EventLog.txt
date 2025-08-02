@@ -1,0 +1,34 @@
+
+--------------------------------2016/2/18 13:32:46--------------------------------
+FastMM has detected an error during a FreeMem operation. The block header has been corrupted. 
+
+The current thread ID is 0x1100, and the stack trace (return addresses) leading to this error is:
+6813718 [Unknown function at __dbk_fcall_wrapper]
+67F8CF5 
+67FF2C0 
+67FF27E 
+67FE61B 
+67FE2F0 
+67FEEF1 
+69005AE [Unknown function at TMethodImplementationIntercept]
+67FE538 
+6B3906A [Unknown function at DllUnregisterServer]
+6807035 
+
+Current memory dump of 256 bytes starting at pointer address EFC0B20:
+23 F4 FF FF FF FF FF FF 42 F0 FF FF FF FF FF FF 48 EF FF FF FF FF FF FF 52 F0 FF FF FF FF FF FF
+A2 F2 FF FF FF FF FF FF 09 F5 FF FF FF FF FF FF 45 F6 FF FF FF FF FF FF 72 F6 FF FF FF FF FF FF
+7A F6 FF FF FF FF FF FF B4 F6 FF FF FF FF FF FF A1 F6 FF FF FF FF FF FF 61 F5 FF FF FF FF FF FF
+47 F3 FF FF FF FF FF FF 2F F2 FF FF FF FF FF FF C6 F2 FF FF FF FF FF FF EA F3 FF FF FF FF FF FF
+72 F5 FF FF FF FF FF FF DF F7 FF FF FF FF FF FF D1 F9 FF FF FF FF FF FF DB F9 FF FF FF FF FF FF
+34 F9 FF FF FF FF FF FF 63 F9 FF FF FF FF FF FF 51 FA FF FF FF FF FF FF 39 FC FF FF FF FF FF FF
+9F FF FF FF FF FF FF FF 5D 03 00 00 00 00 00 00 99 06 00 00 00 00 00 00 A4 0A 00 00 00 00 00 00
+D5 0F 00 00 00 00 00 00 B6 13 00 00 00 00 00 00 9F 14 00 00 00 00 00 00 83 13 00 00 00 00 00 00
+#  ô  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  B  ð  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  H  ï  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  R  ð  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+¢  ò  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  .  õ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  E  ö  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  r  ö  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+z  ö  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ´  ö  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ¡  ö  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  a  õ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+G  ó  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  /  ò  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  Æ  ò  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ê  ó  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+r  õ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ß  ÷  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  Ñ  ù  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  Û  ù  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+4  ù  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  c  ù  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  Q  ú  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  9  ü  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ
+Ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ]  .  .  .  .  .  .  .  ™  .  .  .  .  .  .  .  ¤  .  .  .  .  .  .  .
+Õ  .  .  .  .  .  .  .  ¶  .  .  .  .  .  .  .  Ÿ  .  .  .  .  .  .  .  ƒ  .  .  .  .  .  .  .

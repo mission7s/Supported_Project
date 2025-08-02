@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.784,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitVUMeterFilter.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.529,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitVUMeterFilter.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitVUMeter.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.006,C:\Users\Administrator\Documents\RAD Studio\Projects\Project16.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\VUMeter.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.493,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.273,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit25.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.142,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\Unit1.dfm=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitRendererPropEdit.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.491,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitVUMeterPropEdit.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitRendererPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.142,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\Unit1.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\UnitRendererPropEdit.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.728,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.721,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow VUMeter Filter\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Profile Name="Custom" Description="" Comment="" System="False">
+  <Format Type="WMV">
+    <VideoInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Video 9</CodecName>
+          <Width>320</Width>
+          <Height>240</Height>
+          <UseCut>False</UseCut>
+          <UseResize>False</UseResize>
+          <ResizeMethod>0</ResizeMethod>
+          <ResizeAlgorithm>0</ResizeAlgorithm>
+          <FrameRate>29.97</FrameRate>
+          <Bitrate>700000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <Quality>0</Quality>
+          <MaxBitrate>0</MaxBitrate>
+          <MaxBufferWindow>0</MaxBufferWindow>
+          <DecoderComplexity>0</DecoderComplexity>
+          <KeyframeEvery>0</KeyframeEvery>
+          <BufferWindow>0</BufferWindow>
+          <FrameType>0</FrameType>
+          <PixelAspectRatio>0</PixelAspectRatio>
+        </AdvancedSetting>
+      </Setting>
+    </VideoInfo>
+    <AudioInfo>
+      <Use>True</Use>
+      <Setting>
+        <StandardSetting>
+          <Codec Type="DMO">3</Codec>
+          <CodecName>Windows Media Audio 10 Professional</CodecName>
+          <SampleRate>48000</SampleRate>
+          <Channels>2</Channels>
+	  <Bits>16</Bits>
+          <Bitrate>768000</Bitrate>
+        </StandardSetting>
+        <AdvancedSetting>
+          <CodingMethod>0</CodingMethod>
+          <FormatIndex>0</FormatIndex>
+          <Quality>0</Quality>
+          <MaxBitrate>0</MaxBitrate>
+          <MaxBufferWindow>0</MaxBufferWindow>
+          <BufferWindow>1000</BufferWindow>
+        </AdvancedSetting>
+      </Setting>
+    </AudioInfo>
+  </Format>
+</Profile>

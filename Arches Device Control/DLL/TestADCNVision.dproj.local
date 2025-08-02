@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.681,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCNVision.dproj=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCVDCP.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.308,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCNVisionMain.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCVDCPMain.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.681,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCNVisionConsts.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCVDCPConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.308,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCNVisionMain.dfm=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCVDCPMain.dfm</Transaction>
+  </Transactions>
+</BorlandProject>

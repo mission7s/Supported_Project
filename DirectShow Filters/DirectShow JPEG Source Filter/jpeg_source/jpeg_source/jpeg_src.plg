@@ -1,0 +1,46 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: jpeg_src - Win32 Debug Unicode--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x409 /fo"Debug_Unicode/jpeg_src.res" /i "..\..\BaseClasses" /d "_DEBUG" /d "WIN32" "D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.rc"" 
+Creating temporary file "C:\DOCUME~1\0442\LOCALS~1\Temp\RSPE9.tmp" with contents
+[
+/nologo /MDd /W4 /Zi /Od /Gy /I "..\..\BaseClasses" /I "..\..\..\..\..\include" /I "D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source" /D _WIN32_WINNT=0x0400 /D WINVER=0x0400 /D DBG=1 /D "DEBUG" /D "_DEBUG" /D "INC_OLE2" /D "STRICT" /D "_WIN32" /D "_MT" /D "_DLL" /D _X86_=1 /D "WIN32" /D "UNICODE" /D "_UNICODE" /Fp"Debug_Unicode/jpeg_src.pch" /YX"streams.h" /Fo"Debug_Unicode/" /Fd"Debug_Unicode/" /Oid /c 
+"D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\0442\LOCALS~1\Temp\RSPE9.tmp" 
+Creating temporary file "C:\DOCUME~1\0442\LOCALS~1\Temp\RSPEA.tmp" with contents
+[
+D:\devel\bitmap_sample\libjpeg.lib ..\..\BaseClasses\debug_unicode\strmbasd.lib msvcrtd.lib quartz.lib vfw32.lib winmm.lib kernel32.lib advapi32.lib version.lib largeint.lib user32.lib gdi32.lib comctl32.lib ole32.lib olepro32.lib oleaut32.lib uuid.lib /nologo /stack:0x200000,0x200000 /dll /pdb:none /debug /machine:I386 /nodefaultlib /def:".\jpeg_src.def" /out:".\Debug_Unicode\jpeg_src.ax" /implib:"Debug_Unicode/jpeg_src.lib" /libpath:"..\..\..\..\lib" /debug:mapped,full /subsystem:windows,4.0 /ignore:4089 /ignore:4078 
+".\Debug_Unicode\jpeg_src.obj"
+".\Debug_Unicode\jpeg_src.res"
+]
+Creating command line "link.exe @C:\DOCUME~1\0442\LOCALS~1\Temp\RSPEA.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+jpeg_src.cpp
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(392) : warning C4018: '<' : signed/unsigned mismatch
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(364) : warning C4101: 'quality' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(367) : warning C4101: 'row_pointer' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(364) : warning C4101: 'out_height' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(364) : warning C4101: 'i' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(363) : warning C4101: 'scan_line' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(364) : warning C4101: 'j' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(364) : warning C4101: 'out_width' : unreferenced local variable
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(440) : warning C4018: '<' : signed/unsigned mismatch
+D:\DXSDK\Samples\C++\DirectShow\Filters\jpeg source\jpeg_src.cpp(461) : warning C4018: '<' : signed/unsigned mismatch
+Linking...
+   Creating library Debug_Unicode/jpeg_src.lib and object Debug_Unicode/jpeg_src.exp
+
+
+
+<h3>Results</h3>
+jpeg_src.ax - 0 error(s), 10 warning(s)
+</pre>
+</body>
+</html>

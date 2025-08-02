@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<graph name="Unnamed Graph">
+    <filter name="File writer" index="0" clsid="{8596E5F0-0DA5-11D0-BD21-00A0C911CE86}">
+        <ifilesinkfilter dest="D:\User Data\Git\Supported Project\DirectShow Filters\DirectShow PeakmeterDest Filter\Test.pm1"/>
+        <ipersiststream encoding="base64" data="MAAwADAAMAAwADAAMAAwADAAMAAwACAACAAAAAAAAAA="/>
+    </filter>
+    <filter name="_Peakmeter Dest" index="1" clsid="{AB6B3560-BA1B-496A-8587-EE9BBB7DE9D3}"/>
+    <filter name="LAV Audio Decoder" index="2" clsid="{E8E73B6B-4CB3-44A4-BE99-4F7BCB96E491}"/>
+    <filter name="LAV Splitter" index="3" clsid="{171252A0-8820-4AFE-9DF8-5C92B2D66B04}"/>
+    <filter name="File Source (Async.)" index="4" class="CLSID_AsyncReader" clsid="{E436EBB5-524F-11CE-9F53-0020AF0BA770}">
+        <ifilesourcefilter source="D:\Media\XDCAM MXF\테스트\20130311_108107.MXF"/>
+    </filter>
+    <connect out="File Source (Async.)/Output" in="LAV Splitter/Input" outFilterIndex="4" outPinId="Output" outPinName="Output" outPinIndex="0" inFilterIndex="3" inPinId="Input" inPinName="Input" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Stream / GUID_NULL" sampleSize="1" fixedSizeSamples="true" temporalCompression="false" majorType="{E436EB83-524F-11CE-9F53-0020AF0BA770}" subType="{00000000-0000-0000-0000-000000000000}"/>
+    </connect>
+    <connect out="LAV Splitter/Audio" in="LAV Audio Decoder/Input" outFilterIndex="3" outPinId="Audio" outPinName="Audio" outPinIndex="1" inFilterIndex="2" inPinId="In" inPinName="Input" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Audio / MEDIASUBTYPE_FFMPEG_AUDIO" sampleSize="256000" fixedSizeSamples="true" temporalCompression="false" majorType="{73647561-0000-0010-8000-00AA00389B71}" subType="{AFBC2343-3DCB-4047-9655-E1E62A61B1C5}"/>
+        <format type="FORMAT_WaveFormatExFFMPEG" formatType="{35189950-CAC9-4C8D-819D-B6FAEE15DD9D}" encoding="base64" data="DAABAAEAAQCAuwAAgDICAAQAGAAAAAAA"/>
+    </connect>
+    <connect out="LAV Audio Decoder/Output" in="_Peakmeter Dest/In" outFilterIndex="2" outPinId="Out" outPinName="Output" outPinIndex="0" inFilterIndex="1" inPinId="In" inPinName="In" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Audio / MEDIASUBTYPE_PCM" sampleSize="3" fixedSizeSamples="true" temporalCompression="false" majorType="{73647561-0000-0010-8000-00AA00389B71}" subType="{00000001-0000-0010-8000-00AA00389B71}"/>
+        <format type="FORMAT_WaveFormatEx" formatType="{05589F81-C356-11CE-BF01-00AA0055595A}" encoding="base64" data="/v8BAIC7AACAMgIAAwAYABYAGAAEAAAAAQAAAAAAEACAAACqADibcQ=="/>
+    </connect>
+    <connect out="_Peakmeter Dest/Out" in="File writer/in" outFilterIndex="1" outPinId="Out" outPinName="Out" outPinIndex="0" inFilterIndex="0" inPinId="in" inPinName="in" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Stream" sampleSize="1" fixedSizeSamples="true" temporalCompression="false" majorType="{E436EB83-524F-11CE-9F53-0020AF0BA770}" subType="{E5A5B2E5-63B7-40D2-BA91-75A5B90B7EDE}"/>
+    </connect>
+</graph>

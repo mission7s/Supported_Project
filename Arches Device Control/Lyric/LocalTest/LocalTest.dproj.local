@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.928,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.dfm=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.679,C:\Users\Administrator\Documents\RAD Studio\Projects\Project2.dproj=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTest.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.209,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.928,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.259,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+  </Transactions>
+</BorlandProject>

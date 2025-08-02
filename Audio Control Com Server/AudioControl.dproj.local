@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.226,D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\AudioControl_TLB.pas=D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\Project1_TLB.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.680,D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\AudioControl.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.761,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.222,D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\Project1_TLB.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1_TLB.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.750,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.033,D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\UnitAudioControl.pas=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.187,=D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\UnitVUMeterConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.932,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.187,D:\User Data\Projects\2013\Supported Project\Audio Control Com Server\AudioControl.ridl=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.ridl</Transaction>
+  </Transactions>
+</BorlandProject>

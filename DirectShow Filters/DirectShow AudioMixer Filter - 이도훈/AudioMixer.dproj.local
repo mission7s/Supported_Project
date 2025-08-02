@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.030,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\AudioMixer.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixer.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.438,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.dfm=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.438,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\UnitAudioMixerPropEdit.pas=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.234,=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.554,D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\WMAudioMixer.dproj=D:\User Data\Projects\2013\Supported Project\DirectShow Filters\DirectShow AudioMixer Filter\AudioMixer.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

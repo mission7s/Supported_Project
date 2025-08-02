@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.213,=D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.277,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit19.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.061,D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\SS.dproj=D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\ScrollTextPushSource.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.681,D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\UnitScrollTextPushSource.pas=D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.521,D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\ScrollTextPushSource.dproj=D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\SS.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.561,C:\Users\Administrator\Documents\RAD Studio\Projects\Project12.dproj=D:\User Data\Projects\2013\프로젝트 지원\DirectShow Filters\DirectShow Scroll Text Push Source Filter\ScrollTextPushSource.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

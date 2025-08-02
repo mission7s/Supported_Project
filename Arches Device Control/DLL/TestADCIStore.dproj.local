@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.392,=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.015,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCIStoreConsts.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.679,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTest.dproj=C:\Users\Administrator\Documents\RAD Studio\Projects\Project2.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.928,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.pas=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.313,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricMain.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.347,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCIStoreMain.dfm=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricMain.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.801,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTest.dproj=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyric.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.928,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.dfm=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.313,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\Lyric\LocalTest\LocalTestMain.dfm=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricMain.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.347,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCIStoreMain.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyricMain.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.209,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.259,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.225,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCIStore.dproj=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\TestADCLyric.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

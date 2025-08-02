@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<graph name="Unnamed Graph">
+    <filter name="File writer" index="0" clsid="{8596E5F0-0DA5-11D0-BD21-00A0C911CE86}">
+        <ifilesinkfilter dest="test2.pm1"/>
+        <ipersiststream encoding="base64" data="MAAwADAAMAAwADAAMAAwADAAMAAwACAACAAAAAAAAAA="/>
+    </filter>
+    <filter name="_Peakmeter Dest" index="1" clsid="{AB6B3560-BA1B-496A-8587-EE9BBB7DE9D3}"/>
+    <filter name="ffdshow Audio Decoder" index="2" clsid="{0F40E1E5-4F79-4988-B1A9-CC98794E6B55}"/>
+    <filter name="D:\Media\MP4\G-DRAGON - 삐딱하게 (CROOKED) M-V - from YouTube (1).mp4" index="3" clsid="{B98D13E7-55DB-4385-A33D-09FD1BA26338}">
+        <ifilesourcefilter source="D:\Media\MP4\G-DRAGON - 삐딱하게 (CROOKED) M-V - from YouTube (1).mp4"/>
+    </filter>
+    <connect out="D:\Media\MP4\G-DRAGON - 삐딱하게 (CROOKED) M-V - from YouTube (1).mp4/Audio" in="ffdshow Audio Decoder/In" outFilterIndex="3" outPinId="Audio" outPinName="Audio" outPinIndex="1" inFilterIndex="2" inPinId="In" inPinName="In" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Audio / MEDIASUBTYPE_RAW_AAC1" sampleSize="256000" fixedSizeSamples="true" temporalCompression="false" majorType="{73647561-0000-0010-8000-00AA00389B71}" subType="{000000FF-0000-0010-8000-00AA00389B71}"/>
+        <format type="FORMAT_WaveFormatEx" formatType="{05589F81-C356-11CE-BF01-00AA0055595A}" encoding="base64" data="/wACAESsAABSPQAAAQAAAAIAEhA="/>
+    </connect>
+    <connect out="ffdshow Audio Decoder/Out" in="_Peakmeter Dest/In" outFilterIndex="2" outPinId="Out" outPinName="Out" outPinIndex="0" inFilterIndex="1" inPinId="In" inPinName="In" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Audio / MEDIASUBTYPE_PCM" sampleSize="1" fixedSizeSamples="true" temporalCompression="false" majorType="{73647561-0000-0010-8000-00AA00389B71}" subType="{00000001-0000-0010-8000-00AA00389B71}"/>
+        <format type="FORMAT_WaveFormatEx" formatType="{05589F81-C356-11CE-BF01-00AA0055595A}" encoding="base64" data="AQACAESsAAAQsQIABAAQAAAA"/>
+    </connect>
+    <connect out="_Peakmeter Dest/Out" in="File writer/in" outFilterIndex="1" outPinId="Out" outPinName="Out" outPinIndex="0" inFilterIndex="0" inPinId="in" inPinName="in" inPinIndex="0" direct="true">
+        <mediaType type="MEDIATYPE_Stream" sampleSize="1" fixedSizeSamples="true" temporalCompression="false" majorType="{E436EB83-524F-11CE-9F53-0020AF0BA770}" subType="{E5A5B2E5-63B7-40D2-BA91-75A5B90B7EDE}"/>
+    </connect>
+</graph>

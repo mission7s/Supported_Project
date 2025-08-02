@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.882,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\User Data\Git\Supported Project\Arches Device Control\DLL\TestADCK4AI48Main.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.906,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\User Data\Git\Supported Project\Arches Device Control\DLL\TestADCK4AI48.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.882,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\User Data\Git\Supported Project\Arches Device Control\DLL\TestADCK4AI48Main.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.473,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

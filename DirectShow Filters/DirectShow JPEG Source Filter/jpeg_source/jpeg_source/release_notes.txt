@@ -1,0 +1,6 @@
+Release Notes
+-----------------
+Package:  jpegsrcdecfilter
+Contents: Source code for the source/parser directshow filter for JPEG
+Version:  1.00
+Date:     07 Feb 2008

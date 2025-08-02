@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.302,=D:\User Data\Git\APC\Common\UnitBaseSerial.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.446,D:\User Data\Git\APC\Common\UnitBaseSerial.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.116,=D:\User Data\Git\APC\Common\UnitBaseSerial.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.919,D:\User Data\Git\Supported Project\Arches Device Control\DLL\ADCK4AI48.dproj=D:\User Data\Git\Supported Project\Arches Device Control\DLL\ADCVDCP.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.007,=D:\User Data\Git\Supported Project\Arches Device Control\DLL\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.168,D:\User Data\Git\Supported Project\Arches Device Control\DLL\ADCK4AI48Consts.pas=D:\User Data\Git\Supported Project\Arches Device Control\DLL\ADCVDCPConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.054,D:\User Data\Git\APC\DCS\Device Units\Serial Protocol\K4AI48(K2E Change Over)\UnitSerialK4AI48.pas=D:\User Data\Git\Supported Project\Arches Device Control\DLL\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

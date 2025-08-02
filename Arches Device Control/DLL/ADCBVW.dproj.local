@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.495,=D:\User Data\Projects\2012\SBS미디어넷\Arches Device Control DLL\ADCBVWConsts.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.767,C:\Users\Administrator\Documents\RAD Studio\Projects\Project2.dproj=D:\User Data\Projects\2012\SBS미디어넷\Arches Device Control DLL\ADCBVW.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.259,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.260,=D:\User Data\Projects\2012\SBS미디어넷\Arches Device Control DLL\CommonConsts.pas</Transaction>
+  </Transactions>
+</BorlandProject>

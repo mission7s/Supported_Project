@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.756,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\ADCVDCP.dproj=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\ADSVDCP.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.399,D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\ADCVDCPConsts.pas=D:\User Data\Projects\2013\프로젝트 지원\Arches Device Control\DLL\ADSVDCPConsts.pas</Transaction>
+  </Transactions>
+</BorlandProject>

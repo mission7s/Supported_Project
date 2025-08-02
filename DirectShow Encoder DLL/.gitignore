@@ -1,0 +1,6 @@
+
+*.log
+Win32/Release/DSEncoder.obj
+*.zip
+*.obj
+*.7z

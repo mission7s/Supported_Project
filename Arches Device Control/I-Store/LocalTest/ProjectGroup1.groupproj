@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{7CC366D9-7D92-4737-8347-E9B6C0F31C11}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="..\..\NVision\LocalTest\LocalTest.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\..\..\..\..\XE4 Component\WiseMedia Serial\WiseMediaSerial.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="LocalTest">
+        <MSBuild Projects="..\..\NVision\LocalTest\LocalTest.dproj"/>
+    </Target>
+    <Target Name="LocalTest:Clean">
+        <MSBuild Projects="..\..\NVision\LocalTest\LocalTest.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="LocalTest:Make">
+        <MSBuild Projects="..\..\NVision\LocalTest\LocalTest.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="WiseMediaSerial">
+        <MSBuild Projects="..\..\..\..\..\XE4 Component\WiseMedia Serial\WiseMediaSerial.dproj"/>
+    </Target>
+    <Target Name="WiseMediaSerial:Clean">
+        <MSBuild Projects="..\..\..\..\..\XE4 Component\WiseMedia Serial\WiseMediaSerial.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="WiseMediaSerial:Make">
+        <MSBuild Projects="..\..\..\..\..\XE4 Component\WiseMedia Serial\WiseMediaSerial.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="LocalTest;WiseMediaSerial"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="LocalTest:Clean;WiseMediaSerial:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="LocalTest:Make;WiseMediaSerial:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
